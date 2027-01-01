@@ -32,6 +32,8 @@ function choose(v: 'yes' | 'no') {
 
 export function CookieChoice({ ids }: { ids: GoogleIds }) {
   const choice = useChoice(), [open, setOpen] = useState(false)
+  // Google can write a cookie again while the page closes, so clear them once more after the reload
+  useEffect(() => { if (choice === 'no') forget() }, [choice])
   useEffect(() => {
     if (choice !== 'yes' || !ids.analytics) return
     const w = win()
