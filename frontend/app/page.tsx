@@ -5,8 +5,13 @@ import { MoveCard, PromptPicker, Surprise, SwapStage } from '@/components/lists'
 import { Face, Fan, Follow, Grid, Head, McpCard, Posts, ReelCards, SkillCard, Tile, ToolRow } from '@/components/ui'
 import { Verdicts } from '@/components/verdicts'
 import { getSite, postCard, toolCard } from '@/lib/content'
+import { meta } from '@/lib/meta'
+import { JsonLd, siteUrl } from '@/lib/seo'
 
-export const metadata = { alternates: { canonical: '/' } }
+export async function generateMetadata() {
+  const { settings: s } = await getSite(), m = meta(`${s.name}: free alternatives to paid apps and free AI tools`, `Find a free alternative before you pay. Free swaps for ChatGPT, Canva, Photoshop, Microsoft Office, PDF apps and more, with the catch in plain words.`, '/')
+  return { ...m, title: { absolute: m.title as string } }
+}
 export default async function Home() {
   const s = await getSite(), flush = { paddingTop: 0 }, tight = { paddingBottom: 0 }
   type Section = (typeof s.home.sections)[number]
@@ -27,5 +32,5 @@ export default async function Home() {
     // eslint-disable-next-line @next/next/no-img-element
     ask: (x) => <section className="wrap ask" style={flush}><img src="/brand/mascot/badge.webp" alt="" loading="lazy" width={280} height={280} /><div><h2>{x.title}</h2><p>{x.line}</p><a className="btn" href={s.settings.ask.url} target="_blank" rel="noopener">{s.settings.ask.label}</a></div></section>,
   }
-  return <><Hero heading={s.home.heading} hint={s.home.searchHint} play={s.home.play} />{s.home.sections.map((x, i) => <div key={`${x.type}${i}`} style={{ display: 'contents' }}>{draw[x.type]?.(x)}</div>)}</>
+  return <><JsonLd data={{ '@graph': [{ '@type': 'WebSite', '@id': `${siteUrl}/#site`, name: s.settings.name, url: siteUrl, description: s.settings.description, publisher: { '@id': `${siteUrl}/#org` } }, { '@type': 'Organization', '@id': `${siteUrl}/#org`, name: s.settings.name, url: siteUrl, logo: `${siteUrl}/brand/apple-touch-icon.png`, sameAs: s.settings.social.map((x) => x.url).filter((u) => u.startsWith('http')) }] }} /><Hero heading={s.home.heading} hint={s.home.searchHint} play={s.home.play} />{s.home.sections.map((x, i) => <div key={`${x.type}${i}`} style={{ display: 'contents' }}>{draw[x.type]?.(x)}</div>)}</>
 }

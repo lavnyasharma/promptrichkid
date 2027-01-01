@@ -16,6 +16,11 @@ const topics = new Map((await all('topics')).map((t) => [`${t.kind}/${t.name}`, 
 const tools = new Map((await all('tools')).map((t) => [t.slug, t.id]))
 const need = (v: any, what: string) => { if (!v) throw new Error(`Not found: ${what}`); return v }
 const create = async (collection: CollectionSlug, data: any): Promise<number> => (await payload.create({ collection, data: { _status: 'published', ...data }, context } as any)).id as number
+const topicFor = async (kind: string, name: string) => {
+  const key = `${kind}/${name}`
+  if (!topics.has(key)) topics.set(key, await create('topics', { kind, name }))
+  return topics.get(key)
+}
 const freeText: Record<string, string> = { O: 'The whole thing. It is free and open source.', F: 'It is free to use.', P: 'You can start for free. We have not confirmed today\'s limits yet.' }
 const added = new Date().toISOString(), place = new Map<string, number[]>()
 let n = 0
@@ -37,7 +42,7 @@ for (const [paid, job, topic, ...options] of rows('swaps')) {
   const slug = slugOf(paid)
   if (swaps.has(slug)) continue
   const list = options.map((o) => { const [name, url, type, where, line, c] = o.split('~'); return { name, url, type, where, line, catch: c } })
-  await create('swaps', { slug, paid, job, topic: need(topics.get(`swaps/${topic}`), topic), best: list[0].name, options: list }); n++
+  await create('swaps', { slug, paid, job, topic: await topicFor('swaps', topic), best: list[0].name, options: list }); n++
 }
 console.log('swaps added:', n)
 const sets = new Set((await all('sets')).map((s) => s.slug)); n = 0
@@ -47,11 +52,6 @@ for (const [title, line, list, tip] of rows('sets')) {
   await create('sets', { slug, title, line, tip, tools: list.split(',').map((t) => need(tools.get(t), t)) }); n++
 }
 console.log('collections added:', n)
-const topicFor = async (kind: string, name: string) => {
-  const key = `${kind}/${name}`
-  if (!topics.has(key)) topics.set(key, await create('topics', { kind, name }))
-  return topics.get(key)
-}
 const servers = new Map((await all('mcp-servers')).map((m) => [m.slug, m])); n = 0
 for (const [slug, name, by, topic, runs, auth, at, guide, line, ask] of rows('mcp')) {
   if (servers.has(slug)) continue

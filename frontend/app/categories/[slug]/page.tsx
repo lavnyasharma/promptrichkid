@@ -9,7 +9,7 @@ type Props = { params: Promise<{ slug: string }> }
 export const generateStaticParams = async () => (await getSite()).categories.map(({ slug }) => ({ slug }))
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params, x = (await getSite()).categories.find((i) => i.slug === slug)
-  return x ? meta(x.name, x.line, `/categories/${slug}`) : {}
+  return x ? meta(x.slug === 'ai' ? 'Free AI tools' : `Free ${x.name.toLowerCase()} tools`, `${x.line} ${x.tools.length} tools that are free or have a free plan.`, `/categories/${slug}`) : {}
 }
 export default async function Page({ params }: Props) {
   const { slug } = await params, s = await getSite(), x = s.categories.find((i) => i.slug === slug)

@@ -63,8 +63,11 @@ export const getSite = cache(async () => {
   const pages: PageEntry[] = pagesRaw.filter((p) => insta || p.slug !== 'reels').map((p) => ({ slug: p.slug, title: p.title, line: p.line || '', mood: p.mood === 'none' ? '' : p.mood, layout: (p.layout || []).map((b: Doc) => (b.buttons ? { ...b, buttons: b.buttons.filter((x: Doc) => keep(x.to)) } : b)) as Block[] }))
   const links = (l?: Doc[]): MenuLink[] => (l || []).filter((x) => keep(x.to)).map((x) => ({ label: x.label, to: x.to, line: x.line || '' }))
 
+  // When each page's own entry was last saved, for the sitemap
+  const changed: Record<string, string> = Object.fromEntries(([['/free', swapsRaw], ['/tools', toolsRaw], ['/compare', comparisonsRaw], ['/categories', categoriesRaw], ['/collections', setsRaw], ['/apps', platformsRaw], ['/blog', articlesRaw], ['/reels', reelsRaw], ['/mcp', mcpRaw], ['/skills', skillsRaw], ['', pagesRaw]] as [string, Doc[]][]).flatMap(([path, docs]) => docs.filter((d) => d.updatedAt).map((d) => [`${path}/${d.slug}`, d.updatedAt as string])))
+
   return {
-    tools, swaps, prompts, posts, mcp, skills, reels, comparisons, categories, sets, platforms, deals, courses, ideas, github, deviceAi, videos, moves, pages,
+    changed, tools, swaps, prompts, posts, mcp, skills, reels, comparisons, categories, sets, platforms, deals, courses, ideas, github, deviceAi, videos, moves, pages,
     topicLines: Object.fromEntries(topics.filter((t) => t.kind === 'tools').map((t) => [t.name, t.line || ''])) as Record<string, string>,
     newest: [...tools].filter((t) => !t.pick).sort((a, b) => b.added.localeCompare(a.added)),
     home: {
