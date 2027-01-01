@@ -1,0 +1,178 @@
+[
+ {
+  "slug": "docx",
+  "name": "Word documents",
+  "repo": "anthropics/skills",
+  "cat": "Documents",
+  "line": "Create, read and edit Word files.",
+  "ask": "Turn these notes into a one-page Word report."
+ },
+ {
+  "slug": "pdf",
+  "name": "PDF files",
+  "repo": "anthropics/skills",
+  "cat": "Documents",
+  "line": "Read, merge, split and fill PDFs.",
+  "ask": "Join these three PDFs and add page numbers."
+ },
+ {
+  "slug": "pptx",
+  "name": "Slides",
+  "repo": "anthropics/skills",
+  "cat": "Documents",
+  "line": "Make and edit PowerPoint files.",
+  "ask": "Make five slides from this article."
+ },
+ {
+  "slug": "xlsx",
+  "name": "Spreadsheets",
+  "repo": "anthropics/skills",
+  "cat": "Documents",
+  "line": "Clean, fix and build spreadsheets.",
+  "ask": "Clean this list and add a total for each month."
+ },
+ {
+  "slug": "doc-coauthoring",
+  "name": "Write a document together",
+  "repo": "anthropics/skills",
+  "cat": "Writing",
+  "line": "Plans, drafts and checks a document with you.",
+  "ask": "Help me write a proposal, one part at a time."
+ },
+ {
+  "slug": "internal-comms",
+  "name": "Team updates",
+  "repo": "anthropics/skills",
+  "cat": "Writing",
+  "line": "Write updates and newsletters for a team.",
+  "ask": "Write this week's team update from my notes."
+ },
+ {
+  "slug": "writing-guidelines",
+  "name": "Writing check",
+  "repo": "vercel-labs/agent-skills",
+  "cat": "Writing",
+  "line": "Checks your writing against a set of clear rules.",
+  "ask": "Review the tone of this help page."
+ },
+ {
+  "slug": "frontend-design",
+  "name": "Better web design",
+  "repo": "anthropics/skills",
+  "cat": "Design",
+  "line": "Helps AI make pages that do not look generic.",
+  "ask": "Design a landing page for my bakery."
+ },
+ {
+  "slug": "canvas-design",
+  "name": "Posters and art",
+  "repo": "anthropics/skills",
+  "cat": "Design",
+  "line": "Makes posters and pictures as PNG or PDF.",
+  "ask": "Make a poster for a book club."
+ },
+ {
+  "slug": "algorithmic-art",
+  "name": "Art from code",
+  "repo": "anthropics/skills",
+  "cat": "Design",
+  "line": "Makes patterns and moving art with code.",
+  "ask": "Make a calm pattern that moves slowly."
+ },
+ {
+  "slug": "theme-factory",
+  "name": "Ready-made themes",
+  "repo": "anthropics/skills",
+  "cat": "Design",
+  "line": "Gives slides and pages a matching look.",
+  "ask": "Give these slides a warmer theme."
+ },
+ {
+  "slug": "slack-gif-creator",
+  "name": "Small GIFs",
+  "repo": "anthropics/skills",
+  "cat": "Design",
+  "line": "Makes animated GIFs that fit Slack's limits.",
+  "ask": "Make a tiny GIF of a dancing robot."
+ },
+ {
+  "slug": "web-design-guidelines",
+  "name": "Website check",
+  "repo": "vercel-labs/agent-skills",
+  "cat": "Design",
+  "line": "Finds design and accessibility problems on a page.",
+  "ask": "Check my page for accessibility problems."
+ },
+ {
+  "slug": "emil-design-eng",
+  "name": "Design polish",
+  "repo": "emilkowalski/skills",
+  "cat": "Design",
+  "line": "Fixes the small details that make a page feel good.",
+  "ask": "Make this menu feel smoother."
+ },
+ {
+  "slug": "animation-vocabulary",
+  "name": "Name that animation",
+  "repo": "emilkowalski/skills",
+  "cat": "Design",
+  "line": "Tells you the right word for a motion you describe.",
+  "ask": "What is it called when a button bounces in?"
+ },
+ {
+  "slug": "break-ui",
+  "name": "Try to break it",
+  "repo": "emilkowalski/skills",
+  "cat": "Design",
+  "line": "Tests a screen with long names and strange data.",
+  "ask": "Try to break my sign-up form."
+ },
+ {
+  "slug": "mobile-native",
+  "name": "Feels like an app",
+  "repo": "emilkowalski/skills",
+  "cat": "Design",
+  "line": "Small fixes that make a website feel right on a phone.",
+  "ask": "Make my site feel better on iPhone."
+ },
+ {
+  "slug": "react-best-practices",
+  "name": "Faster React",
+  "repo": "vercel-labs/agent-skills",
+  "cat": "Coding",
+  "line": "Rules for quick React and Next.js sites.",
+  "ask": "Find what makes this page slow."
+ },
+ {
+  "slug": "deploy-to-vercel",
+  "name": "Put it online",
+  "repo": "vercel-labs/agent-skills",
+  "cat": "Coding",
+  "line": "Publishes a project to Vercel.",
+  "ask": "Deploy this and give me the link."
+ },
+ {
+  "slug": "webapp-testing",
+  "name": "Test a web app",
+  "repo": "anthropics/skills",
+  "cat": "Coding",
+  "line": "Opens your app in a browser and checks it.",
+  "ask": "Check that sign-in works on my local app."
+ },
+ {
+  "slug": "mcp-builder",
+  "name": "Build an MCP server",
+  "repo": "anthropics/skills",
+  "cat": "Coding",
+  "line": "Guides you through making your own connector.",
+  "ask": "Help me connect my app to AI."
+ },
+ {
+  "slug": "skill-creator",
+  "name": "Make your own skill",
+  "repo": "anthropics/skills",
+  "cat": "Start here",
+  "line": "Turns something you do often into a skill.",
+  "ask": "Turn the way I write emails into a skill."
+ }
+]

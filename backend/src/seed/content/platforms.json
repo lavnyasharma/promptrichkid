@@ -1,0 +1,82 @@
+[
+ {
+  "tag": "Google",
+  "slug": "google",
+  "line": "Works with your Google account."
+ },
+ {
+  "tag": "Microsoft",
+  "slug": "microsoft",
+  "line": "For Windows and Microsoft accounts."
+ },
+ {
+  "tag": "Apple",
+  "slug": "apple",
+  "line": "Has an app for Mac, iPhone or iPad."
+ },
+ {
+  "tag": "Chrome",
+  "slug": "chrome",
+  "line": "Has a browser extension."
+ },
+ {
+  "tag": "Figma",
+  "slug": "figma",
+  "line": "Plugins and partners for Figma."
+ },
+ {
+  "tag": "Framer",
+  "slug": "framer",
+  "line": "Works inside Framer sites."
+ },
+ {
+  "tag": "Webflow",
+  "slug": "webflow",
+  "line": "Works inside Webflow sites."
+ },
+ {
+  "tag": "Notion",
+  "slug": "notion",
+  "line": "Connects to your Notion pages."
+ },
+ {
+  "tag": "Shopify",
+  "slug": "shopify",
+  "line": "Connects to a Shopify store."
+ },
+ {
+  "tag": "WordPress",
+  "slug": "wordpress",
+  "line": "Plugins for WordPress sites."
+ },
+ {
+  "tag": "VS Code",
+  "slug": "vs-code",
+  "line": "Extensions for the code editor."
+ },
+ {
+  "tag": "Raycast",
+  "slug": "raycast",
+  "line": "For the Mac launcher."
+ },
+ {
+  "tag": "Instagram & TikTok",
+  "slug": "instagram-tiktok",
+  "line": "Made for short videos and posts."
+ },
+ {
+  "tag": "Team work",
+  "slug": "team-work",
+  "line": "Made for using together."
+ },
+ {
+  "tag": "No account needed",
+  "slug": "no-account",
+  "line": "Open it and start."
+ },
+ {
+  "tag": "Y Combinator",
+  "slug": "y-combinator",
+  "line": "Startups that went through Y Combinator."
+ }
+]

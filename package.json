@@ -1,0 +1,17 @@
+{
+  "name": "freefirst",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "packageManager": "pnpm@11.29.1",
+  "scripts": {
+    "setup": "node scripts/setup.mjs && node scripts/brand.mjs && node scripts/db.mjs start && pnpm --filter backend seed",
+    "dev": "node scripts/db.mjs start && pnpm --parallel --filter backend --filter frontend dev",
+    "build": "pnpm --filter backend build && pnpm --filter frontend build",
+    "start": "node scripts/db.mjs start && pnpm --parallel --filter backend --filter frontend start",
+    "db:start": "node scripts/db.mjs start",
+    "db:stop": "node scripts/db.mjs stop",
+    "db:backup": "node scripts/db.mjs backup",
+    "brand": "node scripts/brand.mjs"
+  }
+}

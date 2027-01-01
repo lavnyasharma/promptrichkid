@@ -1,0 +1,42 @@
+[
+ {
+  "name": "Apple Intelligence",
+  "url": "https://www.apple.com/apple-intelligence/",
+  "device": "iPhone 15 Pro and newer, and Macs and iPads with M1 or newer",
+  "cost": "Comes with the device",
+  "internet": "Some features work offline",
+  "beginner": true
+ },
+ {
+  "name": "Samsung Galaxy AI",
+  "url": "https://www.samsung.com/us/galaxy-ai/",
+  "device": "Many Galaxy phones from the S23 series on. Check Samsung's list",
+  "cost": "Basic features are free. Samsung may charge for extra ones",
+  "internet": "Some features need it",
+  "beginner": true
+ },
+ {
+  "name": "Copilot+ PCs",
+  "url": "https://www.microsoft.com/en-us/windows/copilot-plus-pcs",
+  "device": "Windows computers sold as Copilot+ PCs",
+  "cost": "Comes with the computer",
+  "internet": "Some features need it",
+  "beginner": true
+ },
+ {
+  "name": "Ollama",
+  "url": "https://ollama.com",
+  "device": "Windows, Mac or Linux computer. More memory helps",
+  "cost": "Free to run on your computer",
+  "internet": "Only to download models",
+  "beginner": false
+ },
+ {
+  "name": "whisper.cpp",
+  "url": "https://github.com/ggml-org/whisper.cpp",
+  "device": "Most computers",
+  "cost": "Free and open source",
+  "internet": "Only to download it",
+  "beginner": false
+ }
+]

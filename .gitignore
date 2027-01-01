@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.env
+.env.local
+.data/
+backups/
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+# Copied from brand/ by scripts/brand.mjs
+frontend/public/brand/
+backend/public/brand/
+# Pictures uploaded on this computer
+backend/media/

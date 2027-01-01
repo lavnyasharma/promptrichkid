@@ -1,0 +1,215 @@
+[
+ {
+  "slug": "get-the-job",
+  "title": "Get the job",
+  "line": "Write the resume, fix the grammar and track every application.",
+  "tools": [
+   "chatgpt",
+   "teal",
+   "grammarly",
+   "canva"
+  ],
+  "tip": "Start with your real experience. AI can tidy your words, but it should never invent a job you did not have."
+ },
+ {
+  "slug": "pass-the-exam",
+  "title": "Pass the exam",
+  "line": "Turn a pile of notes into something you can actually study.",
+  "tools": [
+   "gemini-notebook",
+   "perplexity",
+   "chatgpt",
+   "otter"
+  ],
+  "tip": "Ask the tool to quiz you. Reading a summary feels like studying, but answering questions works better."
+ },
+ {
+  "slug": "first-video",
+  "title": "Make your first video",
+  "line": "Script, voice, clean sound and a simple edit.",
+  "tools": [
+   "chatgpt",
+   "elevenlabs",
+   "adobe-podcast",
+   "capcut"
+  ],
+  "tip": "Keep your first video under 30 seconds. Finishing one teaches you more than planning ten."
+ },
+ {
+  "slug": "tiny-business",
+  "title": "Run a tiny business",
+  "line": "A logo, a page, a poster and fewer boring emails.",
+  "tools": [
+   "canva",
+   "v0",
+   "ideogram",
+   "gemini"
+  ],
+  "tip": "Pick the task that eats most of your week and fix only that one first."
+ },
+ {
+  "slug": "slides-by-morning",
+  "title": "Slides by morning",
+  "line": "From an empty page to a presentation you can defend.",
+  "tools": [
+   "gamma",
+   "napkin",
+   "canva",
+   "perplexity"
+  ],
+  "tip": "Check every number yourself. You are the one who has to answer questions about it."
+ },
+ {
+  "slug": "free-no-account",
+  "title": "Just open and use",
+  "line": "Tools you can try in the browser before deciding anything.",
+  "tools": [
+   "photopea",
+   "goblin-tools",
+   "excalidraw"
+  ],
+  "tip": "Do not paste private details into any tool you are only testing."
+ },
+ {
+  "slug": "stay-safe",
+  "title": "Stay safe online",
+  "line": "Better passwords and fewer nasty surprises.",
+  "tools": [
+   "bitwarden",
+   "have-i-been-pwned",
+   "virustotal"
+  ],
+  "tip": "Start with your email password. It unlocks everything else."
+ },
+ {
+  "slug": "grow-a-page",
+  "title": "Grow a social page",
+  "line": "Plan, design, edit and post without burning out.",
+  "tools": [
+   "canva",
+   "capcut",
+   "buffer",
+   "chatgpt"
+  ],
+  "tip": "Make five simple posts before you worry about the perfect one."
+ },
+ {
+  "slug": "no-code-website",
+  "title": "A website without code",
+  "line": "From an idea to a page people can visit.",
+  "tools": [
+   "framer",
+   "v0",
+   "figma",
+   "canva"
+  ],
+  "tip": "Write the words first. A page with clear words and a plain look beats the opposite."
+ },
+ {
+  "slug": "run-a-club",
+  "title": "Run a club",
+  "line": "Chat, sign-up forms and a shared calendar.",
+  "tools": [
+   "discord",
+   "google-forms",
+   "google-calendar",
+   "canva"
+  ],
+  "tip": "Pick one place for news. People miss things when there are three."
+ },
+ {
+  "slug": "write-a-thesis",
+  "title": "Survive your thesis",
+  "line": "Find papers, keep sources, stay sane.",
+  "tools": [
+   "google-scholar",
+   "zotero",
+   "elicit",
+   "todoist"
+  ],
+  "tip": "Save every source the moment you use it."
+ },
+ {
+  "slug": "launch-a-site",
+  "title": "Launch a small site",
+  "line": "Build it, put it online, see who visits.",
+  "tools": [
+   "wordpress",
+   "netlify",
+   "search-console",
+   "clarity"
+  ],
+  "tip": "Launch with three pages. Add the rest later."
+ },
+ {
+  "slug": "sell-something",
+  "title": "Sell your first thing",
+  "line": "A page, a payment and a picture.",
+  "tools": [
+   "gumroad",
+   "canva",
+   "ko-fi",
+   "printful"
+  ],
+  "tip": "Check the seller fees in your country first."
+ },
+ {
+  "slug": "start-streaming",
+  "title": "Start streaming",
+  "line": "Go live without buying software.",
+  "tools": [
+   "obs",
+   "streamlabs",
+   "freesound",
+   "canva"
+  ],
+  "tip": "Do a private test stream first."
+ },
+ {
+  "slug": "mac-helpers",
+  "title": "Make your Mac nicer",
+  "line": "Small apps you will use all day.",
+  "tools": [
+   "raycast",
+   "rectangle",
+   "loom"
+  ],
+  "tip": "Add one at a time so you learn the shortcuts."
+ },
+ {
+  "slug": "build-an-app",
+  "title": "Build your first app",
+  "line": "Editor, code storage, database and hosting.",
+  "tools": [
+   "vs-code",
+   "github",
+   "supabase",
+   "vercel"
+  ],
+  "tip": "Build the smallest version that works."
+ },
+ {
+  "slug": "leave-big-tech",
+  "title": "A bit more private",
+  "line": "Email, passwords and browsing.",
+  "tools": [
+   "proton-mail",
+   "bitwarden",
+   "proton-vpn",
+   "anytype"
+  ],
+  "tip": "Start with the password manager."
+ },
+ {
+  "slug": "learn-design-motion",
+  "title": "Make things move",
+  "line": "From ready-made clips to full 3D.",
+  "tools": [
+   "lottiefiles",
+   "spline",
+   "rive",
+   "blender"
+  ],
+  "tip": "Start at the left. It gets harder as you go."
+ }
+]

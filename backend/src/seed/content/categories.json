@@ -1,0 +1,469 @@
+[
+ {
+  "slug": "ai",
+  "name": "AI",
+  "line": "Chat, images, voice and helpers.",
+  "groups": [
+   {
+    "name": "Chatbots and assistants",
+    "tools": [
+     "chatgpt",
+     "gemini",
+     "claude",
+     "copilot",
+     "perplexity"
+    ]
+   },
+   {
+    "name": "Image and video",
+    "tools": [
+     "ideogram",
+     "runway",
+     "canva"
+    ]
+   },
+   {
+    "name": "Voice and music",
+    "tools": [
+     "elevenlabs",
+     "suno",
+     "adobe-podcast"
+    ]
+   },
+   {
+    "name": "Coding helpers",
+    "tools": [
+     "v0",
+     "replit"
+    ]
+   },
+   {
+    "name": "Research helpers",
+    "tools": [
+     "gemini-notebook",
+     "elicit",
+     "consensus"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "design",
+  "name": "Design",
+  "line": "Screens, posters, 3D and motion.",
+  "groups": [
+   {
+    "name": "Screens and prototypes",
+    "tools": [
+     "figma",
+     "framer",
+     "v0"
+    ]
+   },
+   {
+    "name": "Graphics and branding",
+    "tools": [
+     "canva",
+     "ideogram",
+     "photopea"
+    ]
+   },
+   {
+    "name": "3D and animation",
+    "tools": [
+     "spline",
+     "rive",
+     "lottiefiles",
+     "blender"
+    ]
+   },
+   {
+    "name": "Whiteboards",
+    "tools": [
+     "excalidraw",
+     "tldraw"
+    ]
+   },
+   {
+    "name": "Testing with people",
+    "tools": [
+     "maze"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "coding",
+  "name": "Coding",
+  "line": "Write it, store it, put it online.",
+  "groups": [
+   {
+    "name": "Code editors",
+    "tools": [
+     "vs-code",
+     "replit",
+     "colab",
+     "github"
+    ]
+   },
+   {
+    "name": "Databases",
+    "tools": [
+     "supabase",
+     "neon"
+    ]
+   },
+   {
+    "name": "Hosting",
+    "tools": [
+     "vercel",
+     "netlify"
+    ]
+   },
+   {
+    "name": "Frameworks",
+    "tools": [
+     "nextjs",
+     "tailwind"
+    ]
+   },
+   {
+    "name": "Testing and monitoring",
+    "tools": [
+     "playwright",
+     "postman",
+     "sentry",
+     "posthog"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "no-code",
+  "name": "No-code",
+  "line": "Build and automate without programming.",
+  "groups": [
+   {
+    "name": "Website and app builders",
+    "tools": [
+     "framer",
+     "webflow",
+     "wordpress",
+     "bubble"
+    ]
+   },
+   {
+    "name": "Automation",
+    "tools": [
+     "zapier",
+     "make",
+     "n8n"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "productivity",
+  "name": "Productivity",
+  "line": "Notes, tasks, time and teamwork.",
+  "groups": [
+   {
+    "name": "Notes and documents",
+    "tools": [
+     "notion",
+     "anytype",
+     "logseq"
+    ]
+   },
+   {
+    "name": "Projects and tasks",
+    "tools": [
+     "trello",
+     "todoist",
+     "ticktick"
+    ]
+   },
+   {
+    "name": "Calendars",
+    "tools": [
+     "google-calendar"
+    ]
+   },
+   {
+    "name": "Forms and surveys",
+    "tools": [
+     "tally",
+     "google-forms"
+    ]
+   },
+   {
+    "name": "Chat and meetings",
+    "tools": [
+     "slack",
+     "discord",
+     "loom",
+     "otter"
+    ]
+   },
+   {
+    "name": "Computer helpers",
+    "tools": [
+     "raycast",
+     "rectangle",
+     "powertoys"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "business",
+  "name": "Business",
+  "line": "Customers, invoices and paperwork.",
+  "groups": [
+   {
+    "name": "Customers and sales",
+    "tools": [
+     "hubspot"
+    ]
+   },
+   {
+    "name": "Invoices",
+    "tools": [
+     "wave"
+    ]
+   },
+   {
+    "name": "Customer support",
+    "tools": [
+     "crisp"
+    ]
+   },
+   {
+    "name": "Contracts",
+    "tools": [
+     "docuseal"
+    ]
+   },
+   {
+    "name": "Jobs and hiring",
+    "tools": [
+     "teal"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "marketing",
+  "name": "Marketing",
+  "line": "Get found, then get remembered.",
+  "groups": [
+   {
+    "name": "Social media",
+    "tools": [
+     "buffer",
+     "metricool",
+     "capcut"
+    ]
+   },
+   {
+    "name": "Email and newsletters",
+    "tools": [
+     "mailerlite",
+     "mailchimp",
+     "substack"
+    ]
+   },
+   {
+    "name": "Search and ideas",
+    "tools": [
+     "search-console",
+     "google-trends"
+    ]
+   },
+   {
+    "name": "Visitor numbers",
+    "tools": [
+     "google-analytics",
+     "clarity"
+    ]
+   },
+   {
+    "name": "Finding leads",
+    "tools": [
+     "hunter"
+    ]
+   },
+   {
+    "name": "Reviews",
+    "tools": [
+     "google-business"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "content",
+  "name": "Content",
+  "line": "Words, pictures, video and sound.",
+  "groups": [
+   {
+    "name": "Writing",
+    "tools": [
+     "chatgpt",
+     "grammarly",
+     "deepl",
+     "goblin-tools"
+    ]
+   },
+   {
+    "name": "Photo editing",
+    "tools": [
+     "photopea",
+     "gimp",
+     "canva"
+    ]
+   },
+   {
+    "name": "Video and streaming",
+    "tools": [
+     "capcut",
+     "descript",
+     "obs",
+     "streamlabs"
+    ]
+   },
+   {
+    "name": "Audio and music",
+    "tools": [
+     "audacity",
+     "adobe-podcast",
+     "suno"
+    ]
+   },
+   {
+    "name": "Free stock media",
+    "tools": [
+     "mixkit",
+     "freesound"
+    ]
+   },
+   {
+    "name": "Presentations",
+    "tools": [
+     "gamma",
+     "napkin",
+     "canva"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "selling",
+  "name": "Selling online",
+  "line": "Open a shop or sell one small thing.",
+  "groups": [
+   {
+    "name": "Shops and payments",
+    "tools": [
+     "woocommerce",
+     "gumroad",
+     "ko-fi"
+    ]
+   },
+   {
+    "name": "Making and shipping",
+    "tools": [
+     "printful",
+     "printify"
+    ]
+   },
+   {
+    "name": "Improve your shop",
+    "tools": [
+     "clarity",
+     "crisp"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "security",
+  "name": "Security",
+  "line": "Keep accounts, files and sites safe.",
+  "groups": [
+   {
+    "name": "Passwords",
+    "tools": [
+     "bitwarden",
+     "have-i-been-pwned"
+    ]
+   },
+   {
+    "name": "Privacy",
+    "tools": [
+     "proton-vpn",
+     "proton-mail"
+    ]
+   },
+   {
+    "name": "Scanning",
+    "tools": [
+     "virustotal",
+     "malwarebytes"
+    ]
+   },
+   {
+    "name": "Backup",
+    "tools": [
+     "duplicati"
+    ]
+   },
+   {
+    "name": "Site monitoring",
+    "tools": [
+     "uptimerobot",
+     "sentry"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "learning",
+  "name": "Learning",
+  "line": "Study, research and teaching.",
+  "groups": [
+   {
+    "name": "Courses",
+    "tools": [
+     "khan-academy",
+     "coursera",
+     "duolingo"
+    ]
+   },
+   {
+    "name": "Research and sources",
+    "tools": [
+     "google-scholar",
+     "zotero",
+     "elicit",
+     "consensus",
+     "perplexity"
+    ]
+   },
+   {
+    "name": "Study helpers",
+    "tools": [
+     "gemini-notebook",
+     "quizlet"
+    ]
+   },
+   {
+    "name": "Teaching",
+    "tools": [
+     "kahoot",
+     "google-classroom"
+    ]
+   }
+  ]
+ }
+]

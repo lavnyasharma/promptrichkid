@@ -1,0 +1,122 @@
+# web address | name | made by | topic | runs | sign-in | address (may be empty) | official guide | line | example question
+asana|Asana|Asana|Productivity|Online|Sign in|https://mcp.asana.com/mcp|https://developers.asana.com/docs/using-asanas-mcp-server|Read and update your Asana tasks and projects.|Which of my tasks are due this week?
+monday-com|monday.com|monday.com|Productivity|Online|Sign in|https://mcp.monday.com/mcp|https://developer.monday.com/apps/docs/mondaycom-mcp-integration|Work with your monday.com boards.|Add a task called "Send invoice" to my board.
+clickup|ClickUp|ClickUp|Productivity|Online|Sign in|https://mcp.clickup.com/mcp|https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server|Find and update tasks in ClickUp.|List my overdue tasks, oldest first.
+todoist|Todoist|Todoist|Productivity|Online|Sign in||https://developer.todoist.com/api/v1/|Add and finish tasks in Todoist.|Plan my day from my Todoist list.
+trello|Trello|Atlassian|Productivity|Online|Sign in||https://trello.com/mcp|Look at Trello boards and cards.|Summarise what is in my Doing list.
+basecamp|Basecamp|Basecamp|Productivity|Online|Sign in|https://mcp.basecamp.com/mcp|https://basecamp.com/ai|Follow projects and to-dos in Basecamp.|What changed in my project since Monday?
+shortcut|Shortcut|Shortcut|Productivity|Online|Sign in|https://mcp.shortcut.com/mcp|https://github.com/useshortcut/mcp-server-shortcut|Read and update stories in Shortcut.|Which stories are still blocked?
+smartsheet|Smartsheet|Smartsheet|Productivity|Online|Sign in|https://mcp.smartsheet.com/mcp|https://developers.smartsheet.com/ai-mcp/smartsheet/mcp-server|Ask questions about your Smartsheet sheets.|Which rows are past their end date?
+evernote|Evernote|Evernote|Productivity|Online|Sign in|https://mcp.evernote.com/mcp|https://evernote.com/mcp|Search the notes you keep in Evernote.|Find my packing list from last summer.
+readwise|Readwise|Readwise|Productivity|Online|Sign in||https://readwise.io/mcp|Search the highlights you saved while reading.|What have I highlighted about habits?
+slite|Slite|Slite|Productivity|Online|Sign in||https://slite.com/mcp|Ask your team's Slite documents.|What is our holiday policy?
+whimsical|Whimsical|Whimsical|Design|Online|Sign in|https://mcp.whimsical.com/mcp|https://whimsical.com/integrations/mcp|Make flowcharts and diagrams in Whimsical.|Draw a flowchart for returning a product.
+miro|Miro|Miro|Design|Online|Sign in|https://mcp.miro.com/mcp|https://developers.miro.com/docs/miro-mcp|Read and add to your Miro boards.|Group the sticky notes on my board by topic.
+lucid|Lucid|Lucid|Design|Online|Sign in|https://mcp.lucid.app/mcp|https://help.lucid.co/hc/en-us/articles/42578801807508-Integrate-Lucid-with-AI-tools-using-the-Lucid-MCP-server|Find and make diagrams in Lucid.|Find the latest diagram of our sign-up steps.
+excalidraw|Excalidraw|Excalidraw|Design|Online|None|https://mcp.excalidraw.com/mcp|https://github.com/excalidraw/excalidraw-mcp|Draws simple hand-made looking sketches in the chat.|Sketch how the water cycle works.
+cloudinary|Cloudinary|Cloudinary|Design|Online|Sign in|https://mcp.cloudinary.com/mcp|https://cloudinary.com/documentation/cloudinary_llm_mcp|Manage pictures and videos in Cloudinary.|Find all images tagged "summer".
+framer|Framer|Framer|Design|Online|Sign in|https://mcp.framer.com/mcp|https://www.framer.com/help/articles/getting-started-with-framer-mcp/|Edit your Framer website by asking.|Change the heading on my home page.
+wix|Wix|Wix|Design|Online|Sign in|https://mcp.wix.com/mcp|https://www.wix.com/studio/developers/mcp-server|Build and manage Wix websites.|Add a contact page to my site.
+wordpress-com|WordPress.com|WordPress.com|Design|Online|Sign in||https://wordpress.com/support/mcp/mcp-server/|Look after your WordPress.com site.|Which post had the most visits this month?
+gamma|Gamma|Gamma|Design|Online|Sign in|https://mcp.gamma.app/mcp|https://developers.gamma.app/mcp/gamma-mcp-server|Makes slides and documents with Gamma.|Make a six-slide talk about recycling.
+lovable|Lovable|Lovable|Design|Online|Sign in|https://mcp.lovable.dev/mcp|https://lovable.dev/mcp|Create and change apps in Lovable.|Make a simple page for my bake sale.
+dropbox|Dropbox|Dropbox|Files|Online|Sign in|https://mcp.dropbox.com/mcp|https://help.dropbox.com/integrations/connect-dropbox-mcp-server|Find and read files in Dropbox.|Find the contract I saved in March.
+box|Box|Box|Files|Online|Sign in|https://mcp.box.com/mcp|https://developer.box.com/guides/box-mcp|Search and ask about files in Box.|Summarise the newest file in my Reports folder.
+slack|Slack|Slack|Meetings and chat|Online|Sign in|https://mcp.slack.com/mcp|https://docs.slack.dev/ai/slack-mcp-server/|Search Slack and help you write messages.|What did we decide about the launch date?
+calendly|Calendly|Calendly|Meetings and chat|Online|Sign in|https://mcp.calendly.com|https://developer.calendly.com/docs/mcp/calendly-mcp-server|Manage your Calendly bookings.|Who is booked with me tomorrow?
+cal-com|Cal.com|Cal.com|Meetings and chat|Online|Sign in|https://mcp.cal.com/mcp|https://cal.com/mcp|See and change your bookings in Cal.com.|Move my 3 pm call to Friday.
+fireflies|Fireflies|Fireflies|Meetings and chat|Online|Sign in|https://api.fireflies.ai/mcp|https://docs.fireflies.ai/mcp-tools/overview|Search your recorded meetings.|What did I promise to do in yesterday's call?
+granola|Granola|Granola|Meetings and chat|Online|Sign in|https://mcp.granola.ai/mcp|https://docs.granola.ai/help-center/sharing/integrations/mcp|Ask questions about your Granola meeting notes.|List the open questions from my last three meetings.
+tl-dv|tl;dv|tl;dv|Meetings and chat|Online|Sign in|https://mcp.tldv.io/mcp|https://tldv.io/mcp/|Find moments in your recorded calls.|What did the customer say about price?
+intercom|Intercom|Intercom|Business|Online|Sign in|https://mcp.intercom.com/mcp|https://developers.intercom.com/docs/guides/mcp|Look through customer chats in Intercom.|What do people complain about most this week?
+hubspot|HubSpot|HubSpot|Business|Online|Sign in|https://mcp.hubspot.com|https://developers.hubspot.com/ai-tools/mcp|Ask about contacts and deals in HubSpot.|Which deals have been quiet for two weeks?
+attio|Attio|Attio|Business|Online|Sign in|https://mcp.attio.com/mcp|https://docs.attio.com/mcp/overview|Work with your customer list in Attio.|Add a note to the Acme record.
+close|Close|Close|Business|Online|Sign in|https://mcp.close.com/mcp|https://close.com/mcp|Use your sales list in Close.|Who should I call back today?
+apollo|Apollo|Apollo|Business|Online|Sign in|https://mcp.apollo.io/mcp|https://docs.apollo.io/docs/apollo-mcp|Find companies and contacts.|Find small design studios in Spain.
+clay|Clay|Clay|Business|Online|Sign in||https://www.clay.com/mcp|Find and fill in details about companies.|What can you find about this company?
+jotform|Jotform|Jotform|Business|Online|Sign in|https://mcp.jotform.com/mcp|https://docs.jotform.com/mcp/|Make forms and read the answers.|Make a sign-up form for my workshop.
+tally|Tally|Tally|Business|Online|Sign in||https://tally.so/help/mcp|Create Tally forms and see replies.|How many people answered my survey?
+typeform|Typeform|Typeform|Business|Online|Sign in||https://www.typeform.com/mcp|Build forms and understand the answers.|Sum up the comments in my last form.
+zapier|Zapier|Zapier|Business|Online|Sign in||https://zapier.com/mcp|Lets your AI do jobs in thousands of apps.|Save this message as a row in my sheet.
+make|Make|Make|Business|Online|Sign in|https://mcp.make.com/mcp|https://www.make.com/mcp|Runs the automations you built in Make.|Run my weekly report scenario.
+paypal|PayPal|PayPal|Money and payments|Online|Sign in|https://mcp.paypal.com/mcp|https://developer.paypal.com/ai-tools/mcp-server|Make invoices and check payments in PayPal.|Create an invoice for 50 dollars.
+square|Square|Square|Money and payments|Online|Sign in|https://mcp.squareup.com/mcp|https://developer.squareup.com/docs/mcp|Ask about sales and items in Square.|What sold best last weekend?
+plaid|Plaid|Plaid|Money and payments|Online|Sign in|https://mcp.plaid.com/mcp|https://plaid.com/docs/resources/mcp/|Help for developers who use Plaid.|Why did this bank link fail?
+mercury|Mercury|Mercury|Money and payments|Online|Sign in|https://mcp.mercury.com/mcp|https://mercury.com/mcp|Ask about your Mercury business account.|How much did we spend on software last month?
+xero|Xero|Xero|Money and payments|Online|Sign in|https://mcp.xero.com/mcp|https://github.com/XeroAPI/xero-mcp-server|Works with your Xero accounts.|Which invoices are still unpaid?
+coingecko|CoinGecko|CoinGecko|Money and payments|Online|Optional|https://mcp.coingecko.com/mcp|https://docs.coingecko.com/ai-integration/mcp-server|Looks up cryptocurrency prices and data.|What is the price of Bitcoin right now?
+alpha-vantage|Alpha Vantage|Alpha Vantage|Money and payments|Online|Sign in|https://mcp.alphavantage.co/mcp|https://mcp.alphavantage.co/|Looks up share prices and market data.|Show the closing prices for the last five days.
+klaviyo|Klaviyo|Klaviyo|Marketing|Online|Sign in|https://mcp.klaviyo.com/mcp|https://developers.klaviyo.com/en/docs/klaviyo_mcp_server|Ask about your Klaviyo emails and results.|Which email got the most clicks?
+mailchimp|Mailchimp|Mailchimp|Marketing|Online|Sign in|https://mcp.mailchimp.com/mcp|https://mailchimp.com/developer/mcp|Help with Mailchimp.|How did my last campaign do?
+kit|Kit|Kit|Marketing|Online|Sign in||https://kit.com/ai/mcp|Work with your Kit newsletter.|How many people joined this week?
+buffer|Buffer|Buffer|Marketing|Online|Sign in|https://mcp.buffer.com/mcp|https://buffer.com/mcp|Plan and check your social posts.|Put this post in my queue for Monday.
+metricool|Metricool|Metricool|Marketing|Online|Sign in||https://metricool.com/es/mcp-metricool-claude/|See social media results in one place.|What time do my posts do best?
+ahrefs|Ahrefs|Ahrefs|Marketing|Online|Sign in||https://ahrefs.com/seo-mcp|Search and website data from Ahrefs.|Which pages on my site get the most visits?
+semrush|Semrush|Semrush|Marketing|Online|Sign in||https://www.semrush.com/mcp/|Search data from Semrush.|What do people search for about sourdough?
+similarweb|Similarweb|Similarweb|Marketing|Online|Sign in|https://mcp.similarweb.com/mcp|https://developers.similarweb.com/docs/similarweb-mcp|Shows how busy websites are.|Compare visits to these two sites.
+shopify-dev|Shopify Dev|Shopify|Business|Online|None||https://shopify.dev/docs/api/ai-toolkit|Shopify help for people who build shops and apps.|How do I add a custom section to my theme?
+exa|Exa|Exa|Research|Online|Optional|https://mcp.exa.ai/mcp|https://exa.ai/docs/get-started/exa-mcp|Searches the web for your AI.|Find three recent articles about heat pumps.
+firecrawl|Firecrawl|Firecrawl|Research|Online|Optional|https://mcp.firecrawl.dev/mcp|https://docs.firecrawl.dev/mcp-server|Reads web pages and returns clean text.|Read this page and list the key points.
+tavily|Tavily|Tavily|Research|Online|Sign in|https://mcp.tavily.com/mcp|https://docs.tavily.com/documentation/mcp|Web search made for AI.|What changed in this law this year?
+apify|Apify|Apify|Research|Online|Sign in|https://mcp.apify.com|https://docs.apify.com/mcp|Runs ready tools that collect public web data.|Find a tool that reads store opening hours.
+bright-data|Bright Data|Bright Data|Research|Online|Sign in|https://mcp.brightdata.com/mcp|https://docs.brightdata.com/products/mcp-server/overview|Collects public web data.|Compare the price of this product in three shops.
+jina-ai|Jina AI|Jina AI|Research|Online|Optional|https://mcp.jina.ai/mcp|https://github.com/jina-ai/MCP|Reads pages and searches the web.|Turn this page into plain text.
+perplexity|Perplexity|Perplexity|Research|Online|Sign in||https://docs.perplexity.ai/docs/getting-started/integrations/mcp-server|Search the web with Perplexity.|Give me a sourced answer about sleep and screens.
+scite|Scite|Scite|Research|Online|Sign in|https://api.scite.ai/mcp|https://scite.ai/mcp|Finds research papers and how others cited them.|Is there support for this claim?
+consensus|Consensus|Consensus|Research|Online|Sign in|https://mcp.consensus.app/mcp|https://docs.consensus.app/consensus-mcp|Finds answers in research papers.|Does walking after meals help?
+deepwiki|DeepWiki|DeepWiki|Learning|Online|None|https://mcp.deepwiki.com/mcp|https://docs.devin.ai/work-with-devin/deepwiki-mcp|Explains public code projects on GitHub.|Explain how this project is organised.
+svelte|Svelte|Svelte|Learning|Online|None|https://mcp.svelte.dev/mcp|https://svelte.dev/docs/ai/overview|The official Svelte help pages.|Show me how to make a form in Svelte.
+nuxt|Nuxt|Nuxt|Learning|Online|None||https://nuxt.com/docs/4.x/guide/ai/mcp|The official Nuxt help pages.|How do I add a page in Nuxt?
+astro-docs|Astro Docs|Astro|Learning|Online|None||https://docs.astro.build/en/guides/build-with-ai/|The official Astro help pages.|How do I start a blog with Astro?
+browserbase|Browserbase|Browserbase|Browser|Online|Sign in|https://mcp.browserbase.com/mcp|https://www.browserbase.com/mcp|Runs a browser in the cloud for your AI.|Open this page and tell me the opening hours.
+trivago|trivago|trivago|Travel and shopping|Online|None|https://mcp.trivago.com/mcp|https://mcp.trivago.com/docs|Searches hotels on trivago.|Find a hotel in Lisbon under 120 euros.
+instacart|Instacart|Instacart|Travel and shopping|Online|Sign in|https://mcp.instacart.com/mcp|https://docs.instacart.com/developer_platform_api/guide/tutorials/mcp/|Turns recipes into shopping lists. Made for developers.|Make a shopping list for lasagne.
+mapbox|Mapbox|Mapbox|Travel and shopping|Online|Sign in|https://mcp.mapbox.com/mcp|https://docs.mapbox.com/location-ai/mcp-servers/mcp-server/|Finds places and routes.|How long is the walk from the station to the museum?
+elevenlabs|ElevenLabs|ElevenLabs|Video and audio|Online|Sign in||https://elevenlabs.io/mcp|Makes speech and other audio.|Read this paragraph in a calm voice.
+heygen|HeyGen|HeyGen|Video and audio|Online|Sign in|https://mcp.heygen.com/mcp|https://www.heygen.com/docs/mcp/overview|Makes videos with a talking presenter.|Make a 30-second welcome video.
+descript|Descript|Descript|Video and audio|Online|Sign in||https://www.descript.com/mcp|Helps edit video and audio in Descript.|Remove the filler words from my recording.
+fal|fal|fal|Video and audio|Online|Sign in|https://mcp.fal.ai/mcp|https://fal.ai/mcp|Runs many picture and video AI models.|Make a picture of a red bicycle in the rain.
+replicate|Replicate|Replicate|Video and audio|Online|Sign in|https://mcp.replicate.com/mcp|https://replicate.com/docs/reference/mcp|Runs open AI models.|Find a model that removes noise from photos.
+posthog|PostHog|PostHog|Data|Online|Sign in|https://mcp.posthog.com/mcp|https://posthog.com/docs/model-context-protocol|Ask how people use your product.|How many people signed up yesterday?
+amplitude|Amplitude|Amplitude|Data|Online|Sign in|https://mcp.amplitude.com/mcp|https://amplitude.com/docs/amplitude-ai/amplitude-mcp|Ask questions about your product numbers.|Where do people stop in the sign-up steps?
+mixpanel|Mixpanel|Mixpanel|Data|Online|Sign in|https://mcp.mixpanel.com/mcp|https://docs.mixpanel.com/docs/mcp|Ask questions about your Mixpanel data.|Which feature is used the most?
+mongodb|MongoDB|MongoDB|Data|Online|Sign in|https://mcp.mongodb.com/mcp|https://www.mongodb.com/docs/mcp-server/|Look inside MongoDB databases.|How many orders came in last week?
+elastic|Elastic|Elastic|Data|Online|Sign in|https://mcp.elastic.co/mcp|https://www.elastic.co/mcp|Search data you keep in Elastic.|Find errors from the last hour.
+motherduck|MotherDuck|MotherDuck|Data|Online|Sign in||https://motherduck.com/docs/sql-reference/mcp/|Ask questions about your data in plain words.|What is the average order value by month?
+planetscale|PlanetScale|PlanetScale|Data|Online|Sign in||https://planetscale.com/docs/mcp-server|Look at PlanetScale databases.|Which queries are slow today?
+prisma|Prisma|Prisma|Data|Online|Sign in|https://mcp.prisma.io/mcp|https://www.prisma.io/mcp|Create and manage Prisma databases.|Make a new database for my test app.
+upstash|Upstash|Upstash|Data|Online|Sign in|https://mcp.upstash.com/mcp|https://upstash.com/docs/agent-resources/mcp|Manage Upstash databases.|List my databases and their size.
+redis|Redis|Redis|Data|On your computer|Sign in||https://redis.io/docs/latest/integrate/redis-mcp/|Lets your AI read and write Redis data.|What is stored under this key?
+qdrant|Qdrant|Qdrant|Data|On your computer|None||https://github.com/qdrant/mcp-server-qdrant|Gives your AI a memory it can search.|Remember that my sister's birthday is in May.
+gitlab|GitLab|GitLab|Coding|Online|Sign in||https://docs.gitlab.com/user/model_context_protocol/mcp_server/|Work with GitLab projects.|Which merge requests are waiting for me?
+circleci|CircleCI|CircleCI|Coding|Online|Sign in||https://circleci.com/product/mcp/|Explains why a build failed in CircleCI.|Why did my last build fail?
+buildkite|Buildkite|Buildkite|Coding|Online|Sign in|https://mcp.buildkite.com/mcp|https://buildkite.com/docs/apis/mcp-server|Looks at Buildkite builds.|Show the slowest step in my last build.
+netlify|Netlify|Netlify|Coding|Online|Sign in|https://mcp.netlify.com/mcp|https://docs.netlify.com/build/build-with-ai/agent-setup-guides/agent-setup-overview/#mcp-server-support|Put sites online with Netlify.|Put this folder online.
+render|Render|Render|Coding|Online|Sign in|https://mcp.render.com/mcp|https://render.com/docs/mcp-server|Manage apps hosted on Render.|Is my web service healthy?
+railway|Railway|Railway|Coding|Online|Sign in|https://mcp.railway.com/mcp|https://docs.railway.com/ai/mcp-server|Set up and check apps on Railway.|Show the last errors from my app.
+digitalocean|DigitalOcean|DigitalOcean|Coding|Online|Sign in|https://mcp.digitalocean.com/mcp|https://docs.digitalocean.com/reference/mcp/|Manage DigitalOcean servers and apps.|List my servers and what they cost.
+heroku|Heroku|Heroku|Coding|Online|Sign in|https://mcp.heroku.com/mcp|https://devcenter.heroku.com/articles/heroku-mcp-server|Manage Heroku apps.|Restart my test app.
+fly-io|Fly.io|Fly.io|Coding|Online|Sign in|https://mcp.fly.io|https://docs.fly.io/model-context-protocol|Work with apps on Fly.io.|Where is my app running?
+cloudflare|Cloudflare|Cloudflare|Coding|Online|Sign in|https://mcp.cloudflare.com/mcp|https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/|Manage your Cloudflare account.|Are there errors on my site today?
+convex|Convex|Convex|Coding|On your computer|Sign in||https://docs.convex.dev/ai/convex-mcp-server|Lets your AI look at a Convex app.|What tables does my app have?
+firebase|Firebase|Google|Coding|On your computer|Sign in||https://firebase.google.com/docs/ai-assistance/mcp-server|Helps set up Firebase projects.|Add sign-in to my Firebase app.
+expo|Expo|Expo|Coding|Online|Sign in|https://mcp.expo.dev/mcp|https://docs.expo.dev/mcp/|Help with building phone apps in Expo.|Add a camera screen to my app.
+shadcn-ui|shadcn/ui|shadcn/ui|Coding|On your computer|None||https://ui.shadcn.com/docs/mcp|Finds and adds ready screen parts.|Add a date picker to my page.
+replit|Replit|Replit|Coding|Online|Sign in|https://mcp.replit.com/mcp|https://replit.com/mcp|Build apps in Replit from your AI.|Make a small tip calculator.
+postman|Postman|Postman|Coding|Online|Sign in|https://mcp.postman.com/mcp|https://learning.postman.com/docs/reference/postman-api/postman-mcp-server/overview/|Work with your Postman API requests.|Test all requests in my collection.
+resend|Resend|Resend|Coding|Online|Sign in|https://mcp.resend.com/mcp|https://resend.com/mcp|Send emails from your app.|Send a test email to me.
+twilio-docs|Twilio Docs|Twilio|Coding|Online|None|https://mcp.twilio.com/mcp|https://www.twilio.com/docs/ai/mcp|Finds answers in Twilio's help for developers.|How do I send a text message?
+clerk|Clerk|Clerk|Coding|Online|None|https://mcp.clerk.com/mcp|https://clerk.com/docs/guides/ai/mcp/clerk-mcp-server|Shows how to add sign-in with Clerk.|Add a sign-in page to my Next.js app.
+workos|WorkOS|WorkOS|Coding|Online|Sign in|https://mcp.workos.com/mcp|https://workos.com/docs/mcp|Manage your WorkOS setup.|List the organisations in my account.
+datadog|Datadog|Datadog|Monitoring|Online|Sign in||https://docs.datadoghq.com/mcp_server/|Ask about errors and slow parts of your app.|What broke in the last hour?
+grafana|Grafana|Grafana|Monitoring|Online|Sign in|https://mcp.grafana.com/mcp|https://grafana.com/docs/grafana-cloud/ai-tools/mcp-servers/oss-mcp/|Ask about your Grafana charts.|Show me the busiest hour today.
+new-relic|New Relic|New Relic|Monitoring|Online|Sign in|https://mcp.newrelic.com/mcp|https://docs.newrelic.com/docs/agentic-ai/mcp/overview/|Ask how well your app is running.|Which page is the slowest?
+honeycomb|Honeycomb|Honeycomb|Monitoring|Online|Sign in|https://mcp.honeycomb.io/mcp|https://docs.honeycomb.io/integrations/mcp/concepts|Find out why an app is slow.|What changed before the errors started?
+pagerduty|PagerDuty|PagerDuty|Monitoring|Online|Sign in|https://mcp.pagerduty.com/mcp|https://docs.pagerduty.com/ai-automation/advance/pagerduty-mcp-server|See alerts and who is on call.|Who is on call tonight?
+incident-io|incident.io|incident.io|Monitoring|Online|Sign in|https://mcp.incident.io/mcp|https://docs.incident.io/ai/remote-mcp|Look at and manage incidents.|Summarise last week's incidents.
+launchdarkly|LaunchDarkly|LaunchDarkly|Monitoring|Online|Sign in|https://mcp.launchdarkly.com/mcp|https://launchdarkly.com/docs/home/getting-started/mcp|Turn features in your app on or off.|Which features are on for everyone?
+snyk|Snyk|Snyk|Monitoring|On your computer|Sign in||https://docs.snyk.io/agent-security/agentic-security-with-snyk-studio/quickstart-guides|Checks code for known security problems.|Check this project for risky packages.
+sanity|Sanity|Sanity|Websites and content|Online|Sign in|https://mcp.sanity.io/mcp|https://www.sanity.io/docs/ai/mcp-server|Edit content you keep in Sanity.|Write a draft post about our new opening hours.
+prismic|Prismic|Prismic|Websites and content|Online|Sign in|https://mcp.prismic.io/mcp|https://prismic.io/docs/mcp|Work with a Prismic website.|List the pages that have no description.
+mintlify|Mintlify|Mintlify|Websites and content|Online|Sign in|https://mcp.mintlify.com/mcp|https://www.mintlify.com/docs/ai/model-context-protocol|Help pages made with Mintlify, ready for AI.|Find the page about refunds.
+gitbook|GitBook|GitBook|Websites and content|Online|Sign in|https://mcp.gitbook.com/mcp|https://gitbook.com/docs/ai-for-your-readers/mcp-servers-for-published-docs|Lets AI read GitBook help pages.|What do our docs say about exports?

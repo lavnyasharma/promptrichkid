@@ -1,0 +1,233 @@
+[
+ {
+  "slug": "notion",
+  "name": "Notion",
+  "by": "Notion",
+  "cat": "Productivity",
+  "at": "https://mcp.notion.com/mcp",
+  "auth": "Sign in",
+  "line": "Search, read and write your Notion pages.",
+  "ask": "Find my meeting notes from last week and list the to-dos.",
+  "kind": "Online"
+ },
+ {
+  "slug": "linear",
+  "name": "Linear",
+  "by": "Linear",
+  "cat": "Productivity",
+  "at": "https://mcp.linear.app/mcp",
+  "auth": "Sign in",
+  "line": "Find, create and update tasks in Linear.",
+  "ask": "Show my open issues, most urgent first.",
+  "kind": "Online"
+ },
+ {
+  "slug": "atlassian",
+  "name": "Atlassian",
+  "by": "Atlassian",
+  "cat": "Productivity",
+  "at": "https://mcp.atlassian.com/v1/mcp",
+  "auth": "Sign in",
+  "line": "Work with Jira tasks and Confluence pages.",
+  "ask": "Summarize the page about our launch plan.",
+  "kind": "Online"
+ },
+ {
+  "slug": "airtable",
+  "name": "Airtable",
+  "by": "Airtable",
+  "cat": "Productivity",
+  "at": "https://mcp.airtable.com/mcp",
+  "auth": "Sign in",
+  "line": "Read and update your Airtable bases.",
+  "ask": "Which rows are missing an email address?",
+  "kind": "Online"
+ },
+ {
+  "slug": "github",
+  "name": "GitHub",
+  "by": "GitHub",
+  "cat": "Coding",
+  "at": "https://api.githubcopilot.com/mcp/",
+  "auth": "Sign in",
+  "line": "Read code, issues and pull requests.",
+  "ask": "Explain what this project does in simple words.",
+  "kind": "Online"
+ },
+ {
+  "slug": "supabase",
+  "name": "Supabase",
+  "by": "Supabase",
+  "cat": "Coding",
+  "at": "https://mcp.supabase.com/mcp",
+  "auth": "Sign in",
+  "line": "Manage a Supabase database and project.",
+  "ask": "List my tables and what each one is for.",
+  "kind": "Online"
+ },
+ {
+  "slug": "neon",
+  "name": "Neon",
+  "by": "Neon",
+  "cat": "Coding",
+  "at": "https://mcp.neon.tech/mcp",
+  "auth": "Sign in",
+  "line": "Manage Neon Postgres databases.",
+  "ask": "Create a test copy of my database.",
+  "kind": "Online"
+ },
+ {
+  "slug": "vercel",
+  "name": "Vercel",
+  "by": "Vercel",
+  "cat": "Coding",
+  "at": "https://mcp.vercel.com",
+  "auth": "Sign in",
+  "line": "Look at your Vercel projects and deployments.",
+  "ask": "Why did my last deployment fail?",
+  "kind": "Online"
+ },
+ {
+  "slug": "sentry",
+  "name": "Sentry",
+  "by": "Sentry",
+  "cat": "Coding",
+  "at": "https://mcp.sentry.dev/mcp",
+  "auth": "Sign in",
+  "line": "Look into errors from your app.",
+  "ask": "What broke the most this week?",
+  "kind": "Online"
+ },
+ {
+  "slug": "context7",
+  "name": "Context7",
+  "by": "Upstash",
+  "cat": "Coding",
+  "at": "https://mcp.context7.com/mcp",
+  "auth": "None",
+  "line": "Give your AI current docs for code libraries.",
+  "ask": "Use Context7 to show how routing works in Next.js.",
+  "kind": "Online"
+ },
+ {
+  "slug": "cloudflare-docs",
+  "name": "Cloudflare Docs",
+  "by": "Cloudflare",
+  "cat": "Learning",
+  "at": "https://docs.mcp.cloudflare.com/mcp",
+  "auth": "None",
+  "line": "Search Cloudflare's own help pages.",
+  "ask": "How do I add a custom domain?",
+  "kind": "Online"
+ },
+ {
+  "slug": "microsoft-learn",
+  "name": "Microsoft Learn",
+  "by": "Microsoft",
+  "cat": "Learning",
+  "at": "https://learn.microsoft.com/api/mcp",
+  "auth": "None",
+  "line": "Search Microsoft's official guides.",
+  "ask": "Teach me Excel pivot tables from Microsoft's docs.",
+  "kind": "Online"
+ },
+ {
+  "slug": "hugging-face",
+  "name": "Hugging Face",
+  "by": "Hugging Face",
+  "cat": "Learning",
+  "at": "https://huggingface.co/mcp",
+  "auth": "Optional",
+  "line": "Search AI models, datasets and demos.",
+  "ask": "Find a small model that can summarize text.",
+  "kind": "Online"
+ },
+ {
+  "slug": "figma",
+  "name": "Figma",
+  "by": "Figma",
+  "cat": "Design",
+  "at": "https://mcp.figma.com/mcp",
+  "auth": "Sign in",
+  "line": "Let your AI read a Figma design.",
+  "ask": "Turn this frame into a web page.",
+  "kind": "Online"
+ },
+ {
+  "slug": "canva",
+  "name": "Canva",
+  "by": "Canva",
+  "cat": "Design",
+  "at": "https://mcp.canva.com/mcp",
+  "auth": "Sign in",
+  "line": "Find and make Canva designs from chat.",
+  "ask": "Make a birthday poster in my style.",
+  "kind": "Online"
+ },
+ {
+  "slug": "webflow",
+  "name": "Webflow",
+  "by": "Webflow",
+  "cat": "Design",
+  "at": "https://mcp.webflow.com/mcp",
+  "auth": "Sign in",
+  "line": "Work on Webflow sites and content.",
+  "ask": "List pages with no description.",
+  "kind": "Online"
+ },
+ {
+  "slug": "stripe",
+  "name": "Stripe",
+  "by": "Stripe",
+  "cat": "Business",
+  "at": "https://mcp.stripe.com",
+  "auth": "Sign in",
+  "line": "Look up payments and customers in Stripe.",
+  "ask": "How many sales did I get yesterday?",
+  "kind": "Online"
+ },
+ {
+  "slug": "playwright",
+  "name": "Playwright",
+  "by": "Microsoft",
+  "cat": "Browser",
+  "at": "npx @playwright/mcp@latest",
+  "auth": "None",
+  "line": "Let your AI use a web browser.",
+  "ask": "Open my site and check that every button works.",
+  "kind": "On your computer"
+ },
+ {
+  "slug": "chrome-devtools",
+  "name": "Chrome DevTools",
+  "by": "Google",
+  "cat": "Browser",
+  "at": "npx chrome-devtools-mcp@latest",
+  "auth": "None",
+  "line": "Let your AI find out why a page is slow or broken.",
+  "ask": "Why does this page load slowly?",
+  "kind": "On your computer"
+ },
+ {
+  "slug": "filesystem",
+  "name": "Filesystem",
+  "by": "MCP project",
+  "cat": "Files",
+  "at": "npx -y @modelcontextprotocol/server-filesystem /path/to/one-folder",
+  "auth": "None",
+  "line": "Let your AI read and edit files in one folder.",
+  "ask": "Sort these files into folders by topic.",
+  "kind": "On your computer"
+ },
+ {
+  "slug": "memory",
+  "name": "Memory",
+  "by": "MCP project",
+  "cat": "Files",
+  "at": "npx -y @modelcontextprotocol/server-memory",
+  "auth": "None",
+  "line": "Give your AI a simple memory that stays on your computer.",
+  "ask": "Remember that I like short answers.",
+  "kind": "On your computer"
+ }
+]

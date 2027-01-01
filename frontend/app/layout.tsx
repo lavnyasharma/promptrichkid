@@ -15,6 +15,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'),
     title: { default: `${s.name}: ${s.tagline}`, template: `%s | ${s.name}` }, description: s.description,
+    ...(process.env.HIDE_FROM_SEARCH ? { robots: { index: false, follow: false } } : {}), // Set while the site is on a test address
     icons: { icon: [{ url: '/brand/favicon.svg', type: 'image/svg+xml' }, { url: '/brand/favicon.ico' }], apple: '/brand/apple-touch-icon.png' },
     openGraph: { siteName: s.name, type: 'website', images: ['/brand/share.png'] }, twitter: { card: 'summary_large_image' },
     ...(s.google.ads ? { other: { 'google-adsense-account': `ca-${s.google.ads}` } } : {}), // How AdSense checks that the site is ours

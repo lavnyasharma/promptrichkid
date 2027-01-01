@@ -1,0 +1,170 @@
+# web address | name | made by | topic | GitHub project | folder | install name | line | example question
+impeccable|Impeccable|Paul Bakaus|Design|pbakaus/impeccable|plugin/skills/impeccable|impeccable|Redesigns and polishes web pages.|Make this landing page look less generic.
+taste-design|Good taste for Stitch|Google|Design|google-labs-code/stitch-skills|plugins/stitch-utilities/skills/taste-design|taste-design|Writes design rules so Google Stitch avoids a generic look.|Write design rules for a calm bakery website.
+stitch-generate-design|Screens with Stitch|Google|Design|google-labs-code/stitch-skills|plugins/stitch-design/skills/generate-design|stitch::generate-design|Makes app screens from a description or picture.|Design a login screen for a plant shop.
+enhance-prompt|Better design prompts|Google|Design|google-labs-code/stitch-skills|plugins/stitch-utilities/skills/enhance-prompt|enhance-prompt|Turns a vague idea into a clear design prompt.|Improve this: a nice page for my gym.
+extract-design-md|Design rules from code|Google|Design|google-labs-code/stitch-skills|plugins/stitch-design/skills/extract-design-md|stitch::extract-design-md|Reads a website's code and writes down its colours and fonts.|Write a design guide from this project.
+figma-design-to-code|Figma to code|Figma|Design|figma/mcp-server-guide|skills/figma-design-to-code|figma-design-to-code|Turns a Figma design into working code.|Build this Figma frame as a web page.
+figma-generate-design|Pages into Figma|Figma|Design|figma/mcp-server-guide|skills/figma-generate-design|figma-generate-design|Puts a page from your app into Figma.|Put my home page into Figma so I can edit it.
+figma-generate-library|Figma design system|Figma|Design|figma/mcp-server-guide|skills/figma-generate-library|figma-generate-library|Builds colours, type and parts in Figma from your code.|Make a Figma library from my buttons and colours.
+figma-generate-diagram|Diagrams in FigJam|Figma|Design|figma/mcp-server-guide|skills/figma-generate-diagram|figma-generate-diagram|Draws flowcharts and other diagrams.|Draw the steps of a customer order.
+figma-use-figjam|FigJam boards|Figma|Design|figma/mcp-server-guide|skills/figma-use-figjam|figma-use-figjam|Adds to and reads FigJam boards.|Group these ideas on my board.
+frontend-ui-engineering|Solid web screens|Addy Osmani|Design|addyosmani/agent-skills|skills/frontend-ui-engineering|frontend-ui-engineering|Builds tidy screens that work for everyone.|Build a settings page that works on phones.
+ui-prototype|Compare design ideas|Emil Kowalski|Design|emilkowalski/skills|skills/prototype|prototype|Builds several versions so you can pick one.|Show me three different pricing sections.
+ui-research|Design research|Emil Kowalski|Design|emilkowalski/skills|skills/ui-research|ui-research|Looks at how good products solved the same problem.|How do the best apps design a date picker?
+learn-taste|Remember my taste|Emil Kowalski|Design|emilkowalski/skills|skills/learn-taste|learn-taste|Saves your design corrections as rules for next time.|Save what I corrected today as design rules.
+fix-layout-shift|Stop jumping pages|Emil Kowalski|Design|emilkowalski/skills|skills/fix-layout-shift|fix-layout-shift|Fixes pages that jump while they load.|My page jumps when the images load. Fix it.
+canva-design-feedback|Canva design feedback|Canva|Design|canva-sdks/canva-claude-skills|plugins/canva/skills/canva-design-feedback|canva-design-feedback|Tells you what to improve in a Canva design.|What should I fix on this poster?
+canva-create-flyer|Canva flyer|Canva|Design|canva-sdks/canva-claude-skills|plugins/canva/skills/canva-create-flyer|canva-create-flyer|Makes a one-page flyer you can edit in Canva.|Make a flyer for a school fair on Saturday.
+apple-design|Apple-style motion|Emil Kowalski|Phone and Mac design|emilkowalski/skills|skills/apple-design|apple-design|Brings Apple's smooth, physical feel to websites.|Make this bottom sheet feel like an iPhone one.
+ios-design-guidelines|iPhone design rules|ehmo|Phone and Mac design|ehmo/platform-design-skills|skills/ios|ios-design-guidelines|Checks an iPhone app against Apple's design guidelines.|Does this screen follow Apple's rules?
+ipados-design-guidelines|iPad design rules|ehmo|Phone and Mac design|ehmo/platform-design-skills|skills/ipados|ipados-design-guidelines|Helps an app make good use of an iPad.|Make this layout work well on an iPad.
+macos-design-guidelines|Mac design rules|ehmo|Phone and Mac design|ehmo/platform-design-skills|skills/macos|macos-design-guidelines|Helps a Mac app feel at home on a Mac.|What menus should my Mac app have?
+watchos-design-guidelines|Apple Watch design rules|ehmo|Phone and Mac design|ehmo/platform-design-skills|skills/watchos|watchos-design-guidelines|Helps you design for a very small screen.|Simplify this workout screen for a watch.
+android-design-guidelines|Android design rules|ehmo|Phone and Mac design|ehmo/platform-design-skills|skills/android|android-design-guidelines|Checks an app against Google's Material Design.|Review this screen for Android.
+figma-swiftui|Figma and SwiftUI|Figma|Phone and Mac design|figma/mcp-server-guide|skills/figma-swiftui|figma-swiftui|Moves designs between Figma and iPhone code.|Turn this Figma screen into SwiftUI.
+expo-native-ui|Native Expo screens|Expo|Phone and Mac design|expo/skills|plugins/expo/skills/expo-native-ui|expo-native-ui|Builds phone screens that feel native.|Build a profile screen for my Expo app.
+expo-design-system|Expo app styles|Expo|Phone and Mac design|expo/skills|plugins/expo/skills/expo-design-system|expo-design-system|Gives an Expo app one clear set of colours and parts.|Make all my buttons match.
+improve-animations|Improve animations|Emil Kowalski|Animation|emilkowalski/skills|skills/improve-animations|improve-animations|Reviews and fixes the motion you already have.|Which animations here feel slow?
+choreograph|Move things together|Emil Kowalski|Animation|emilkowalski/skills|skills/choreograph|choreograph|Plans how several things move as one.|Animate this list so it feels like one motion.
+gestures|Swipe and drag|Emil Kowalski|Animation|emilkowalski/skills|skills/gestures|gestures|Builds swipes that follow your finger.|Let people swipe this card away.
+animate-expo|Phone app animation|Emil Kowalski|Animation|emilkowalski/skills|skills/animate-expo|animate-expo|Smooth animation for Expo and React Native apps.|Animate this card when it opens.
+expo-animation|Expo animation|Expo|Animation|expo/skills|plugins/expo/skills/expo-animation|expo-animation|Expo's own guide to motion in phone apps.|Add a gentle loading animation.
+react-view-transitions|Smooth page changes|Vercel|Animation|vercel-labs/agent-skills|skills/react-view-transitions|vercel-react-view-transitions|Makes moving between pages feel smooth in React.|Fade between my gallery and photo page.
+figma-implement-motion|Figma motion to code|Figma|Animation|figma/mcp-server-guide|skills/figma-implement-motion|figma-implement-motion|Turns motion made in Figma into code.|Build this Figma animation on my page.
+gsap-core|GSAP basics|GSAP|Animation|greensock/gsap-skills|skills/gsap-core|gsap-core|The official guide to animating with GSAP.|Slide these three boxes in, one by one.
+gsap-scrolltrigger|Scroll animation|GSAP|Animation|greensock/gsap-skills|skills/gsap-scrolltrigger|gsap-scrolltrigger|Animates things as people scroll.|Reveal each section as I scroll.
+gsap-timeline|Animation timelines|GSAP|Animation|greensock/gsap-skills|skills/gsap-timeline|gsap-timeline|Plays several animations in order.|Play the logo, then the title, then the button.
+gsap-react|GSAP in React|GSAP|Animation|greensock/gsap-skills|skills/gsap-react|gsap-react|Uses GSAP safely inside React.|Add a GSAP entrance to this React page.
+figma-use-slides|Figma Slides|Figma|Documents|figma/mcp-server-guide|skills/figma-use-slides|figma-use-slides|Creates and edits Figma Slides.|Make five slides from these notes.
+jupyter-notebook|Jupyter notebooks|OpenAI|Documents|openai/skills|skills/.curated/jupyter-notebook|jupyter-notebook|Makes notebooks for data and lessons.|Make a notebook that explains averages.
+obsidian-markdown|Obsidian notes|Steph Ango|Documents|kepano/obsidian-skills|plugins/obsidian/skills/obsidian-markdown|obsidian-markdown|Writes notes with links that work in Obsidian.|Turn this text into linked Obsidian notes.
+obsidian-bases|Obsidian tables|Steph Ango|Documents|kepano/obsidian-skills|plugins/obsidian/skills/obsidian-bases|obsidian-bases|Makes tables and lists from your notes.|Make a reading list table from my book notes.
+json-canvas|Obsidian canvas|Steph Ango|Documents|kepano/obsidian-skills|plugins/obsidian/skills/json-canvas|json-canvas|Draws boards of connected cards.|Make a board of the people in this story.
+copywriting|Web page copy|Corey Haines|Writing|coreyhaines31/marketingskills|skills/copywriting|copywriting|Writes words for home and sales pages.|Write a headline for my dog walking page.
+copy-editing|Edit my copy|Corey Haines|Writing|coreyhaines31/marketingskills|skills/copy-editing|copy-editing|Tightens and proofreads text you wrote.|Cut this text in half. Keep my voice.
+writing-shape|Shape an article|Matt Pocock|Writing|mattpocock/skills|skills/in-progress/writing-shape|writing-shape|Builds an article with you, paragraph by paragraph.|Turn these rough notes into an article.
+writing-beats|Story order|Matt Pocock|Writing|mattpocock/skills|skills/in-progress/writing-beats|writing-beats|Puts ideas in an order that is easy to follow.|What order should these points go in?
+marketing-ideas|Marketing ideas|Corey Haines|Marketing|coreyhaines31/marketingskills|skills/marketing-ideas|marketing-ideas|Suggests ways to get noticed.|Give me ten cheap ways to find customers.
+marketing-plan|Marketing plan|Corey Haines|Marketing|coreyhaines31/marketingskills|skills/marketing-plan|marketing-plan|Writes a full plan you can follow.|Write a three-month plan for my bakery.
+content-strategy|What to write about|Corey Haines|Marketing|coreyhaines31/marketingskills|skills/content-strategy|content-strategy|Picks topics worth your time.|What should I post about this month?
+social-posts|Social posts|Corey Haines|Marketing|coreyhaines31/marketingskills|skills/social|social|Plans and writes posts for each network.|Turn this article into five posts.
+email-series|Email series|Corey Haines|Marketing|coreyhaines31/marketingskills|skills/emails|emails|Plans the emails people get after they join.|Write three welcome emails.
+cold-email|First emails|Corey Haines|Marketing|coreyhaines31/marketingskills|skills/cold-email|cold-email|Writes short emails to people you do not know.|Write a short email to a local cafe owner.
+seo-audit|Search check-up|Corey Haines|Marketing|coreyhaines31/marketingskills|skills/seo-audit|seo-audit|Finds why a page does not show up in search.|Why is this page not on Google?
+ai-seo|Be found by AI|Corey Haines|Marketing|coreyhaines31/marketingskills|skills/ai-seo|ai-seo|Helps AI answers mention your site.|How can I get ChatGPT to mention my shop?
+seo-aeo-best-practices|Search best practices|Sanity|Marketing|sanity-io/agent-toolkit|skills/seo-aeo-best-practices|seo-aeo-best-practices|Covers titles, sitemaps and search labels.|Check the titles and descriptions on my site.
+better-landing-page|More sign-ups|Corey Haines|Marketing|coreyhaines31/marketingskills|skills/cro|cro|Finds why visitors leave without acting.|Why does nobody fill in this form?
+ad-creative|Ad ideas|Corey Haines|Marketing|coreyhaines31/marketingskills|skills/ad-creative|ad-creative|Writes and compares ads.|Write five short ads for my course.
+product-launch|Plan a launch|Corey Haines|Marketing|coreyhaines31/marketingskills|skills/launch|launch|Plans the days around a launch.|Plan a launch for my small app.
+lead-magnets|Free gifts for emails|Corey Haines|Marketing|coreyhaines31/marketingskills|skills/lead-magnets|lead-magnets|Ideas for what to give when people join your list.|What could I give away to get sign-ups?
+comparison-pages|Comparison pages|Corey Haines|Marketing|coreyhaines31/marketingskills|skills/competitors|competitors|Writes fair "this or that" pages.|Compare my app with its two rivals.
+marketing-psychology|Why people buy|Corey Haines|Marketing|coreyhaines31/marketingskills|skills/marketing-psychology|marketing-psychology|Explains how buyers think.|Why would someone pick the middle price?
+referrals|Word of mouth|Corey Haines|Marketing|coreyhaines31/marketingskills|skills/referrals|referrals|Plans rewards for people who bring friends.|Plan a bring-a-friend offer for my gym.
+canva-social-media-campaign|Canva campaign|Canva|Marketing|canva-sdks/canva-claude-skills|plugins/canva/skills/canva-social-media-campaign|canva-social-media-campaign|Makes a matching set of posts in Canva.|Make a week of posts for my sale.
+canva-instagram-post|Canva Instagram post|Canva|Marketing|canva-sdks/canva-claude-skills|plugins/canva/skills/canva-instagram-post|canva-instagram-post|Makes a post, story or carousel you can edit.|Make a carousel with five study tips.
+canva-resize-for-social-media|Resize for every app|Canva|Marketing|canva-sdks/canva-claude-skills|plugins/canva/skills/canva-resize-for-social-media|canva-resize-for-social-media|Turns one design into the right sizes.|Resize this for TikTok and LinkedIn.
+canva-thumbnail-maker|YouTube thumbnails|Canva|Video and audio|canva-sdks/canva-claude-skills|plugins/canva/skills/canva-thumbnail-maker|canva-thumbnail-maker|Makes a thumbnail from your video.|Make a thumbnail for my cooking video.
+remotion-create|Start a code video|Remotion|Video and audio|remotion-dev/skills|skills/remotion-create|remotion-create|Starts a new video made with code.|Make a ten-second intro with my name.
+remotion-best-practices|Remotion guide|Remotion|Video and audio|remotion-dev/skills|skills/remotion-best-practices|remotion-best-practices|The official guide to videos made with code.|Improve this Remotion video.
+remotion-captions|Video captions|Remotion|Video and audio|remotion-dev/skills|skills/remotion-captions|remotion-captions|Adds styled captions to a Remotion video.|Add large captions to this video.
+remotion-maps|Map videos|Remotion|Video and audio|remotion-dev/skills|skills/remotion-maps|remotion-maps|Makes videos with moving maps.|Animate my trip from Rome to Paris.
+elevenlabs-text-to-speech|Text to speech|ElevenLabs|Video and audio|elevenlabs/skills|text-to-speech|text-to-speech|Reads text aloud in a natural voice.|Read this story in a warm voice.
+elevenlabs-speech-to-text|Speech to text|ElevenLabs|Video and audio|elevenlabs/skills|speech-to-text|speech-to-text|Turns a recording into text or subtitles.|Make subtitles for this video.
+elevenlabs-music|Make music|ElevenLabs|Video and audio|elevenlabs/skills|music|music|Makes songs and background music.|Make calm piano music, one minute long.
+elevenlabs-sound-effects|Sound effects|ElevenLabs|Video and audio|elevenlabs/skills|sound-effects|sound-effects|Makes a sound from a description.|Make the sound of rain on a tent.
+elevenlabs-dubbing|Dub a video|ElevenLabs|Video and audio|elevenlabs/skills|dubbing|dubbing|Puts your video into another language.|Dub this clip into Spanish.
+elevenlabs-voice-isolator|Remove noise|ElevenLabs|Video and audio|elevenlabs/skills|voice-isolator|voice-isolator|Takes background noise out of speech.|Remove the traffic noise from this recording.
+elevenlabs-agents|Talking assistants|ElevenLabs|Video and audio|elevenlabs/skills|agents|agents|Builds an assistant people can speak to.|Make a voice helper that answers shop questions.
+openai-speech|OpenAI speech|OpenAI|Video and audio|openai/skills|skills/.curated/speech|speech|Makes spoken audio with OpenAI voices.|Turn this page into an audio file.
+openai-transcribe|OpenAI transcribe|OpenAI|Video and audio|openai/skills|skills/.curated/transcribe|transcribe|Writes out a recording and who spoke.|Write out this interview with names.
+imagegen|Make pictures|OpenAI|Video and audio|openai/skills|skills/.system/imagegen|imagegen|Makes or edits pictures with OpenAI.|Make a picture of a fox reading a book.
+wp-block-themes|WordPress themes|WordPress|Websites|WordPress/agent-skills|skills/wp-block-themes|wp-block-themes|Builds and fixes WordPress block themes.|Change the fonts across my theme.
+wp-plugin-development|WordPress plugins|WordPress|Websites|WordPress/agent-skills|skills/wp-plugin-development|wp-plugin-development|Helps you write a safe plugin.|Write a plugin that shows opening hours.
+wp-performance|Faster WordPress|WordPress|Websites|WordPress/agent-skills|skills/wp-performance|wp-performance|Finds what makes a WordPress site slow.|Why is my WordPress site slow?
+wp-playground|Try WordPress safely|WordPress|Websites|WordPress/agent-skills|skills/wp-playground|wp-playground|Runs a test copy of WordPress.|Test this plugin without touching my site.
+webflow-site-audit|Webflow check-up|Webflow|Websites|webflow/webflow-skills|plugins/webflow-skills/skills/site-audit|webflow-mcp:site-audit|Checks the health of a Webflow site.|Check my Webflow site and list the top fixes.
+webflow-link-checker|Broken links in Webflow|Webflow|Websites|webflow/webflow-skills|plugins/webflow-skills/skills/link-checker|webflow-mcp:link-checker|Finds and fixes broken links.|Find every broken link on my site.
+webflow-asset-audit|Webflow picture names|Webflow|Websites|webflow/webflow-skills|plugins/webflow-skills/skills/asset-audit|webflow-mcp:asset-audit|Finds pictures with no description or a poor name.|Which pictures have no description?
+shopify|Shopify helper|Shopify|Websites|Shopify/shopify-ai-toolkit|skills/shopify|shopify|The official helper for building on Shopify.|Add a size guide to my product page.
+shadcn|shadcn/ui parts|shadcn|Websites|shadcn-ui/ui|skills/shadcn|shadcn|Adds and fixes ready screen parts.|Add a menu that opens on phones.
+web-quality-audit|Website quality check|Addy Osmani|Websites|addyosmani/web-quality-skills|skills/web-quality-audit|web-quality-audit|Checks speed, search and access together.|Check my site and list what to fix first.
+web-performance|Faster pages|Addy Osmani|Websites|addyosmani/web-quality-skills|skills/performance|performance|Makes web pages load faster.|Make my home page load faster.
+web-accessibility|Pages for everyone|Addy Osmani|Websites|addyosmani/web-quality-skills|skills/accessibility|accessibility|Makes sites work for people with disabilities.|Can someone use this page without a mouse?
+web-seo|Search basics for sites|Addy Osmani|Websites|addyosmani/web-quality-skills|skills/seo|seo|Fixes titles, descriptions and search labels.|Fix the search labels on my pages.
+web-perf|Page speed test|Cloudflare|Websites|cloudflare/skills|skills/web-perf|web-perf|Measures a page and explains what is slow.|Why does this page take five seconds?
+vercel-optimize|Lower Vercel costs|Vercel|Hosting and data|vercel-labs/agent-skills|skills/vercel-optimize|vercel-optimize|Finds ways to spend less and load faster on Vercel.|What is using most of my Vercel plan?
+netlify-deploy|Put a site on Netlify|Netlify|Hosting and data|netlify/context-and-tools|skills/netlify-deploy|netlify-deploy|Puts your site online with Netlify.|Put this folder online.
+netlify-forms|Netlify forms|Netlify|Hosting and data|netlify/context-and-tools|skills/netlify-forms|netlify-forms|Adds a contact form without a server.|Add a contact form to my site.
+netlify-identity|Netlify sign-in|Netlify|Hosting and data|netlify/context-and-tools|skills/netlify-identity|netlify-identity|Adds sign-up and login to a Netlify site.|Let people log in with Google.
+cloudflare|Cloudflare guide|Cloudflare|Hosting and data|cloudflare/skills|skills/cloudflare|cloudflare|Helps you choose the right Cloudflare product.|Where should I store uploaded photos?
+turnstile-spin|Stop spam bots|Cloudflare|Hosting and data|cloudflare/skills|skills/turnstile-spin|turnstile-spin|Adds a bot check to your forms.|Stop spam on my contact form.
+supabase|Supabase guide|Supabase|Hosting and data|supabase/agent-skills|skills/supabase|supabase|Helps with data, login and files in Supabase.|Save sign-ups to a Supabase table.
+supabase-postgres-best-practices|Better Postgres|Supabase|Hosting and data|supabase/agent-skills|skills/supabase-postgres-best-practices|supabase-postgres-best-practices|Makes databases faster and safer.|Why is this query slow?
+neon|Neon guide|Neon|Hosting and data|neondatabase/agent-skills|skills/neon|neon|Starts a backend on Neon.|Set up a database for my app.
+neon-postgres|Neon database|Neon|Hosting and data|neondatabase/agent-skills|skills/neon-postgres|neon-postgres|Explains Neon branches, limits and backups.|Make a test copy of my database.
+expo-overview|Start with Expo|Expo|Apps|expo/skills|plugins/expo/skills/expo-overview|expo-overview|Sends your question to the right Expo guide.|Start a simple notes app for phones.
+eas-app-stores|Publish to app stores|Expo|Apps|expo/skills|plugins/expo/skills/eas-app-stores|eas-app-stores|Helps you send an app to Apple and Google.|What do I need before I submit my app?
+react-native-skills|Faster phone apps|Vercel|Apps|vercel-labs/agent-skills|skills/react-native-skills|vercel-react-native-skills|Good habits for React Native apps.|My long list is slow. Fix it.
+swiftui-expert-skill|SwiftUI expert|Antoine van der Lee|Apps|AvdLee/SwiftUI-Agent-Skill|skills/swiftui-expert-skill|swiftui-expert-skill|Reviews and improves SwiftUI code.|Review this SwiftUI screen.
+write-swift|Modern Swift|Emil Kowalski|Apps|emilkowalski/skills|skills/write-swift|write-swift|Writes clean, up-to-date Swift.|Rewrite this in modern Swift.
+chatgpt-apps|Apps inside ChatGPT|OpenAI|Apps|openai/skills|skills/.curated/chatgpt-apps|chatgpt-apps|Builds small apps that open in ChatGPT.|Make a tip calculator for ChatGPT.
+claude-api|Build with Claude|Anthropic|Apps|anthropics/skills|skills/claude-api|claude-api|Helps you add Claude to your own app.|Add a Claude chat box to my site.
+gemini-api-dev|Build with Gemini|Google|Apps|google-gemini/gemini-skills|skills/gemini-api-dev|gemini-api-dev|Helps you add Gemini to your own app.|Use Gemini to describe a photo.
+web-artifacts-builder|Claude mini apps|Anthropic|Apps|anthropics/skills|skills/web-artifacts-builder|web-artifacts-builder|Builds bigger interactive pages inside Claude.|Build a quiz app I can share.
+create-auth|Add a login|Better Auth|Apps|better-auth/skills|better-auth/create-auth|create-auth|Adds sign-in to an app with Better Auth.|Add email login to my app.
+clerk|Clerk login|Clerk|Apps|clerk/skills|skills/clerk|clerk|Adds accounts and sign-in with Clerk.|Add a sign-in page with Clerk.
+stripe-best-practices|Take payments|Stripe|Apps|stripe/ai|skills/stripe-best-practices|stripe-best-practices|Helps you choose and set up Stripe safely.|Let people pay 10 dollars a month.
+react-email|Design emails in code|Resend|Apps|resend/resend-skills|skills/react-email|react-email|Builds emails that look right in every inbox.|Make a welcome email with my logo.
+email-best-practices|Stay out of spam|Resend|Apps|resend/resend-skills|skills/email-best-practices|email-best-practices|Helps your emails reach the inbox.|Why do my emails go to spam?
+code-simplification|Simpler code|Addy Osmani|Coding|addyosmani/agent-skills|skills/code-simplification|code-simplification|Makes code easier to read.|Make this file easier to understand.
+systematic-debugging|Find the real bug|Jesse Vincent|Coding|obra/superpowers|skills/systematic-debugging|systematic-debugging|Looks for the cause before trying a fix.|This button stopped working. Find out why.
+test-first|Tests first|Matt Pocock|Coding|mattpocock/skills|skills/engineering/tdd|tdd|Writes a test, then the code to pass it.|Add a discount code, test first.
+verification-before-completion|Prove it works|Jesse Vincent|Coding|obra/superpowers|skills/verification-before-completion|verification-before-completion|Makes AI check its work before saying "done".|Show me proof that this works.
+composition-patterns|Tidy React parts|Vercel|Coding|vercel-labs/agent-skills|skills/composition-patterns|vercel-composition-patterns|Keeps React parts simple as they grow.|This component has too many options. Tidy it.
+pick-ui-library|Pick a library|Emil Kowalski|Coding|emilkowalski/skills|skills/pick-ui-library|pick-ui-library|Chooses a good library for the job.|Which library should I use for charts?
+ask-sonner|Small pop-up messages|Emil Kowalski|Coding|emilkowalski/skills|skills/ask-sonner|ask-sonner|Helps with Sonner, which shows short messages.|Show "Saved" when I click the button.
+modern-python|Modern Python|Trail of Bits|Coding|trailofbits/skills|plugins/modern-python/skills/modern-python|modern-python|Sets up Python projects with current tools.|Set up a new Python project.
+gh-fix-ci|Fix failed checks|OpenAI|Coding|openai/skills|skills/.curated/gh-fix-ci|gh-fix-ci|Finds why GitHub checks failed.|Why did my last check fail?
+pr-writer|Explain my changes|Sentry|Coding|getsentry/skills|skills/pr-writer|pr-writer|Writes clear notes for a pull request.|Write a description of these changes.
+open-sourcing|Share a project safely|Trail of Bits|Coding|trailofbits/skills|plugins/open-sourcing/skills/open-sourcing|open-sourcing|Gets a private project ready to be public.|Is this project safe to make public?
+playwright-cli|Test in a browser|Microsoft|Coding|microsoft/playwright-cli|skills/playwright-cli|playwright-cli|Clicks through your site to test it.|Test that my sign-up form works.
+huggingface-gradio|Quick AI demos|Hugging Face|Coding|huggingface/skills|skills/huggingface-gradio|huggingface-gradio|Builds a simple page for an AI model.|Make a demo that labels photos.
+transformers-js|AI in the browser|Hugging Face|Coding|huggingface/skills|skills/transformers-js|transformers-js|Runs AI models inside a web page.|Detect the mood of a comment in the browser.
+hf-cli|Hugging Face files|Hugging Face|Coding|huggingface/skills|skills/hf-cli|hf-cli|Downloads and shares models and data.|Download this model for me.
+security-best-practices|Safer code|OpenAI|Safety checks|openai/skills|skills/.curated/security-best-practices|security-best-practices|Checks code against good safety habits.|Is my login code safe?
+security-threat-model|What could go wrong|OpenAI|Safety checks|openai/skills|skills/.curated/security-threat-model|security-threat-model|Lists how an app could be attacked and how to stop it.|What are the biggest risks in my app?
+security-and-hardening|Close the gaps|Addy Osmani|Safety checks|addyosmani/agent-skills|skills/security-and-hardening|security-and-hardening|Makes forms, logins and uploads safer.|Make this upload form safer.
+find-bugs|Find bugs|Sentry|Safety checks|getsentry/skills|skills/find-bugs|find-bugs|Looks for bugs and weak spots in new code.|Check my changes before I publish.
+differential-review|Safety check of changes|Trail of Bits|Safety checks|trailofbits/skills|plugins/differential-review/skills/differential-review|differential-review|Looks closely at what a change could break.|Could this change cause a safety problem?
+codeql|Deep code scan|Trail of Bits|Safety checks|trailofbits/skills|plugins/static-analysis/skills/codeql|codeql|Scans a whole project with CodeQL.|Scan this project for security holes.
+brainstorming|Think it through|Jesse Vincent|Plan and think|obra/superpowers|skills/brainstorming|brainstorming|Asks questions before building anything.|I want an app for my book club.
+idea-refine|Sharpen an idea|Addy Osmani|Plan and think|addyosmani/agent-skills|skills/idea-refine|idea-refine|Turns a rough idea into a clear one.|Help me shape this idea for a shop.
+interview-me|Interview me|Addy Osmani|Plan and think|addyosmani/agent-skills|skills/interview-me|interview-me|Asks one question at a time to find what you want.|Interview me about my new website.
+grill-me|Grill my plan|Matt Pocock|Plan and think|mattpocock/skills|skills/productivity/grill-me|grill-me|Asks hard questions about your plan.|Grill me on my business plan.
+define-goal|Set a clear goal|OpenAI|Plan and think|openai/skills|skills/.curated/define-goal|define-goal|Turns a wish into a goal you can measure.|I want to get fit. Make that a clear goal.
+writing-plans|Write a plan|Jesse Vincent|Plan and think|obra/superpowers|skills/writing-plans|writing-plans|Turns a big job into small steps.|Plan how to move my blog to a new site.
+executing-plans|Follow the plan|Jesse Vincent|Plan and think|obra/superpowers|skills/executing-plans|executing-plans|Works through a plan step by step.|Follow this plan and stop if something fails.
+planning-and-task-breakdown|Break down a job|Addy Osmani|Plan and think|addyosmani/agent-skills|skills/planning-and-task-breakdown|planning-and-task-breakdown|Splits work into small, ordered tasks.|Break this project into tasks.
+handoff|Pass it on|Matt Pocock|Plan and think|mattpocock/skills|skills/productivity/handoff|handoff|Sums up a chat so another AI can carry on.|Write a summary so I can continue tomorrow.
+teach|Teach me|Matt Pocock|Research and notes|mattpocock/skills|skills/productivity/teach|teach|Teaches you a topic over several sessions.|Teach me the basics of spreadsheets.
+careful-research|Careful research|Matt Pocock|Research and notes|mattpocock/skills|skills/engineering/research|research|Answers from original sources and saves notes.|What do the official rules say about this?
+tavily-search|Web search|Tavily|Research and notes|tavily-ai/skills|skills/core/tavily-search|tavily-search|Lets your AI search the web.|Find this week's news about solar panels.
+tavily-research|Deep research|Tavily|Research and notes|tavily-ai/skills|skills/tasks/tavily-research|tavily-research|Reads many sources and writes a report.|Compare the best ways to heat a small home.
+huggingface-papers|AI research papers|Hugging Face|Research and notes|huggingface/skills|skills/huggingface-papers|huggingface-papers|Finds and reads AI papers.|Explain this AI paper simply.
+huggingface-datasets|Explore datasets|Hugging Face|Research and notes|huggingface/skills|skills/huggingface-datasets|huggingface-datasets|Looks inside public datasets.|Show me ten rows from this dataset.
+defuddle|Clean web pages|Steph Ango|Research and notes|kepano/obsidian-skills|plugins/obsidian/skills/defuddle|defuddle|Saves an article without menus and adverts.|Save this article as a clean note.
+browser-use|Use a browser|Browser Use|Research and notes|browser-use/browser-use|skills/browser-use|browser-use|Lets your AI open and use websites.|Open this site and find the opening hours.
+agent-browser|Browser for AI|Vercel|Research and notes|vercel-labs/agent-browser|skills/agent-browser|agent-browser|Another way for AI to click and read pages.|Open my site and tell me what looks broken.
+notion-knowledge-capture|Save chats to Notion|OpenAI|Research and notes|openai/skills|skills/.curated/notion-knowledge-capture|notion-knowledge-capture|Turns a chat into a tidy Notion page.|Save what we decided to Notion.
+notion-meeting-intelligence|Get ready for meetings|OpenAI|Research and notes|openai/skills|skills/.curated/notion-meeting-intelligence|notion-meeting-intelligence|Prepares an agenda from your Notion pages.|Prepare me for Monday's meeting.
+notion-research-documentation|Research in Notion|OpenAI|Research and notes|openai/skills|skills/.curated/notion-research-documentation|notion-research-documentation|Joins many Notion pages into one report.|Sum up everything we have about pricing.
+notion-cli|Notion commands|Notion|Research and notes|makenotion/skills|skills/notion-cli|notion-cli|Works with Notion from the terminal.|Upload this file to my Notion page.
+set-a-price|Set a price|Corey Haines|Business|coreyhaines31/marketingskills|skills/pricing|pricing|Helps you decide what to charge.|What should I charge for a logo?
+customer-research|Know your customers|Corey Haines|Business|coreyhaines31/marketingskills|skills/customer-research|customer-research|Finds patterns in reviews and interviews.|What do these 30 reviews have in common?
+hubspot-crm-lookup|Look up a customer|HubSpot|Business|hubspot/agent-cli-skills|crm-lookup|crm-lookup|Finds a contact or company in HubSpot.|Show me everything about this customer.
+hubspot-sales-reporting|Sales report|HubSpot|Business|hubspot/agent-cli-skills|sales-reporting|sales-reporting|Sums up your HubSpot sales.|Which deals close this week?
+hubspot-inbox-triage|Sort the inbox|HubSpot|Business|hubspot/agent-cli-skills|conversation-inbox-triage|conversation-inbox-triage|Finds HubSpot chats nobody has answered.|Which customers are still waiting?
+airtable-overview|Airtable guide|Airtable|Business|airtable/skills|plugins/airtable/skills/airtable-overview|airtable-overview|Explains how Airtable keeps things in order.|Plan an Airtable base for my stock.
+writing-skills|Write better skills|Jesse Vincent|Start here|obra/superpowers|skills/writing-skills|writing-skills|Shows how to write and test a skill.|Help me turn my checklist into a skill.
+prompt-optimizer|Better prompts|Sentry|Start here|getsentry/skills|skills/prompt-optimizer|prompt-optimizer|Improves a prompt you use often.|Make this prompt clearer and shorter.

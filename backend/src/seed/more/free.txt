@@ -1,0 +1,59 @@
+# Free plans confirmed on official pages: web address | date checked | what you get for free | official page | new verdict (only if it changed)
+canva|2027-01-01|Over a million templates, 5 GB of storage and a small amount of AI. Pro pictures get a watermark.|https://www.canva.com/en/pricing/
+gamma|2027-01-01|400 credits when you join, and up to 10 slides at a time. They do not refill each month, but inviting friends earns more.|https://help.gamma.app/en/articles/7834324-how-do-credits-work-in-gamma
+claude|2027-01-01|Chat, web search, files and small apps. Use is limited every five hours and every week.|https://claude.com/pricing
+perplexity|2027-01-01|Basic searches, plus 3 deeper Pro Searches a day.|https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you
+copilot|2027-01-01|Chat, web answers, images and voice. Microsoft sets limits but does not publish a number.|https://www.microsoft.com/en-us/copilot/pricing/individuals
+grammarly|2027-01-01|Spelling and grammar checks, plus 100 AI prompts a month.|https://www.grammarly.com/plans
+adobe-podcast|2027-01-01|1 hour of audio a day. Each file can be 30 minutes and 500 MB. No video.|https://podcast.adobe.com/en/plans
+suno|2027-01-01|50 song credits a day. You cannot download the songs or use them for business.|https://suno.com/pricing
+ideogram|2027-01-01|New accounts can only look around. Making a picture needs paid credits or a plan. Some older accounts still get free credits.|https://docs.ideogram.ai/plans-and-billing/available-plans|No longer free for new people. Try Leonardo AI or Canva instead.
+napkin|2027-01-01|500 AI credits a week, about one for each word. Visuals carry a Napkin label.|https://www.napkin.ai/pricing/
+otter|2027-01-01|300 minutes of notes a month, and 3 file uploads in total.|https://otter.ai/pricing
+teal|2027-01-01|Unlimited resumes, PDF downloads and job tracking. AI help is limited.|https://help.tealhq.com/en/articles/9535168-is-there-a-teal-free-trial
+v0|2027-01-01|Up to 7 messages a day.|https://v0.app/docs/pricing
+notion|2027-01-01|Pages for your own projects. Each file you upload can be up to 5 MB. Notion AI is only a trial.|https://www.notion.com/pricing
+figma|2027-01-01|Unlimited drafts and 150 AI credits a day, up to 500 a month.|https://www.figma.com/pricing/
+trello|2027-01-01|Unlimited cards, 10 boards and up to 10 people in a workspace. Files can be 10 MB each.|https://trello.com/pricing
+zapier|2027-01-01|100 tasks a month. Each automation can have two steps.|https://zapier.com/pricing
+framer|2027-01-01|A site on a Framer address, 5 GB of traffic and 500 AI credits a month.|https://www.framer.com/pricing
+replit|2027-01-01|The free plan closed to new people in November 2026. You may get a 3-day trial. Older free accounts keep a small allowance.|https://docs.replit.com/billing/plans/starter-plan|No longer free for new people. Try Google Colab for code, or v0 for web pages.
+descript|2027-01-01|60 minutes of media a month and 100 AI credits, once. Videos are 720p.|https://www.descript.com/pricing
+runway|2027-01-01|125 credits, once. They do not refill.|https://runway.com/pricing
+buffer|2027-01-01|3 social accounts, with 10 planned posts waiting in each.|https://buffer.com/pricing
+deepl|2027-01-01|50,000 characters of text a month.|https://www.deepl.com/en/pro
+bitwarden|2027-01-01|Unlimited passwords on unlimited devices. You can share with one other person.|https://bitwarden.com/pricing/
+todoist|2027-01-01|5 personal projects and 5 shared ones, on all your devices.|https://www.todoist.com/pricing
+ticktick|2027-01-01|9 lists with 99 tasks in each, on all your devices.|https://ticktick.com/about/upgrade
+tally|2027-01-01|Unlimited forms and answers, within fair use.|https://tally.so/pricing
+slack|2027-01-01|90 days of messages, up to 10 apps and calls between two people. Messages over a year old are deleted.|https://slack.com/pricing
+loom|2027-01-01|25 videos for each person, up to 5 minutes each.|https://www.loom.com/pricing
+make|2027-01-01|1,000 credits a month and 2 automations running at once.|https://www.make.com/pricing
+mailerlite|2027-01-01|250 subscribers and 2,500 emails a month.|https://www.mailerlite.com/pricing
+mailchimp|2027-01-01|250 contacts and 500 emails a month, with no more than 250 in a day.|https://mailchimp.com/help/about-mailchimp-pricing-plans/
+supabase|2027-01-01|2 projects with a 500 MB database each. A project pauses after a week without use.|https://supabase.com/pricing
+proton-vpn|2027-01-01|One device, with no ads and no data limit.|https://protonvpn.com/free-vpn
+proton-mail|2027-01-01|One address, up to 1 GB of storage and 150 messages a day.|https://proton.me/mail/pricing
+zotero|2027-01-01|The whole app, plus 300 MB of online storage.|https://www.zotero.org/storage
+duolingo|2027-01-01|Lessons with ads. Your energy runs down as you learn and refills in about a day.|https://blog.duolingo.com/duolingo-energy/
+kahoot|2027-01-01|Games for up to 10 players on the free plan for teachers.|https://kahoot.com/schools/plans/
+languagetool|2027-01-01|Checks up to 2,000 characters at a time.|https://languagetool.org/premium
+quillbot|2027-01-01|Rewrites up to 125 words at a time, in two styles.|https://quillbot.com/premium
+davinci-resolve|2027-01-01|Almost everything, with videos up to Ultra HD at 60 frames a second.|https://www.blackmagicdesign.com/products/davinciresolve/studio
+leonardo-ai|2027-01-01|150 fast tokens a day. Pictures you make for free are public unless you turn on Private Mode.|https://leonardo.ai/pricing
+obsidian|2027-01-01|The whole app, with no account and no limits. Sync and publishing cost extra.|https://obsidian.md/pricing
+asana|2027-01-01|Two people, with unlimited tasks and projects.|https://asana.com/pricing
+clickup|2027-01-01|Unlimited tasks and people, with 60 MB of storage and one form.|https://clickup.com/pricing
+google-meet|2027-01-01|Up to 100 people. Group calls can last 60 minutes, and calls for two can last 24 hours.|https://support.google.com/meet/answer/7317473?hl=en
+cal-com|2027-01-01|Everything for one person, with unlimited booking links and calendars.|https://cal.com/pricing
+github-copilot|2027-01-01|2,000 code suggestions a month, with limited chat.|https://github.com/features/copilot/plans
+cursor|2027-01-01|Cursor is now called Grok Build. The free plan has a limited amount of AI, with no number given.|https://grok.com/pricing
+linktree|2027-01-01|Unlimited basic links, and email sign-ups.|https://linktr.ee/s/pricing
+clockify|2027-01-01|Unlimited time tracking for up to 5 people.|https://clockify.me/pricing
+kapwing|2027-01-01|Videos up to 4 minutes in 720p, with a watermark. You also get 10 AI credits.|https://www.kapwing.com/pricing
+pitch|2027-01-01|Unlimited slides for up to 5 people, and 500 AI credits, once.|https://pitch.com/pricing
+mentimeter|2027-01-01|50 people a month, plus one session a month with no limit on people.|https://www.mentimeter.com/plans
+splitwise|2027-01-01|Add up to 4 expenses a day.|https://kb.splitwise.com/pro/what-is-splitwise-pro
+hubspot|2027-01-01|Two users and 1,000 contacts.|https://www.hubspot.com/products/crm
+neon|2027-01-01|1 GB of data for each project, and it sleeps after five minutes without use.|https://neon.com/pricing
+uptimerobot|2027-01-01|50 sites, checked every five minutes.|https://uptimerobot.com/pricing/

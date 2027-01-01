@@ -1,0 +1,8 @@
+# The CMS. In Netlify, leave the base directory empty and set the package directory to "backend".
+[build]
+command = "pnpm --filter backend build"
+publish = "backend/.next"
+ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- backend brand scripts package.json pnpm-lock.yaml pnpm-workspace.yaml"
+
+[build.environment]
+NODE_VERSION = "24"

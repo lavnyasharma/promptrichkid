@@ -1,0 +1,460 @@
+[
+ {
+  "slug": "free-office-without-microsoft",
+  "title": "You may not need to pay for Microsoft Office",
+  "cat": "Free swaps",
+  "date": "2027-01-01",
+  "mins": 3,
+  "line": "Three free ways to write, count and present.",
+  "cover": "W",
+  "body": [
+   [
+    "Start with one question",
+    "Do you work alone or with other people? If you mostly share files, a browser app is easier. If you mostly work alone, an installed app feels faster and works without internet."
+   ],
+   [
+    "If you share a lot: Google Docs, Sheets and Slides",
+    "Everything opens in the browser and saves by itself. You send a link, and people can comment or edit. The weak spot is heavy formatting, like a long report with footnotes and columns."
+   ],
+   [
+    "If you work offline: LibreOffice",
+    "It is a full set of office apps you install once. It opens Word, Excel and PowerPoint files. Most look right, but a fancy layout can move a little. Send the final version as a PDF and nobody will see a difference."
+   ],
+   [
+    "If files must look exactly right: Office on the web",
+    "Microsoft has free browser versions of Word, Excel and PowerPoint. They do less than the paid apps, but your file stays in the format your school or office expects."
+   ],
+   [
+    "When paying makes sense",
+    "Pay if you depend on advanced Excel features, old macros, or a workplace that only accepts the full apps. Otherwise, try a free one for two weeks first."
+   ]
+  ],
+  "links": [
+   [
+    "Free swaps for Microsoft Word",
+    "#/free/microsoft-word"
+   ],
+   [
+    "Free swaps for Microsoft Excel",
+    "#/free/microsoft-excel"
+   ]
+  ]
+ },
+ {
+  "slug": "first-prompt",
+  "title": "How to write your first prompt",
+  "cat": "AI basics",
+  "date": "2027-01-01",
+  "mins": 2,
+  "line": "You only need four things.",
+  "cover": "?",
+  "body": [
+   [
+    "Say who it is for",
+    "Write \"for a 10-year-old\" or \"for my boss\". The same question gets a very different answer."
+   ],
+   [
+    "Say what you want",
+    "Ask for one thing: an email, a list or a plan. If you need three things, ask three times."
+   ],
+   [
+    "Give the real details",
+    "Add the names, numbers and facts that matter. When you leave a gap, AI fills it with a guess."
+   ],
+   [
+    "Say how long",
+    "\"In 5 lines\" stops the endless essay. You can always ask for more."
+   ],
+   [
+    "Then talk back",
+    "Your first answer is a draft. Say \"shorter\", \"friendlier\" or \"that part is wrong\" and let it try again."
+   ]
+  ],
+  "links": [
+   [
+    "Copy a ready-made prompt",
+    "#/prompts"
+   ]
+  ]
+ },
+ {
+  "slug": "when-ai-is-wrong",
+  "title": "How to tell when AI is wrong",
+  "cat": "AI basics",
+  "date": "2026-12-31",
+  "mins": 2,
+  "line": "It sounds sure even when it is not.",
+  "cover": "!",
+  "body": [
+   [
+    "Confidence is not proof",
+    "AI writes smooth sentences whether it is right or wrong. Do not judge an answer by how sure it sounds."
+   ],
+   [
+    "Open the source",
+    "Ask where the answer came from, then open the link. A link by itself proves nothing. Sometimes the page says something else."
+   ],
+   [
+    "Check names, dates and numbers",
+    "These are where mistakes hide. Two minutes of checking can save you from an awkward moment."
+   ],
+   [
+    "Ask again in a new chat",
+    "If you get two different answers, look it up somewhere you trust."
+   ],
+   [
+    "Know when to stop",
+    "For health, legal or money decisions, talk to a qualified person. Use AI to prepare your questions."
+   ]
+  ],
+  "links": [
+   [
+    "Find a tool that lists its sources",
+    "#/tool/perplexity"
+   ]
+  ]
+ },
+ {
+  "slug": "what-not-to-paste",
+  "title": "What you should never paste into AI",
+  "cat": "Stay safe",
+  "date": "2026-12-30",
+  "mins": 2,
+  "line": "A small habit that saves trouble later.",
+  "cover": "X",
+  "body": [
+   [
+    "Passwords and numbers",
+    "Keep out passwords, card numbers, ID numbers and one-time codes. There is no good reason to share them in a chat."
+   ],
+   [
+    "Other people's details",
+    "Swap real names for \"Person A\" and \"Person B\". The answer will be just as good."
+   ],
+   [
+    "Work files",
+    "Your company may have rules about this. Ask first, especially for customer lists and contracts."
+   ],
+   [
+    "Check the privacy settings",
+    "Many apps let you choose how your chats are used. Look for a section called privacy or data controls."
+   ]
+  ],
+  "links": [
+   [
+    "A free password manager",
+    "#/free/1password"
+   ]
+  ]
+ },
+ {
+  "slug": "is-chatgpt-plus-worth-it",
+  "title": "Is ChatGPT Plus worth it?",
+  "cat": "Paid vs free",
+  "date": "2026-12-29",
+  "mins": 3,
+  "line": "A simple test before you pay.",
+  "cover": "$",
+  "body": [
+   [
+    "Count the days you hit a limit",
+    "Use the free plan for two weeks. Each time it stops you, make a note. Under five notes? Stay free."
+   ],
+   [
+    "Know what you are paying for",
+    "Plus mainly gives you more room: more uploads, more images and more deep research. It does not make you better at asking."
+   ],
+   [
+    "Look at the cheaper plan",
+    "OpenAI also has a lower-priced plan called Go. Prices and features change by country, so check the official page."
+   ],
+   [
+    "Try another free tool first",
+    "When one app hits its limit, Gemini or Claude may have room left for you."
+   ],
+   [
+    "Our draft advice",
+    "If AI is part of your daily work, try Plus for one month and set a reminder to cancel. If not, keep your money."
+   ]
+  ],
+  "links": [
+   [
+    "See the full comparison",
+    "#/compare/chatgpt-free-vs-plus"
+   ]
+  ]
+ },
+ {
+  "slug": "what-is-mcp",
+  "title": "What is an MCP server? The simple version",
+  "cat": "Going further",
+  "date": "2026-12-28",
+  "mins": 2,
+  "line": "Think of it as a plug between AI and your apps.",
+  "cover": "M",
+  "body": [
+   [
+    "The problem",
+    "An AI chat only knows what you paste into it. It cannot see your files, calendar or projects by itself."
+   ],
+   [
+    "The plug",
+    "MCP stands for Model Context Protocol. An MCP server connects one app, like Notion or GitHub, to an AI assistant that supports it."
+   ],
+   [
+    "What a skill is",
+    "A skill is a set of instructions that teaches an AI agent how to do one job well. MCP gives it access. A skill gives it know-how."
+   ],
+   [
+    "Be careful",
+    "A connection can let AI read or change your things. Use servers from companies you trust and give the smallest access that works."
+   ],
+   [
+    "Do you need this?",
+    "Not on day one. Come back when you catch yourself copying the same things into AI every day."
+   ]
+  ],
+  "links": [
+   [
+    "See MCP servers",
+    "#/mcp"
+   ]
+  ]
+ },
+ {
+  "slug": "best-free-form-builders",
+  "title": "The best free form builders",
+  "cat": "Best of",
+  "date": "2027-01-02",
+  "mins": 3,
+  "line": "Two easy picks, and how to choose.",
+  "cover": "F",
+  "body": [
+   [
+    "The short answer",
+    "Pick Tally if the form should look nice. Pick Google Forms if you want the answers in a spreadsheet with no setup."
+   ],
+   [
+    "Before you share it",
+    "Fill in your own form once on a phone. Most people will open it there."
+   ],
+   [
+    "Do not ask for too much",
+    "Every extra question loses people. Only ask for personal details you really need."
+   ]
+  ],
+  "tools": [
+   "tally",
+   "google-forms"
+  ],
+  "links": [
+   [
+    "Search all tools",
+    "#/tools"
+   ]
+  ]
+ },
+ {
+  "slug": "best-free-to-do-apps",
+  "title": "The best free to-do apps",
+  "cat": "Best of",
+  "date": "2027-01-02",
+  "mins": 3,
+  "line": "Three apps, three kinds of people.",
+  "cover": "D",
+  "body": [
+   [
+    "The short answer",
+    "Todoist is the cleanest. TickTick adds a timer and habits. Trello is best when you want to see work as cards."
+   ],
+   [
+    "How to choose",
+    "Use one app for a week with your real tasks. If you stop opening it, it is the wrong one."
+   ],
+   [
+    "When to pay",
+    "Wait until a limit stops you twice in one month."
+   ]
+  ],
+  "tools": [
+   "todoist",
+   "ticktick",
+   "trello"
+  ],
+  "links": [
+   [
+    "Search all tools",
+    "#/tools"
+   ]
+  ]
+ },
+ {
+  "slug": "best-free-video-tools",
+  "title": "The best free video tools",
+  "cat": "Best of",
+  "date": "2027-01-02",
+  "mins": 4,
+  "line": "For reels, screen recordings and streams.",
+  "cover": "V",
+  "body": [
+   [
+    "The short answer",
+    "CapCut for short clips. OBS for long recordings. Descript if you want to edit by changing the words. Loom to explain something quickly."
+   ],
+   [
+    "Watch for watermarks",
+    "Some free plans add a logo or limit the quality. Export a ten-second test before you edit for an hour."
+   ],
+   [
+    "Sound matters more",
+    "People forgive a dark picture. They leave when they cannot hear you."
+   ]
+  ],
+  "tools": [
+   "capcut",
+   "obs",
+   "descript",
+   "loom"
+  ],
+  "links": [
+   [
+    "Search all tools",
+    "#/tools"
+   ]
+  ]
+ },
+ {
+  "slug": "best-free-design-tools",
+  "title": "The best free design tools",
+  "cat": "Best of",
+  "date": "2027-01-02",
+  "mins": 4,
+  "line": "Posters, screens and photos for $0.",
+  "cover": "D",
+  "body": [
+   [
+    "The short answer",
+    "Canva for posters and posts. Figma for app screens. Photopea for photos. Excalidraw for quick drawings."
+   ],
+   [
+    "Start from a template",
+    "Change the words first, then the colours. Leave the spacing alone."
+   ],
+   [
+    "When to pay",
+    "Only when one locked tool stops you every week."
+   ]
+  ],
+  "tools": [
+   "canva",
+   "figma",
+   "photopea",
+   "excalidraw"
+  ],
+  "links": [
+   [
+    "Search all tools",
+    "#/tools"
+   ]
+  ]
+ },
+ {
+  "slug": "best-free-study-tools",
+  "title": "The best free study tools",
+  "cat": "Best of",
+  "date": "2027-01-02",
+  "mins": 3,
+  "line": "Find sources, remember things, pass.",
+  "cover": "S",
+  "body": [
+   [
+    "The short answer",
+    "Use Google Scholar to find papers, Zotero to keep them, Gemini Notebook to ask questions about them, and Quizlet to remember the answers."
+   ],
+   [
+    "AI is a study partner",
+    "Let it quiz you. Do not let it write for you. Check your school's rules."
+   ],
+   [
+    "Check the source",
+    "Open the page it quotes. Sometimes it does not say what the AI says."
+   ]
+  ],
+  "tools": [
+   "gemini-notebook",
+   "zotero",
+   "quizlet",
+   "google-scholar"
+  ],
+  "links": [
+   [
+    "Search all tools",
+    "#/tools"
+   ]
+  ]
+ },
+ {
+  "slug": "what-is-a-skill",
+  "title": "What is an AI skill?",
+  "cat": "Going further",
+  "date": "2027-01-02",
+  "mins": 2,
+  "line": "A small set of instructions your AI can reuse.",
+  "cover": "S",
+  "body": [
+   [
+    "The simple version",
+    "A skill is a folder with instructions. Your AI reads it when the job comes up, so you do not have to explain the same thing each time."
+   ],
+   [
+    "An example",
+    "A spreadsheet skill tells the AI how to clean a list, keep the formulas and check the totals."
+   ],
+   [
+    "Stay safe",
+    "A skill can include code. Only add skills from people you trust, and read them first."
+   ]
+  ],
+  "tools": [],
+  "links": [
+   [
+    "See all skills",
+    "#/skills"
+   ]
+  ]
+ },
+ {
+  "slug": "add-your-first-mcp-server",
+  "title": "Add your first MCP server",
+  "cat": "Going further",
+  "date": "2027-01-02",
+  "mins": 3,
+  "line": "Start with one that needs no sign-in.",
+  "cover": "M",
+  "body": [
+   [
+    "Pick an easy one",
+    "Microsoft Learn and Context7 need no account. They only look things up, so they are a safe first try."
+   ],
+   [
+    "Add it",
+    "Copy the address from our MCP page. In Claude, open Settings, then Connectors, and add a custom connector. Menus can change, so check the help page if you cannot find it."
+   ],
+   [
+    "Ask something",
+    "Say the name of the server in your question. That helps the AI use it."
+   ],
+   [
+    "Be careful with write access",
+    "Some servers can change or delete your things. Read what you allow before you click yes."
+   ]
+  ],
+  "tools": [],
+  "links": [
+   [
+    "See MCP servers",
+    "#/mcp"
+   ]
+  ]
+ }
+]

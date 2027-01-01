@@ -1,0 +1,65 @@
+[
+ {
+  "type": "Course",
+  "name": "Elements of AI",
+  "by": "University of Helsinki and MinnaLearn",
+  "url": "https://www.elementsofai.com",
+  "line": "Learn what AI is and what it can and cannot do. No coding for the first part."
+ },
+ {
+  "type": "Course",
+  "name": "Grow with Google: AI",
+  "by": "Google",
+  "url": "https://grow.google/ai",
+  "line": "Google's AI training for work and daily life. Some courses may cost money."
+ },
+ {
+  "type": "Course",
+  "name": "Hugging Face Learn",
+  "by": "Hugging Face",
+  "url": "https://huggingface.co/learn",
+  "line": "Courses for people who want to build with AI models."
+ },
+ {
+  "type": "Course",
+  "name": "Anthropic Academy",
+  "by": "Anthropic",
+  "url": "https://anthropic.skilljar.com",
+  "line": "Courses on using Claude and building with it."
+ },
+ {
+  "type": "Guide",
+  "name": "Learn Prompting",
+  "by": "Learn Prompting",
+  "url": "https://learnprompting.org",
+  "line": "Lessons on writing prompts, from the very first one."
+ },
+ {
+  "type": "Guide",
+  "name": "Prompt Engineering Guide",
+  "by": "DAIR.AI",
+  "url": "https://www.promptingguide.ai",
+  "line": "A deeper reference for prompt techniques."
+ },
+ {
+  "type": "Play",
+  "name": "Teachable Machine",
+  "by": "Google",
+  "url": "https://teachablemachine.withgoogle.com",
+  "line": "Train a tiny AI with your webcam. A fun way to see how it learns."
+ },
+ {
+  "type": "Course",
+  "name": "Microsoft Learn",
+  "by": "Microsoft",
+  "url": "https://learn.microsoft.com/en-us/training/",
+  "line": "Free lessons on Microsoft tools, cloud and AI."
+ },
+ {
+  "type": "Course",
+  "name": "DeepLearning.AI",
+  "by": "DeepLearning.AI",
+  "url": "https://www.deeplearning.ai/courses/",
+  "line": "AI courses. Some are free and some are paid."
+ }
+]

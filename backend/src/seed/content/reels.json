@@ -1,0 +1,7 @@
+[
+ {"slug":"resume-in-10-minutes","title":"Fix your resume in 10 minutes","instagram":"","cover":"wow","tools":["chatgpt","teal","grammarly"],"prompt":"resume-summary","steps":["Copy your old resume into ChatGPT.","Use the prompt below and answer its questions.","Check every fact, then fix the grammar."]},
+ {"slug":"word-for-free","title":"Stop paying for Word","instagram":"","cover":"think","tools":["canva"],"swap":"microsoft-word","steps":["Pick LibreOffice for offline work, or Google Docs for sharing.","Open one old Word file and check how it looks.","Happy with it? Move the rest."]},
+ {"slug":"study-from-pdf","title":"Study a PDF without reading it all","instagram":"","cover":"wink","tools":["gemini-notebook","chatgpt"],"prompt":"quiz-me","steps":["Upload your PDF to Gemini Notebook.","Ask for the five main ideas.","Use the quiz prompt to test yourself."]},
+ {"slug":"slides-fast","title":"Slides from one sentence","instagram":"","cover":"wow","tools":["gamma","napkin"],"steps":["Type your topic in Gamma.","Delete half the slides.","Rewrite the titles in your own words."]},
+ {"slug":"clean-audio","title":"Make your phone sound like a studio","instagram":"","cover":"wink","tools":["adobe-podcast","capcut"],"steps":["Record close to your phone.","Upload the sound to Adobe Podcast.","Put the clean sound back in CapCut."]}
+]

@@ -1,0 +1,13 @@
+# title | line | tools | tip
+Free home office|Documents, sheets, slides, email and PDFs without a subscription.|libreoffice,google-docs,google-sheets,google-slides,thunderbird,pdf24|Open three of your old files first. If they look right, you can cancel the subscription.
+Make music at home|Write it, record it and share it.|bandlab,lmms,musescore-studio,audacity,moises|Finish one short song before you look for better tools.
+First 3D print|From an idea to a file the printer understands.|tinkercad,freecad,blender|Start with a name tag. Small prints teach you faster.
+Edit photos like a pro|Fix, sharpen and shrink your pictures.|photopea,darktable,upscayl,squoosh|Always keep the original photo.
+Private by default|A browser, search, chat and passwords that do not sell you.|firefox,ublock-origin,duckduckgo,signal,bitwarden,ente-auth|Change one thing a week. All at once is too much.
+AI on your own computer|No monthly fee, and your words stay with you.|lm-studio,ollama,upscayl,whisper|Check your computer's memory first. Small models are fine to start.
+Learn to code from zero|A path, a place to practise and a place to show it.|cs50,freecodecamp,vs-code,git,github-pages|Build something tiny each week, even if it is ugly.
+Free pictures and sounds|Things you can use in posts and videos.|pexels,unsplash,pixabay,undraw,freesound,mixkit|Read the licence before you use something in an advert.
+Maths homework help|See it, check it, then understand it.|desmos,geogebra,wolfram-alpha,khan-academy|Try the question yourself first, then check.
+Fix my Windows PC|Small free helpers every PC should have.|7-zip,vlc,sharex,powertoys,pdf24,malwarebytes|Download only from the official site, never from an advert.
+Freelance starter kit|Get booked, get signed and get paid.|cal-com,documenso,invoice-ninja,carrd,linkedin|Agree on the price in writing before you start.
+Write for readers|Write clearly, then send it to people.|hemingway-editor,languagetool,beehiiv,answerthepublic|Publish on the same day every week.

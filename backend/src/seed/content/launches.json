@@ -1,0 +1,65 @@
+[
+ {
+  "id": "cqUgMrqNsog",
+  "title": "Introducing the new Linear",
+  "by": "Linear",
+  "cat": "Product",
+  "look": "Ask yourself: when do you first see the product?"
+ },
+ {
+  "id": "t_LBECIQQqs",
+  "title": "Introducing Claude Design by Anthropic Labs",
+  "by": "Claude",
+  "cat": "AI",
+  "look": "Ask yourself: could you explain it after ten seconds?"
+ },
+ {
+  "id": "C4Q2ezioTUM",
+  "title": "Meet Notion Calendar",
+  "by": "Notion",
+  "cat": "Product",
+  "look": "Ask yourself: what does the title promise?"
+ },
+ {
+  "id": "AR6bvYJFRnE",
+  "title": "Introducing Raycast Widgets",
+  "by": "Raycast",
+  "cat": "Feature",
+  "look": "Ask yourself: how much do they show, and how much do they say?"
+ },
+ {
+  "id": "c7ZVocz4sag",
+  "title": "Introducing Raycast MCP",
+  "by": "Raycast",
+  "cat": "AI",
+  "look": "Ask yourself: what problem do they start with?"
+ },
+ {
+  "id": "FlDVDvzCmn0",
+  "title": "Introducing Linear Initiatives",
+  "by": "Linear",
+  "cat": "Feature",
+  "look": "Ask yourself: how do they make one feature feel big?"
+ },
+ {
+  "id": "LupwvXsOQqs",
+  "title": "Canva Create: Uncharted Keynote 2025",
+  "by": "Canva",
+  "cat": "Keynote",
+  "look": "Ask yourself: which part would you cut?"
+ },
+ {
+  "id": "5q8YAUTYAyk",
+  "title": "Config 2025: product launch keynote",
+  "by": "Figma",
+  "cat": "Keynote",
+  "look": "Ask yourself: where do they switch from talking to showing?"
+ },
+ {
+  "id": "KZ3hAy_XZwI",
+  "title": "Make with Notion 2025: launch keynote",
+  "by": "Notion",
+  "cat": "Keynote",
+  "look": "Ask yourself: what do they want you to do at the end?"
+ }
+]

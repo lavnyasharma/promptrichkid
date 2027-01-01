@@ -1,0 +1,2851 @@
+[
+ {
+  "slug": "chatgpt",
+  "name": "ChatGPT",
+  "url": "https://chatgpt.com",
+  "category": "Writing",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Ask anything in plain words and get an answer, a draft or a plan.",
+  "free": "Everyday text chats, plus limited file uploads, images, voice and deep research.",
+  "for": "Anyone starting with AI who wants one app for most things.",
+  "verdict": "Start here. The free plan is enough to learn on.",
+  "keywords": [
+   "resume",
+   "email",
+   "essay",
+   "question",
+   "plan",
+   "summary",
+   "chat",
+   "write"
+  ],
+  "checked": "2027-01-01",
+  "pick": true,
+  "added": "2027-01-01",
+  "tags": [],
+  "ai": true
+ },
+ {
+  "slug": "gemini",
+  "name": "Gemini",
+  "url": "https://gemini.google.com",
+  "category": "Writing",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Google's AI helper for questions, writing and images.",
+  "free": "Free with a Google account. Limits depend on how heavy your requests are and refresh every five hours, with a weekly cap.",
+  "for": "People who already use Gmail, Docs and Drive.",
+  "verdict": "A strong free choice if you live in Google apps.",
+  "keywords": [
+   "email",
+   "google",
+   "question",
+   "image",
+   "plan",
+   "chat",
+   "write"
+  ],
+  "checked": "2027-01-01",
+  "pick": true,
+  "added": "2027-01-01",
+  "tags": [
+   "Google"
+  ],
+  "ai": true
+ },
+ {
+  "slug": "gemini-notebook",
+  "name": "Gemini Notebook",
+  "url": "https://notebook.google.com",
+  "category": "Study",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Upload your notes and PDFs, then ask questions about them. It used to be called NotebookLM.",
+  "free": "Up to 50 sources in each notebook, with standard usage limits.",
+  "for": "Students and anyone with too much to read.",
+  "verdict": "Our first stop for studying from your own notes.",
+  "keywords": [
+   "pdf",
+   "summary",
+   "notes",
+   "exam",
+   "study",
+   "read",
+   "research",
+   "notebooklm"
+  ],
+  "checked": "2027-01-01",
+  "pick": true,
+  "added": "2027-01-01",
+  "tags": [
+   "Google"
+  ],
+  "ai": true
+ },
+ {
+  "slug": "canva",
+  "name": "Canva",
+  "url": "https://www.canva.com",
+  "category": "Design",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Make posters, posts and slides by dragging things around.",
+  "free": "Templates, basic photo editing and sharing. Some photos and tools need Pro.",
+  "for": "People who need a good design today and are not designers.",
+  "verdict": "Stay on free until you hit a locked tool every week.",
+  "keywords": [
+   "poster",
+   "design",
+   "logo",
+   "instagram",
+   "flyer",
+   "slides",
+   "resume",
+   "background"
+  ],
+  "checked": null,
+  "pick": true,
+  "added": "2027-01-01",
+  "tags": [
+   "Instagram & TikTok",
+   "Team work",
+   "Shopify"
+  ],
+  "ai": true
+ },
+ {
+  "slug": "capcut",
+  "name": "CapCut",
+  "url": "https://www.capcut.com",
+  "category": "Video",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Cut clips, add music and make short videos on your phone.",
+  "free": "Basic editing with a limited set of effects, fonts and music. Advanced AI tools are paid.",
+  "for": "Anyone making Reels, Shorts or TikToks.",
+  "verdict": "Free handles simple edits. Check for Pro-only effects before you export.",
+  "keywords": [
+   "video",
+   "edit",
+   "reel",
+   "shorts",
+   "tiktok",
+   "clip",
+   "captions"
+  ],
+  "checked": "2027-01-01",
+  "pick": true,
+  "added": "2027-01-01",
+  "tags": [
+   "Instagram & TikTok"
+  ],
+  "ai": true
+ },
+ {
+  "slug": "gamma",
+  "name": "Gamma",
+  "url": "https://gamma.app",
+  "category": "Slides",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Type a topic and get a full set of slides to edit.",
+  "free": "You can start for free. We have not confirmed today's limits yet.",
+  "for": "Students and office workers with a presentation due.",
+  "verdict": "Great for a first draft. Rewrite the words so they sound like you.",
+  "keywords": [
+   "presentation",
+   "slides",
+   "ppt",
+   "powerpoint",
+   "pitch",
+   "deck"
+  ],
+  "checked": null,
+  "pick": true,
+  "added": "2027-01-01",
+  "tags": [],
+  "ai": true
+ },
+ {
+  "slug": "claude",
+  "name": "Claude",
+  "url": "https://claude.ai",
+  "category": "Writing",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "An AI helper for writing, long documents and code.",
+  "free": "You can start for free. We have not confirmed today's limits yet.",
+  "for": "People who write a lot or work with long files.",
+  "verdict": "Worth trying next to ChatGPT. Keep the one you enjoy.",
+  "keywords": [
+   "write",
+   "essay",
+   "email",
+   "pdf",
+   "summary",
+   "code",
+   "chat"
+  ],
+  "checked": null,
+  "added": "2027-01-01",
+  "tags": [],
+  "ai": true
+ },
+ {
+  "slug": "perplexity",
+  "name": "Perplexity",
+  "url": "https://www.perplexity.ai",
+  "category": "Study",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Search the web and get an answer with its sources listed.",
+  "free": "You can start for free. We have not confirmed today's limits yet.",
+  "for": "Anyone who wants to check where an answer came from.",
+  "verdict": "Handy for research. Still open the sources.",
+  "keywords": [
+   "research",
+   "search",
+   "question",
+   "study",
+   "sources",
+   "news"
+  ],
+  "checked": null,
+  "added": "2026-12-31",
+  "tags": [],
+  "ai": true
+ },
+ {
+  "slug": "copilot",
+  "name": "Microsoft Copilot",
+  "url": "https://copilot.com",
+  "category": "Writing",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Microsoft's AI chat for questions, drafts and images.",
+  "free": "You can start for free. We have not confirmed today's limits yet.",
+  "for": "Windows and Microsoft 365 users.",
+  "verdict": "Easy to try if it is already on your computer.",
+  "keywords": [
+   "email",
+   "windows",
+   "word",
+   "excel",
+   "chat",
+   "office"
+  ],
+  "checked": null,
+  "added": "2026-12-31",
+  "tags": [
+   "Microsoft"
+  ],
+  "ai": true
+ },
+ {
+  "slug": "grammarly",
+  "name": "Grammarly",
+  "url": "https://www.grammarly.com",
+  "category": "Writing",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Fixes spelling and grammar while you type.",
+  "free": "You can start for free. We have not confirmed today's limits yet.",
+  "for": "Anyone who sends emails in English and second-guesses them.",
+  "verdict": "Use it to catch mistakes, not to change your voice.",
+  "keywords": [
+   "grammar",
+   "email",
+   "english",
+   "spelling",
+   "write",
+   "resume"
+  ],
+  "checked": null,
+  "added": "2026-12-30",
+  "tags": [
+   "Chrome"
+  ],
+  "ai": true
+ },
+ {
+  "slug": "elevenlabs",
+  "name": "ElevenLabs",
+  "url": "https://elevenlabs.io",
+  "category": "Audio",
+  "price": "Freemium",
+  "level": "Medium",
+  "line": "Turns written text into natural-sounding speech.",
+  "free": "10,000 credits a month and 3 Studio projects.",
+  "for": "Video makers who do not want to record their own voice.",
+  "verdict": "The free credits are enough to test a few short videos.",
+  "keywords": [
+   "voice",
+   "audio",
+   "voiceover",
+   "speech",
+   "video",
+   "podcast"
+  ],
+  "checked": "2027-01-01",
+  "added": "2026-12-30",
+  "tags": [],
+  "ai": true
+ },
+ {
+  "slug": "adobe-podcast",
+  "name": "Adobe Podcast",
+  "url": "https://podcast.adobe.com/enhance",
+  "category": "Audio",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Cleans up noisy voice recordings in your browser.",
+  "free": "You can start for free. We have not confirmed today's limits yet.",
+  "for": "Anyone recording on a phone in a noisy room.",
+  "verdict": "Try it before you buy a microphone.",
+  "keywords": [
+   "voice",
+   "audio",
+   "noise",
+   "podcast",
+   "recording",
+   "clean"
+  ],
+  "checked": null,
+  "added": "2026-12-30",
+  "tags": [],
+  "ai": true
+ },
+ {
+  "slug": "suno",
+  "name": "Suno",
+  "url": "https://suno.com",
+  "category": "Audio",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Describe a song and it makes one, with vocals.",
+  "free": "You can start for free. We have not confirmed today's limits yet.",
+  "for": "People who want a fun song or a demo.",
+  "verdict": "Fun to play with. Read the rules before using songs for business.",
+  "keywords": [
+   "music",
+   "song",
+   "audio",
+   "fun",
+   "birthday"
+  ],
+  "checked": null,
+  "added": "2026-12-29",
+  "tags": [],
+  "ai": true
+ },
+ {
+  "slug": "ideogram",
+  "name": "Ideogram",
+  "url": "https://ideogram.ai",
+  "category": "Images",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Makes images from a description, including images with words in them.",
+  "free": "You can start for free. We have not confirmed today's limits yet.",
+  "for": "Posters, stickers and thumbnails that need text.",
+  "verdict": "A good pick when your picture needs readable words.",
+  "keywords": [
+   "image",
+   "poster",
+   "logo",
+   "thumbnail",
+   "sticker",
+   "picture"
+  ],
+  "checked": null,
+  "added": "2026-12-29",
+  "tags": [],
+  "ai": true
+ },
+ {
+  "slug": "photopea",
+  "name": "Photopea",
+  "url": "https://www.photopea.com",
+  "category": "Images",
+  "price": "Free",
+  "level": "Medium",
+  "line": "A full photo editor that runs in your browser.",
+  "free": "The editor is free and shows ads. No install needed.",
+  "for": "Anyone who needs Photoshop-style editing without paying.",
+  "verdict": "Takes an evening to learn, then saves you money.",
+  "keywords": [
+   "photo",
+   "image",
+   "edit",
+   "photoshop",
+   "background",
+   "picture"
+  ],
+  "checked": null,
+  "added": "2026-12-28",
+  "tags": [
+   "No account needed"
+  ],
+  "ai": false
+ },
+ {
+  "slug": "napkin",
+  "name": "Napkin",
+  "url": "https://www.napkin.ai",
+  "category": "Slides",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Turns your text into simple diagrams and visuals.",
+  "free": "You can start for free. We have not confirmed today's limits yet.",
+  "for": "Reports and slides that need a clear picture.",
+  "verdict": "Paste one paragraph and see if the drawing helps.",
+  "keywords": [
+   "diagram",
+   "slides",
+   "presentation",
+   "chart",
+   "infographic"
+  ],
+  "checked": null,
+  "added": "2026-12-28",
+  "tags": [],
+  "ai": true
+ },
+ {
+  "slug": "otter",
+  "name": "Otter",
+  "url": "https://otter.ai",
+  "category": "Business",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Records meetings and turns them into written notes.",
+  "free": "You can start for free. We have not confirmed today's limits yet.",
+  "for": "Students in lectures and people in many meetings.",
+  "verdict": "Useful, but always ask before you record people.",
+  "keywords": [
+   "meeting",
+   "notes",
+   "transcript",
+   "lecture",
+   "business",
+   "summary"
+  ],
+  "checked": null,
+  "added": "2026-12-27",
+  "tags": [
+   "Team work"
+  ],
+  "ai": true
+ },
+ {
+  "slug": "teal",
+  "name": "Teal",
+  "url": "https://www.tealhq.com",
+  "category": "Jobs",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Build your resume and keep track of jobs you applied to.",
+  "free": "You can start for free. We have not confirmed today's limits yet.",
+  "for": "Job seekers applying to more than a few places.",
+  "verdict": "The job tracker alone makes it worth a look.",
+  "keywords": [
+   "resume",
+   "job",
+   "cv",
+   "career",
+   "interview",
+   "cover letter"
+  ],
+  "checked": null,
+  "added": "2026-12-27",
+  "tags": [],
+  "ai": true
+ },
+ {
+  "slug": "goblin-tools",
+  "name": "Goblin Tools",
+  "url": "https://goblin.tools",
+  "category": "Daily Life",
+  "price": "Free",
+  "level": "Easy",
+  "line": "Breaks a big scary task into small steps.",
+  "free": "The website is free to use.",
+  "for": "Anyone who feels stuck and does not know where to begin.",
+  "verdict": "Small, simple and oddly comforting.",
+  "keywords": [
+   "plan",
+   "todo",
+   "task",
+   "focus",
+   "daily",
+   "adhd",
+   "steps"
+  ],
+  "checked": null,
+  "added": "2026-12-26",
+  "tags": [
+   "No account needed"
+  ],
+  "ai": true
+ },
+ {
+  "slug": "v0",
+  "name": "v0",
+  "url": "https://v0.app",
+  "category": "Coding",
+  "price": "Freemium",
+  "level": "Medium",
+  "line": "Describe a web page and it builds one you can edit.",
+  "free": "You can start for free. We have not confirmed today's limits yet.",
+  "for": "People with a website idea and little coding experience.",
+  "verdict": "Start with one page, not a whole app.",
+  "keywords": [
+   "website",
+   "code",
+   "app",
+   "landing page",
+   "business",
+   "build"
+  ],
+  "checked": null,
+  "added": "2026-12-26",
+  "tags": [],
+  "ai": true
+ },
+ {
+  "slug": "excalidraw",
+  "name": "Excalidraw",
+  "url": "https://excalidraw.com",
+  "category": "Design",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "A quick whiteboard with a hand-drawn look.",
+  "free": "The open-source whiteboard is free and works without an account.",
+  "for": "Explaining an idea with boxes and arrows.",
+  "verdict": "Open it and draw. Nothing to set up.",
+  "keywords": [
+   "diagram",
+   "draw",
+   "whiteboard",
+   "plan",
+   "design"
+  ],
+  "checked": null,
+  "added": "2026-12-25",
+  "tags": [
+   "No account needed",
+   "VS Code"
+  ],
+  "ai": false
+ },
+ {
+  "slug": "notion",
+  "name": "Notion",
+  "url": "https://www.notion.com",
+  "category": "Productivity",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Notes, lists and small databases in one place.",
+  "free": "You can start for free. We have not confirmed today's limits yet.",
+  "for": "People who like to organise life and work.",
+  "verdict": "Start with one page. Do not build a whole system on day one.",
+  "keywords": [
+   "notes",
+   "plan",
+   "todo",
+   "organise",
+   "database",
+   "student"
+  ],
+  "checked": null,
+  "added": "2027-01-01",
+  "tags": [
+   "Team work",
+   "Notion"
+  ],
+  "ai": false
+ },
+ {
+  "slug": "figma",
+  "name": "Figma",
+  "url": "https://www.figma.com",
+  "category": "Design",
+  "price": "Freemium",
+  "level": "Medium",
+  "line": "Design apps and websites with other people.",
+  "free": "You can start for free. We have not confirmed today's limits yet.",
+  "for": "Anyone curious about app and web design.",
+  "verdict": "The one to learn if you want to design screens.",
+  "keywords": [
+   "design",
+   "app",
+   "website",
+   "ui",
+   "prototype"
+  ],
+  "checked": null,
+  "added": "2027-01-01",
+  "tags": [
+   "Team work",
+   "Figma"
+  ],
+  "ai": false
+ },
+ {
+  "slug": "trello",
+  "name": "Trello",
+  "url": "https://trello.com",
+  "category": "Productivity",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Move task cards across a simple board.",
+  "free": "You can start for free. We have not confirmed today's limits yet.",
+  "for": "Small teams and people who like to see progress.",
+  "verdict": "Simple enough to explain in one minute.",
+  "keywords": [
+   "task",
+   "todo",
+   "plan",
+   "project",
+   "team",
+   "organise"
+  ],
+  "checked": null,
+  "added": "2027-01-01",
+  "tags": [
+   "Team work"
+  ],
+  "ai": false
+ },
+ {
+  "slug": "zapier",
+  "name": "Zapier",
+  "url": "https://zapier.com",
+  "category": "No-code",
+  "price": "Freemium",
+  "level": "Medium",
+  "line": "Connect two apps so a boring task runs by itself.",
+  "free": "You can start for free. We have not confirmed today's limits yet.",
+  "for": "Small businesses copying data by hand.",
+  "verdict": "Automate one task first and watch it for a week.",
+  "keywords": [
+   "automation",
+   "automate",
+   "business",
+   "email",
+   "connect"
+  ],
+  "checked": null,
+  "added": "2027-01-01",
+  "tags": [
+   "Notion",
+   "Shopify",
+   "Y Combinator"
+  ],
+  "ai": false
+ },
+ {
+  "slug": "n8n",
+  "name": "n8n",
+  "url": "https://n8n.io",
+  "category": "No-code",
+  "price": "Freemium",
+  "level": "Hard",
+  "line": "Build bigger automations you can run on your own computer.",
+  "free": "The community version can be run on your own computer for free.",
+  "for": "People comfortable with technical setup.",
+  "verdict": "Powerful, but not where to begin.",
+  "keywords": [
+   "automation",
+   "automate",
+   "agent",
+   "workflow"
+  ],
+  "checked": null,
+  "added": "2027-01-01",
+  "tags": [
+   "Notion"
+  ],
+  "ai": false
+ },
+ {
+  "slug": "framer",
+  "name": "Framer",
+  "url": "https://www.framer.com",
+  "category": "No-code",
+  "price": "Freemium",
+  "level": "Medium",
+  "line": "Design a website and publish it without code.",
+  "free": "You can start for free. We have not confirmed today's limits yet.",
+  "for": "Portfolios and small business sites.",
+  "verdict": "Good-looking results. Check what the free site includes.",
+  "keywords": [
+   "website",
+   "portfolio",
+   "landing page",
+   "build",
+   "site"
+  ],
+  "checked": null,
+  "added": "2027-01-01",
+  "tags": [
+   "Framer"
+  ],
+  "ai": false
+ },
+ {
+  "slug": "replit",
+  "name": "Replit",
+  "url": "https://replit.com",
+  "category": "Coding",
+  "price": "Freemium",
+  "level": "Medium",
+  "line": "Write and run code in your browser, with AI help.",
+  "free": "You can start for free. We have not confirmed today's limits yet.",
+  "for": "People learning to code.",
+  "verdict": "Nothing to install, which removes the hardest first step.",
+  "keywords": [
+   "code",
+   "app",
+   "learn",
+   "build",
+   "website"
+  ],
+  "checked": null,
+  "added": "2027-01-01",
+  "tags": [
+   "Y Combinator"
+  ],
+  "ai": true
+ },
+ {
+  "slug": "colab",
+  "name": "Google Colab",
+  "url": "https://colab.research.google.com",
+  "category": "Coding",
+  "price": "Freemium",
+  "level": "Medium",
+  "line": "Run Python in your browser.",
+  "free": "You can start for free. We have not confirmed today's limits yet.",
+  "for": "Students learning Python and data.",
+  "verdict": "The easiest way to try Python.",
+  "keywords": [
+   "code",
+   "python",
+   "data",
+   "learn"
+  ],
+  "checked": null,
+  "added": "2027-01-01",
+  "tags": [
+   "Google"
+  ],
+  "ai": false
+ },
+ {
+  "slug": "descript",
+  "name": "Descript",
+  "url": "https://www.descript.com",
+  "category": "Video",
+  "price": "Freemium",
+  "level": "Medium",
+  "line": "Edit a video by editing its words.",
+  "free": "You can start for free. We have not confirmed today's limits yet.",
+  "for": "People who talk in their videos.",
+  "verdict": "Worth trying if timelines scare you.",
+  "keywords": [
+   "video",
+   "edit",
+   "podcast",
+   "transcript",
+   "captions"
+  ],
+  "checked": null,
+  "added": "2027-01-01",
+  "tags": [
+   "Instagram & TikTok"
+  ],
+  "ai": true
+ },
+ {
+  "slug": "runway",
+  "name": "Runway",
+  "url": "https://runwayml.com",
+  "category": "Video",
+  "price": "Freemium",
+  "level": "Medium",
+  "line": "Make short video clips from text or images.",
+  "free": "You can start for free. We have not confirmed today's limits yet.",
+  "for": "Creators who want to try AI video.",
+  "verdict": "Fun to test. Free credits can go quickly.",
+  "keywords": [
+   "video",
+   "clip",
+   "animation",
+   "ai video"
+  ],
+  "checked": null,
+  "added": "2027-01-01",
+  "tags": [],
+  "ai": true
+ },
+ {
+  "slug": "buffer",
+  "name": "Buffer",
+  "url": "https://buffer.com",
+  "category": "Marketing",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Plan and schedule social media posts.",
+  "free": "You can start for free. We have not confirmed today's limits yet.",
+  "for": "Creators and small businesses.",
+  "verdict": "Plan one week at a time.",
+  "keywords": [
+   "social media",
+   "post",
+   "schedule",
+   "instagram",
+   "marketing"
+  ],
+  "checked": null,
+  "added": "2027-01-01",
+  "tags": [
+   "Instagram & TikTok"
+  ],
+  "ai": false
+ },
+ {
+  "slug": "deepl",
+  "name": "DeepL",
+  "url": "https://www.deepl.com",
+  "category": "Writing",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Translate text and documents.",
+  "free": "You can start for free. We have not confirmed today's limits yet.",
+  "for": "Anyone working in more than one language.",
+  "verdict": "Always ask a fluent speaker to check important text.",
+  "keywords": [
+   "translate",
+   "language",
+   "english",
+   "email"
+  ],
+  "checked": null,
+  "added": "2027-01-01",
+  "tags": [
+   "Chrome"
+  ],
+  "ai": true
+ },
+ {
+  "slug": "khan-academy",
+  "name": "Khan Academy",
+  "url": "https://www.khanacademy.org",
+  "category": "Study",
+  "price": "Free",
+  "level": "Easy",
+  "line": "Free lessons in maths, science and more.",
+  "free": "The lessons and practice are free.",
+  "for": "School students and adults who want a refresher.",
+  "verdict": "Still one of the best free places to learn.",
+  "keywords": [
+   "study",
+   "math",
+   "maths",
+   "learn",
+   "exam",
+   "science"
+  ],
+  "checked": null,
+  "added": "2027-01-01",
+  "tags": [],
+  "ai": false
+ },
+ {
+  "slug": "bitwarden",
+  "name": "Bitwarden",
+  "url": "https://bitwarden.com",
+  "category": "Security",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Remembers your passwords so you do not have to.",
+  "free": "Save passwords and use them on your devices.",
+  "for": "Everyone who uses the same password twice.",
+  "verdict": "Set it up this weekend.",
+  "keywords": [
+   "password",
+   "security",
+   "safe",
+   "login"
+  ],
+  "checked": null,
+  "added": "2027-01-01",
+  "tags": [
+   "Chrome",
+   "Apple"
+  ],
+  "ai": false
+ },
+ {
+  "slug": "have-i-been-pwned",
+  "name": "Have I Been Pwned",
+  "url": "https://haveibeenpwned.com",
+  "category": "Security",
+  "price": "Free",
+  "level": "Easy",
+  "line": "Check if your email was in a known data leak.",
+  "free": "Checking your email is free.",
+  "for": "Anyone with an old email account.",
+  "verdict": "Takes ten seconds. Change any password that leaked.",
+  "keywords": [
+   "password",
+   "security",
+   "leak",
+   "email",
+   "safe"
+  ],
+  "checked": null,
+  "added": "2027-01-01",
+  "tags": [
+   "No account needed"
+  ],
+  "ai": false
+ },
+ {
+  "slug": "virustotal",
+  "name": "VirusTotal",
+  "url": "https://www.virustotal.com",
+  "category": "Security",
+  "price": "Free",
+  "level": "Easy",
+  "line": "Check a strange file or link before you open it.",
+  "free": "Basic checks are free.",
+  "for": "Anyone who gets suspicious links.",
+  "verdict": "Do not upload private files. They can be shared with security researchers.",
+  "keywords": [
+   "virus",
+   "security",
+   "link",
+   "safe",
+   "file",
+   "scam"
+  ],
+  "checked": null,
+  "added": "2027-01-01",
+  "tags": [
+   "No account needed"
+  ],
+  "ai": false
+ },
+ {
+  "slug": "todoist",
+  "name": "Todoist",
+  "url": "https://www.todoist.com",
+  "category": "Productivity",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "A to-do list that stays out of your way.",
+  "free": "Personal task lists with a limit on projects.",
+  "verdict": "Free is enough for one person.",
+  "keywords": [
+   "todo",
+   "task",
+   "list",
+   "reminder",
+   "plan"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Chrome",
+   "Apple"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "People who forget things."
+ },
+ {
+  "slug": "ticktick",
+  "name": "TickTick",
+  "url": "https://ticktick.com",
+  "category": "Productivity",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Tasks, habits and a focus timer in one app.",
+  "free": "Tasks, lists and basic habits.",
+  "verdict": "Pick this if you want a timer built in.",
+  "keywords": [
+   "todo",
+   "habit",
+   "timer",
+   "task",
+   "focus"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Chrome",
+   "Apple"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Students and habit builders."
+ },
+ {
+  "slug": "google-calendar",
+  "name": "Google Calendar",
+  "url": "https://calendar.google.com",
+  "category": "Productivity",
+  "price": "Free",
+  "level": "Easy",
+  "line": "Plan your days and share times with others.",
+  "free": "The full personal calendar with a Google account.",
+  "verdict": "Hard to beat for free.",
+  "keywords": [
+   "calendar",
+   "schedule",
+   "meeting",
+   "plan",
+   "time"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Google"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Anyone with a busy week."
+ },
+ {
+  "slug": "tally",
+  "name": "Tally",
+  "url": "https://tally.so",
+  "category": "Productivity",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Make a form by typing, like a document.",
+  "free": "Forms and answers, with a small Tally label.",
+  "verdict": "Our first pick for forms. We use it for our own.",
+  "keywords": [
+   "form",
+   "survey",
+   "quiz",
+   "questions"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Notion"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Anyone collecting answers."
+ },
+ {
+  "slug": "google-forms",
+  "name": "Google Forms",
+  "url": "https://docs.google.com/forms/",
+  "category": "Productivity",
+  "price": "Free",
+  "level": "Easy",
+  "line": "Quick forms that fill a spreadsheet for you.",
+  "free": "Forms, quizzes and results in Google Sheets.",
+  "verdict": "Plain to look at, but it never gets in the way.",
+  "keywords": [
+   "form",
+   "survey",
+   "quiz",
+   "school"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Google"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Teachers, clubs and teams."
+ },
+ {
+  "slug": "slack",
+  "name": "Slack",
+  "url": "https://slack.com",
+  "category": "Productivity",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Team chat sorted into channels.",
+  "free": "Chat with a limited message history.",
+  "verdict": "Fine for free until you need old messages.",
+  "keywords": [
+   "chat",
+   "team",
+   "message",
+   "work"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Team work"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Small teams."
+ },
+ {
+  "slug": "discord",
+  "name": "Discord",
+  "url": "https://discord.com",
+  "category": "Productivity",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Voice, video and chat rooms for groups.",
+  "free": "Servers, voice and text chat.",
+  "verdict": "Most people never need the paid plan.",
+  "keywords": [
+   "chat",
+   "community",
+   "voice",
+   "group"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Team work"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Communities, clubs and friends."
+ },
+ {
+  "slug": "loom",
+  "name": "Loom",
+  "url": "https://www.loom.com",
+  "category": "Productivity",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Record your screen and send a link.",
+  "free": "A limited number of short recordings.",
+  "verdict": "Good for quick how-to videos.",
+  "keywords": [
+   "screen",
+   "record",
+   "video",
+   "explain"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Chrome"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Anyone tired of long emails."
+ },
+ {
+  "slug": "anytype",
+  "name": "Anytype",
+  "url": "https://anytype.io",
+  "category": "Productivity",
+  "price": "Freemium",
+  "level": "Medium",
+  "line": "Private notes that live on your device.",
+  "free": "Local notes with some shared storage.",
+  "verdict": "Try it if Notion feels too public.",
+  "keywords": [
+   "notes",
+   "private",
+   "offline",
+   "documents"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Apple"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "People who want notes offline."
+ },
+ {
+  "slug": "logseq",
+  "name": "Logseq",
+  "url": "https://logseq.com",
+  "category": "Productivity",
+  "price": "Free",
+  "level": "Medium",
+  "line": "Notes as linked bullet points.",
+  "free": "The app is free and open source.",
+  "verdict": "Takes a day to click, then it sticks.",
+  "keywords": [
+   "notes",
+   "outline",
+   "study",
+   "research"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Apple",
+   "No account needed"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Students and researchers."
+ },
+ {
+  "slug": "raycast",
+  "name": "Raycast",
+  "url": "https://www.raycast.com",
+  "category": "Productivity",
+  "price": "Freemium",
+  "level": "Medium",
+  "line": "Open apps and do small jobs from one search box.",
+  "free": "The launcher and a large extension store.",
+  "verdict": "Free does plenty.",
+  "keywords": [
+   "mac",
+   "launcher",
+   "shortcut",
+   "search"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Raycast",
+   "Apple"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Mac users who like the keyboard."
+ },
+ {
+  "slug": "rectangle",
+  "name": "Rectangle",
+  "url": "https://rectangleapp.com",
+  "category": "Productivity",
+  "price": "Free",
+  "level": "Easy",
+  "line": "Snap Mac windows side by side.",
+  "free": "The full basic app.",
+  "verdict": "Install it once and forget it.",
+  "keywords": [
+   "mac",
+   "window",
+   "split",
+   "screen"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Apple",
+   "No account needed"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Mac users with too many windows."
+ },
+ {
+  "slug": "powertoys",
+  "name": "Microsoft PowerToys",
+  "url": "https://learn.microsoft.com/windows/powertoys/",
+  "category": "Productivity",
+  "price": "Free",
+  "level": "Medium",
+  "line": "Extra tools for Windows, from Microsoft.",
+  "free": "Everything.",
+  "verdict": "Worth it for the text grabber alone.",
+  "keywords": [
+   "windows",
+   "shortcut",
+   "resize",
+   "utility"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Microsoft",
+   "No account needed"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Windows users who like shortcuts."
+ },
+ {
+  "slug": "obs",
+  "name": "OBS Studio",
+  "url": "https://obsproject.com",
+  "category": "Video",
+  "price": "Free",
+  "level": "Medium",
+  "line": "Record your screen or stream live.",
+  "free": "Everything. It is open source.",
+  "verdict": "Free with no watermark. Setup takes a little time.",
+  "keywords": [
+   "record",
+   "stream",
+   "screen",
+   "live",
+   "video"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "No account needed"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Streamers and teachers."
+ },
+ {
+  "slug": "streamlabs",
+  "name": "Streamlabs",
+  "url": "https://www.streamlabs.com",
+  "category": "Video",
+  "price": "Freemium",
+  "level": "Medium",
+  "line": "Streaming with alerts and themes ready to go.",
+  "free": "Streaming with basic alerts.",
+  "verdict": "Easier to start with than OBS.",
+  "keywords": [
+   "stream",
+   "live",
+   "twitch",
+   "alerts"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Instagram & TikTok"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "New streamers."
+ },
+ {
+  "slug": "audacity",
+  "name": "Audacity",
+  "url": "https://www.audacityteam.org",
+  "category": "Audio",
+  "price": "Free",
+  "level": "Medium",
+  "line": "Record and cut audio on your computer.",
+  "free": "Everything.",
+  "verdict": "Old-school look, very useful.",
+  "keywords": [
+   "audio",
+   "record",
+   "podcast",
+   "cut",
+   "sound"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "No account needed"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Podcasters and musicians."
+ },
+ {
+  "slug": "freesound",
+  "name": "Freesound",
+  "url": "https://freesound.org",
+  "category": "Audio",
+  "price": "Free",
+  "level": "Easy",
+  "line": "A huge library of sounds shared by people.",
+  "free": "All sounds, with a free account to download.",
+  "verdict": "Check each sound's licence first.",
+  "keywords": [
+   "sound",
+   "effect",
+   "audio",
+   "music"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [],
+  "ai": false,
+  "dir": 1,
+  "for": "Video makers."
+ },
+ {
+  "slug": "mixkit",
+  "name": "Mixkit",
+  "url": "https://www.mixkit.co",
+  "category": "Video",
+  "price": "Free",
+  "level": "Easy",
+  "line": "Free stock video, music and templates.",
+  "free": "Free clips under Mixkit's licence.",
+  "verdict": "Check the licence on each item.",
+  "keywords": [
+   "stock",
+   "video",
+   "clip",
+   "music",
+   "footage"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "No account needed"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Anyone making videos."
+ },
+ {
+  "slug": "gimp",
+  "name": "GIMP",
+  "url": "https://www.gimp.org",
+  "category": "Images",
+  "price": "Free",
+  "level": "Hard",
+  "line": "A full photo editor you install.",
+  "free": "Everything.",
+  "verdict": "Powerful. Photopea is easier for day one.",
+  "keywords": [
+   "photo",
+   "edit",
+   "photoshop",
+   "image"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "No account needed"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "People ready to learn a big tool."
+ },
+ {
+  "slug": "blender",
+  "name": "Blender",
+  "url": "https://www.blender.org",
+  "category": "Design",
+  "price": "Free",
+  "level": "Hard",
+  "line": "Make 3D models and animation.",
+  "free": "Everything.",
+  "verdict": "Hard at first. Nothing else this strong is free.",
+  "keywords": [
+   "3d",
+   "model",
+   "animation",
+   "render"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "No account needed"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Patient, curious makers."
+ },
+ {
+  "slug": "spline",
+  "name": "Spline",
+  "url": "https://spline.design",
+  "category": "Design",
+  "price": "Freemium",
+  "level": "Medium",
+  "line": "Simple 3D design in the browser.",
+  "free": "Personal files with a Spline mark.",
+  "verdict": "The friendly way into 3D.",
+  "keywords": [
+   "3d",
+   "web",
+   "design",
+   "animation"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Framer",
+   "Webflow"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Designers new to 3D."
+ },
+ {
+  "slug": "rive",
+  "name": "Rive",
+  "url": "https://rive.app",
+  "category": "Design",
+  "price": "Freemium",
+  "level": "Hard",
+  "line": "Animations that react to people.",
+  "free": "Learning and making files.",
+  "verdict": "Great results, steep start.",
+  "keywords": [
+   "animation",
+   "motion",
+   "interactive"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Framer",
+   "Webflow"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "App and game designers."
+ },
+ {
+  "slug": "lottiefiles",
+  "name": "LottieFiles",
+  "url": "https://lottiefiles.com",
+  "category": "Design",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Ready-made small animations.",
+  "free": "Many free animations to use.",
+  "verdict": "Start with the free library.",
+  "keywords": [
+   "animation",
+   "icon",
+   "motion"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Figma",
+   "Framer",
+   "Webflow"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Anyone making a site feel alive."
+ },
+ {
+  "slug": "maze",
+  "name": "Maze",
+  "url": "https://www.maze.co",
+  "category": "Design",
+  "price": "Freemium",
+  "level": "Medium",
+  "line": "Test a design with real people.",
+  "free": "A small number of tests.",
+  "verdict": "Enough for one small study.",
+  "keywords": [
+   "test",
+   "research",
+   "user",
+   "survey"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Figma"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Designers checking an idea."
+ },
+ {
+  "slug": "tldraw",
+  "name": "tldraw",
+  "url": "https://www.tldraw.com",
+  "category": "Design",
+  "price": "Free",
+  "level": "Easy",
+  "line": "A quick whiteboard in the browser.",
+  "free": "The online whiteboard.",
+  "verdict": "Open it and draw.",
+  "keywords": [
+   "whiteboard",
+   "draw",
+   "sketch",
+   "diagram"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "No account needed"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Sketching an idea fast."
+ },
+ {
+  "slug": "wordpress",
+  "name": "WordPress",
+  "url": "https://www.wordpress.org",
+  "category": "No-code",
+  "price": "Free",
+  "level": "Medium",
+  "line": "Build a site you fully own.",
+  "free": "The software. Hosting costs extra.",
+  "verdict": "Free software, but plan for hosting.",
+  "keywords": [
+   "website",
+   "blog",
+   "site",
+   "cms"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "WordPress"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Bloggers and small businesses."
+ },
+ {
+  "slug": "webflow",
+  "name": "Webflow",
+  "url": "https://www.webflow.com",
+  "category": "No-code",
+  "price": "Freemium",
+  "level": "Hard",
+  "line": "Design real websites without code.",
+  "free": "A starter site on a Webflow address.",
+  "verdict": "Free to learn on, paid to launch properly.",
+  "keywords": [
+   "website",
+   "design",
+   "site",
+   "builder"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Webflow",
+   "Y Combinator"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Designers who want control."
+ },
+ {
+  "slug": "make",
+  "name": "Make",
+  "url": "https://make.com",
+  "category": "No-code",
+  "price": "Freemium",
+  "level": "Medium",
+  "line": "Join apps together by drawing lines.",
+  "free": "A monthly limit of small jobs.",
+  "verdict": "More visual than Zapier.",
+  "keywords": [
+   "automation",
+   "connect",
+   "workflow"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Notion",
+   "Shopify"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "People who repeat the same clicks."
+ },
+ {
+  "slug": "bubble",
+  "name": "Bubble",
+  "url": "https://bubble.io",
+  "category": "No-code",
+  "price": "Freemium",
+  "level": "Hard",
+  "line": "Build web apps without code.",
+  "free": "Building and testing.",
+  "verdict": "Free to build, paid to go live.",
+  "keywords": [
+   "app",
+   "builder",
+   "nocode",
+   "startup"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [],
+  "ai": false,
+  "dir": 1,
+  "for": "People with an app idea."
+ },
+ {
+  "slug": "woocommerce",
+  "name": "WooCommerce",
+  "url": "https://woocommerce.com",
+  "category": "Selling",
+  "price": "Free",
+  "level": "Medium",
+  "line": "Turn a WordPress site into a shop.",
+  "free": "The core shop plugin. Hosting costs extra.",
+  "verdict": "Cheap if you have the time.",
+  "keywords": [
+   "shop",
+   "store",
+   "sell",
+   "ecommerce"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "WordPress"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Shops already on WordPress."
+ },
+ {
+  "slug": "gumroad",
+  "name": "Gumroad",
+  "url": "https://gumroad.com",
+  "category": "Selling",
+  "price": "Free",
+  "level": "Easy",
+  "line": "Sell a file with one link.",
+  "free": "No monthly fee. They take a cut of each sale.",
+  "verdict": "You only pay when you sell.",
+  "keywords": [
+   "sell",
+   "digital",
+   "ebook",
+   "store"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [],
+  "ai": false,
+  "dir": 1,
+  "for": "First-time sellers."
+ },
+ {
+  "slug": "ko-fi",
+  "name": "Ko-fi",
+  "url": "https://ko-fi.com",
+  "category": "Selling",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Tips, shop and memberships for creators.",
+  "free": "A page that takes tips.",
+  "verdict": "A gentle first step to getting paid.",
+  "keywords": [
+   "tips",
+   "donate",
+   "creator",
+   "sell"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Instagram & TikTok"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Artists and creators."
+ },
+ {
+  "slug": "printful",
+  "name": "Printful",
+  "url": "https://www.printful.com",
+  "category": "Selling",
+  "price": "Free",
+  "level": "Medium",
+  "line": "Your design, printed and posted for you.",
+  "free": "Free to join. You pay for each item made.",
+  "verdict": "No stock to buy first.",
+  "keywords": [
+   "print",
+   "tshirt",
+   "merch",
+   "shipping"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Shopify",
+   "WordPress"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "People selling shirts and mugs."
+ },
+ {
+  "slug": "printify",
+  "name": "Printify",
+  "url": "https://printify.com",
+  "category": "Selling",
+  "price": "Freemium",
+  "level": "Medium",
+  "line": "Compare printers for your designs.",
+  "free": "Free plan, then pay for each item.",
+  "verdict": "Order a sample before you sell.",
+  "keywords": [
+   "print",
+   "tshirt",
+   "merch",
+   "shipping"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Shopify",
+   "WordPress"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "People testing merch ideas."
+ },
+ {
+  "slug": "hubspot",
+  "name": "HubSpot CRM",
+  "url": "https://www.hubspot.com",
+  "category": "Business",
+  "price": "Freemium",
+  "level": "Medium",
+  "line": "Keep track of customers and deals.",
+  "free": "Contacts and basic sales tools.",
+  "verdict": "Free is useful. Paid gets costly fast.",
+  "keywords": [
+   "customer",
+   "sales",
+   "crm",
+   "contacts"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "WordPress",
+   "Chrome"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Small teams that sell."
+ },
+ {
+  "slug": "wave",
+  "name": "Wave",
+  "url": "https://www.waveapps.com",
+  "category": "Business",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Invoices and simple bookkeeping.",
+  "free": "Invoices and basic records. Country limits apply.",
+  "verdict": "Check it works in your country first.",
+  "keywords": [
+   "invoice",
+   "accounting",
+   "money",
+   "freelance"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [],
+  "ai": false,
+  "dir": 1,
+  "for": "Freelancers."
+ },
+ {
+  "slug": "crisp",
+  "name": "Crisp",
+  "url": "https://crisp.chat",
+  "category": "Business",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "A chat box for your website.",
+  "free": "A basic chat for a small team.",
+  "verdict": "Free is fine for your first customers.",
+  "keywords": [
+   "chat",
+   "support",
+   "customer",
+   "website"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "WordPress",
+   "Shopify"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Small sites with questions to answer."
+ },
+ {
+  "slug": "docuseal",
+  "name": "DocuSeal",
+  "url": "https://docuseal.com",
+  "category": "Business",
+  "price": "Freemium",
+  "level": "Medium",
+  "line": "Send a document to be signed online.",
+  "free": "Open source, or a limited hosted plan.",
+  "verdict": "A good answer to paid signing apps.",
+  "keywords": [
+   "sign",
+   "contract",
+   "pdf",
+   "legal"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [],
+  "ai": false,
+  "dir": 1,
+  "for": "Freelancers and small teams."
+ },
+ {
+  "slug": "hunter",
+  "name": "Hunter",
+  "url": "https://hunter.io",
+  "category": "Marketing",
+  "price": "Freemium",
+  "level": "Medium",
+  "line": "Find a company's public work emails.",
+  "free": "A small number of searches each month.",
+  "verdict": "Write to people, never spam them.",
+  "keywords": [
+   "email",
+   "lead",
+   "outreach",
+   "find"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Chrome"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "People doing careful outreach."
+ },
+ {
+  "slug": "mailerlite",
+  "name": "MailerLite",
+  "url": "https://www.mailerlite.com",
+  "category": "Marketing",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Send newsletters that look good.",
+  "free": "A small list with monthly limits.",
+  "verdict": "Simpler than most.",
+  "keywords": [
+   "email",
+   "newsletter",
+   "campaign"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "WordPress",
+   "Shopify"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "First newsletters."
+ },
+ {
+  "slug": "mailchimp",
+  "name": "Mailchimp",
+  "url": "https://mailchimp.com",
+  "category": "Marketing",
+  "price": "Freemium",
+  "level": "Medium",
+  "line": "Email marketing with many extras.",
+  "free": "A very small list.",
+  "verdict": "Compare the limits with MailerLite first.",
+  "keywords": [
+   "email",
+   "newsletter",
+   "campaign"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Shopify",
+   "WordPress"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Shops that want it all in one place."
+ },
+ {
+  "slug": "google-analytics",
+  "name": "Google Analytics",
+  "url": "https://analytics.google.com",
+  "category": "Marketing",
+  "price": "Free",
+  "level": "Hard",
+  "line": "See who visits your site.",
+  "free": "The standard version.",
+  "verdict": "Powerful, but confusing at first.",
+  "keywords": [
+   "analytics",
+   "traffic",
+   "visitors",
+   "website"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Google"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Site owners who like numbers."
+ },
+ {
+  "slug": "clarity",
+  "name": "Microsoft Clarity",
+  "url": "https://clarity.microsoft.com",
+  "category": "Marketing",
+  "price": "Free",
+  "level": "Easy",
+  "line": "Watch how people use your site.",
+  "free": "Heatmaps and recordings.",
+  "verdict": "Start here before Google Analytics.",
+  "keywords": [
+   "analytics",
+   "heatmap",
+   "visitors",
+   "website"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Microsoft",
+   "Shopify",
+   "WordPress"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Anyone with a website."
+ },
+ {
+  "slug": "search-console",
+  "name": "Google Search Console",
+  "url": "https://search.google.com/search-console",
+  "category": "Marketing",
+  "price": "Free",
+  "level": "Medium",
+  "line": "See how your site shows up in Google.",
+  "free": "Everything.",
+  "verdict": "Set it up on day one.",
+  "keywords": [
+   "seo",
+   "google",
+   "search",
+   "ranking"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Google"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Anyone with a website."
+ },
+ {
+  "slug": "google-trends",
+  "name": "Google Trends",
+  "url": "https://trends.google.com",
+  "category": "Marketing",
+  "price": "Free",
+  "level": "Easy",
+  "line": "See what people are searching for.",
+  "free": "Everything.",
+  "verdict": "Check it before you make a video.",
+  "keywords": [
+   "trend",
+   "seo",
+   "ideas",
+   "search"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Google",
+   "No account needed"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Creators looking for ideas."
+ },
+ {
+  "slug": "google-business",
+  "name": "Google Business Profile",
+  "url": "https://www.google.com/business/",
+  "category": "Marketing",
+  "price": "Free",
+  "level": "Easy",
+  "line": "Show your business on Google Maps, with reviews.",
+  "free": "The full profile.",
+  "verdict": "If you have a shop, do this first.",
+  "keywords": [
+   "reviews",
+   "local",
+   "maps",
+   "business"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Google"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Local businesses."
+ },
+ {
+  "slug": "metricool",
+  "name": "Metricool",
+  "url": "https://www.metricool.com",
+  "category": "Marketing",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Plan posts and see what worked.",
+  "free": "One brand with limits.",
+  "verdict": "Good numbers for free.",
+  "keywords": [
+   "social",
+   "schedule",
+   "post",
+   "instagram"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Instagram & TikTok"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Creators with a few accounts."
+ },
+ {
+  "slug": "substack",
+  "name": "Substack",
+  "url": "https://substack.com",
+  "category": "Marketing",
+  "price": "Free",
+  "level": "Easy",
+  "line": "Start a newsletter today.",
+  "free": "Free to publish. They take a cut of paid subscriptions.",
+  "verdict": "The fastest way to begin.",
+  "keywords": [
+   "newsletter",
+   "write",
+   "blog",
+   "email"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [],
+  "ai": false,
+  "dir": 1,
+  "for": "Writers."
+ },
+ {
+  "slug": "vs-code",
+  "name": "Visual Studio Code",
+  "url": "https://code.visualstudio.com",
+  "category": "Coding",
+  "price": "Free",
+  "level": "Medium",
+  "line": "The code editor most people use.",
+  "free": "Everything.",
+  "verdict": "Install this first.",
+  "keywords": [
+   "code",
+   "editor",
+   "program",
+   "learn"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "VS Code",
+   "Microsoft",
+   "No account needed"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Anyone learning to code."
+ },
+ {
+  "slug": "github",
+  "name": "GitHub",
+  "url": "https://github.com",
+  "category": "Coding",
+  "price": "Freemium",
+  "level": "Medium",
+  "line": "Keep and share your code.",
+  "free": "Unlimited personal projects.",
+  "verdict": "Free covers most people.",
+  "keywords": [
+   "code",
+   "git",
+   "share",
+   "project"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "VS Code"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Anyone who codes."
+ },
+ {
+  "slug": "supabase",
+  "name": "Supabase",
+  "url": "https://supabase.com",
+  "category": "Coding",
+  "price": "Freemium",
+  "level": "Hard",
+  "line": "A database and login for your app.",
+  "free": "Small projects, paused when unused.",
+  "verdict": "A strong free start.",
+  "keywords": [
+   "database",
+   "backend",
+   "login",
+   "app"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Y Combinator"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "People building apps."
+ },
+ {
+  "slug": "neon",
+  "name": "Neon",
+  "url": "https://neon.com",
+  "category": "Coding",
+  "price": "Freemium",
+  "level": "Hard",
+  "line": "A Postgres database that sleeps when idle.",
+  "free": "Small databases.",
+  "verdict": "Good for side projects.",
+  "keywords": [
+   "database",
+   "postgres",
+   "backend"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [],
+  "ai": false,
+  "dir": 1,
+  "for": "Developers."
+ },
+ {
+  "slug": "vercel",
+  "name": "Vercel",
+  "url": "https://vercel.com",
+  "category": "Coding",
+  "price": "Freemium",
+  "level": "Medium",
+  "line": "Put a website online in minutes.",
+  "free": "Personal, non-commercial projects.",
+  "verdict": "Read the free plan rules before you earn from it.",
+  "keywords": [
+   "host",
+   "deploy",
+   "website"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [],
+  "ai": false,
+  "dir": 1,
+  "for": "People building with Next.js."
+ },
+ {
+  "slug": "netlify",
+  "name": "Netlify",
+  "url": "https://www.netlify.com",
+  "category": "Coding",
+  "price": "Freemium",
+  "level": "Medium",
+  "line": "Drag a folder in, get a website.",
+  "free": "Small sites with monthly limits.",
+  "verdict": "The easiest way to get a page online.",
+  "keywords": [
+   "host",
+   "deploy",
+   "website"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [],
+  "ai": false,
+  "dir": 1,
+  "for": "First websites."
+ },
+ {
+  "slug": "nextjs",
+  "name": "Next.js",
+  "url": "https://nextjs.org",
+  "category": "Coding",
+  "price": "Free",
+  "level": "Hard",
+  "line": "A popular way to build websites with React.",
+  "free": "Everything.",
+  "verdict": "Learn a little React first.",
+  "keywords": [
+   "framework",
+   "react",
+   "website",
+   "code"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "VS Code"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "People who know some code."
+ },
+ {
+  "slug": "tailwind",
+  "name": "Tailwind CSS",
+  "url": "https://tailwindcss.com",
+  "category": "Coding",
+  "price": "Free",
+  "level": "Medium",
+  "line": "Style a page without leaving your HTML.",
+  "free": "The framework.",
+  "verdict": "Looks odd, works well.",
+  "keywords": [
+   "css",
+   "style",
+   "framework",
+   "design"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "VS Code"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "People building websites."
+ },
+ {
+  "slug": "postman",
+  "name": "Postman",
+  "url": "https://www.postman.com",
+  "category": "Coding",
+  "price": "Freemium",
+  "level": "Medium",
+  "line": "Test how apps talk to each other.",
+  "free": "Solo use with limits.",
+  "verdict": "Enough for learning.",
+  "keywords": [
+   "api",
+   "test",
+   "request",
+   "code"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [],
+  "ai": false,
+  "dir": 1,
+  "for": "People learning APIs."
+ },
+ {
+  "slug": "playwright",
+  "name": "Playwright",
+  "url": "https://playwright.dev",
+  "category": "Coding",
+  "price": "Free",
+  "level": "Hard",
+  "line": "Test a website automatically.",
+  "free": "Everything.",
+  "verdict": "Saves hours of clicking.",
+  "keywords": [
+   "test",
+   "browser",
+   "code"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "VS Code"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Developers."
+ },
+ {
+  "slug": "sentry",
+  "name": "Sentry",
+  "url": "https://sentry.io",
+  "category": "Coding",
+  "price": "Freemium",
+  "level": "Medium",
+  "line": "Get told when your app breaks.",
+  "free": "One person with monthly limits.",
+  "verdict": "Add it before launch day.",
+  "keywords": [
+   "error",
+   "monitor",
+   "bug",
+   "app"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [],
+  "ai": false,
+  "dir": 1,
+  "for": "People with a live app."
+ },
+ {
+  "slug": "posthog",
+  "name": "PostHog",
+  "url": "https://www.posthog.com",
+  "category": "Coding",
+  "price": "Freemium",
+  "level": "Medium",
+  "line": "See what people do in your app.",
+  "free": "A monthly allowance.",
+  "verdict": "The free amount is large for a small app.",
+  "keywords": [
+   "analytics",
+   "product",
+   "app"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Y Combinator"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "People with a live app."
+ },
+ {
+  "slug": "uptimerobot",
+  "name": "UptimeRobot",
+  "url": "https://uptimerobot.com",
+  "category": "Security",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Tells you when your site goes down.",
+  "free": "Basic checks for personal sites.",
+  "verdict": "Set it once.",
+  "keywords": [
+   "monitor",
+   "website",
+   "down",
+   "uptime"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [],
+  "ai": false,
+  "dir": 1,
+  "for": "Site owners."
+ },
+ {
+  "slug": "proton-vpn",
+  "name": "Proton VPN",
+  "url": "https://protonvpn.com",
+  "category": "Security",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Hide your traffic on public Wi-Fi.",
+  "free": "One device on free servers.",
+  "verdict": "A free VPN from a known company.",
+  "keywords": [
+   "vpn",
+   "privacy",
+   "wifi",
+   "safe"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Apple",
+   "Chrome"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Travellers and cafe workers."
+ },
+ {
+  "slug": "proton-mail",
+  "name": "Proton Mail",
+  "url": "https://proton.me",
+  "category": "Security",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Private email.",
+  "free": "One address with limited storage.",
+  "verdict": "Good as a second address.",
+  "keywords": [
+   "email",
+   "privacy",
+   "private",
+   "safe"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Apple"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "People leaving ad-funded email."
+ },
+ {
+  "slug": "malwarebytes",
+  "name": "Malwarebytes",
+  "url": "https://www.malwarebytes.com",
+  "category": "Security",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Scan a computer for nasty software.",
+  "free": "Scanning and cleaning by hand.",
+  "verdict": "Use free for a one-time check.",
+  "keywords": [
+   "virus",
+   "malware",
+   "scan",
+   "clean"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [],
+  "ai": false,
+  "dir": 1,
+  "for": "Anyone with a strange, slow computer."
+ },
+ {
+  "slug": "duplicati",
+  "name": "Duplicati",
+  "url": "https://duplicati.com",
+  "category": "Security",
+  "price": "Free",
+  "level": "Hard",
+  "line": "Locked backups to almost any storage.",
+  "free": "The desktop app.",
+  "verdict": "Test a restore before you trust it.",
+  "keywords": [
+   "backup",
+   "files",
+   "restore",
+   "safe"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "No account needed"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Careful people."
+ },
+ {
+  "slug": "google-scholar",
+  "name": "Google Scholar",
+  "url": "https://scholar.google.com",
+  "category": "Study",
+  "price": "Free",
+  "level": "Easy",
+  "line": "Search for academic papers.",
+  "free": "All searches. Some papers are paid.",
+  "verdict": "Look for the PDF link on the right.",
+  "keywords": [
+   "research",
+   "paper",
+   "study",
+   "source"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Google",
+   "No account needed"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Students."
+ },
+ {
+  "slug": "zotero",
+  "name": "Zotero",
+  "url": "https://www.zotero.org",
+  "category": "Study",
+  "price": "Freemium",
+  "level": "Medium",
+  "line": "Save sources and build your reference list.",
+  "free": "The app, with a little online storage.",
+  "verdict": "Start it on day one, not the night before.",
+  "keywords": [
+   "citation",
+   "reference",
+   "research",
+   "paper"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Chrome"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Anyone writing a thesis."
+ },
+ {
+  "slug": "elicit",
+  "name": "Elicit",
+  "url": "https://elicit.com",
+  "category": "Study",
+  "price": "Freemium",
+  "level": "Medium",
+  "line": "Ask a question, get research papers.",
+  "free": "Basic search and summaries.",
+  "verdict": "Open the paper before you quote it.",
+  "keywords": [
+   "research",
+   "paper",
+   "science",
+   "study"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [],
+  "ai": true,
+  "dir": 1,
+  "for": "Students and researchers."
+ },
+ {
+  "slug": "consensus",
+  "name": "Consensus",
+  "url": "https://consensus.app",
+  "category": "Study",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "See what research says about a question.",
+  "free": "Searches, with limits on AI features.",
+  "verdict": "Good for a first look at a topic.",
+  "keywords": [
+   "research",
+   "science",
+   "paper",
+   "answer"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [],
+  "ai": true,
+  "dir": 1,
+  "for": "Curious people."
+ },
+ {
+  "slug": "coursera",
+  "name": "Coursera",
+  "url": "https://www.coursera.org",
+  "category": "Study",
+  "price": "Freemium",
+  "level": "Medium",
+  "line": "Courses from universities.",
+  "free": "Some courses and previews.",
+  "verdict": "Look for the free option before you enrol.",
+  "keywords": [
+   "course",
+   "learn",
+   "certificate",
+   "study"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [],
+  "ai": false,
+  "dir": 1,
+  "for": "Career changers."
+ },
+ {
+  "slug": "duolingo",
+  "name": "Duolingo",
+  "url": "https://www.duolingo.com",
+  "category": "Study",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Learn a language in small bites.",
+  "free": "All lessons, with ads.",
+  "verdict": "Great habit, but speak with people too.",
+  "keywords": [
+   "language",
+   "learn",
+   "spanish",
+   "practice"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Apple"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Beginners."
+ },
+ {
+  "slug": "quizlet",
+  "name": "Quizlet",
+  "url": "https://quizlet.com",
+  "category": "Study",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Flashcards for anything.",
+  "free": "Making and studying basic sets.",
+  "verdict": "Search first. Your set may exist.",
+  "keywords": [
+   "flashcard",
+   "exam",
+   "memorize",
+   "study"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [],
+  "ai": false,
+  "dir": 1,
+  "for": "Students."
+ },
+ {
+  "slug": "kahoot",
+  "name": "Kahoot!",
+  "url": "https://kahoot.com",
+  "category": "Study",
+  "price": "Freemium",
+  "level": "Easy",
+  "line": "Turn a lesson into a quiz game.",
+  "free": "Small groups.",
+  "verdict": "The room gets loud.",
+  "keywords": [
+   "quiz",
+   "game",
+   "teacher",
+   "class"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [],
+  "ai": false,
+  "dir": 1,
+  "for": "Teachers and parties."
+ },
+ {
+  "slug": "google-classroom",
+  "name": "Google Classroom",
+  "url": "https://classroom.google.com",
+  "category": "Study",
+  "price": "Free",
+  "level": "Easy",
+  "line": "Share lessons and homework.",
+  "free": "The full personal version.",
+  "verdict": "Simple, and students know it.",
+  "keywords": [
+   "teacher",
+   "class",
+   "homework",
+   "school"
+  ],
+  "checked": null,
+  "pick": false,
+  "added": "2027-01-02",
+  "tags": [
+   "Google"
+  ],
+  "ai": false,
+  "dir": 1,
+  "for": "Teachers and tutors."
+ }
+]

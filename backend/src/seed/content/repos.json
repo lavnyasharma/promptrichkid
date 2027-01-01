@@ -1,0 +1,11 @@
+[
+ {"name":"generative-ai-for-beginners","owner":"microsoft","stars":126335,"category":"Free Resources","line":"A free course from Microsoft with 21 lessons on building with AI.","for":"Beginners who know a little coding.","find":true},
+ {"name":"prompts.chat","owner":"f","stars":181905,"category":"Free Resources","line":"A huge shared collection of prompts. It was called Awesome ChatGPT Prompts.","for":"Anyone. No coding needed."},
+ {"name":"Prompt-Engineering-Guide","owner":"dair-ai","stars":81125,"category":"Free Resources","line":"Guides and lessons on writing better prompts.","for":"People ready to go past the basics."},
+ {"name":"ui","owner":"shadcn-ui","stars":132194,"category":"Design & UI","line":"Ready-made website parts you can copy into your own project.","for":"People building websites with React."},
+ {"name":"excalidraw","owner":"excalidraw","stars":138411,"category":"Design & UI","line":"The open-source whiteboard with a hand-drawn look.","for":"Anyone who explains ideas by drawing."},
+ {"name":"ollama","owner":"ollama","stars":192083,"category":"Developer Tools","line":"Run AI models on your own computer.","for":"Curious people with a fairly strong laptop."},
+ {"name":"open-webui","owner":"open-webui","stars":162632,"category":"Developer Tools","line":"A friendly chat screen for AI models you run yourself.","for":"People already using Ollama."},
+ {"name":"markitdown","owner":"microsoft","stars":205874,"category":"Developer Tools","line":"Turns Word, PDF and other files into clean text for AI.","for":"People comfortable with Python."},
+ {"name":"whisper.cpp","owner":"ggml-org","stars":56641,"category":"Developer Tools","line":"Turns speech into text on your own device.","for":"Developers who want private transcription."}
+]

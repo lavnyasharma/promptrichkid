@@ -1,0 +1,22 @@
+{
+ "instagram": {
+  "label": "Instagram",
+  "url": "https://www.instagram.com/freefirst.ai"
+ },
+ "youtube": {
+  "label": "YouTube",
+  "url": ""
+ },
+ "tiktok": {
+  "label": "TikTok",
+  "url": ""
+ },
+ "x": {
+  "label": "X",
+  "url": ""
+ },
+ "linkedin": {
+  "label": "LinkedIn",
+  "url": ""
+ }
+}

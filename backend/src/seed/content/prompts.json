@@ -1,0 +1,191 @@
+[
+ {
+  "slug": "resume-summary",
+  "title": "A resume summary that is not boring",
+  "category": "Jobs",
+  "level": "Easy",
+  "text": "Act as a resume writer. From my experience below, write a 3-line summary for a [job title] role. Use numbers, no fluff. Ask me 3 questions first if anything is missing.\n\nMy experience:\n[paste here]"
+ },
+ {
+  "slug": "explain-like-new",
+  "title": "Explain it like I'm new",
+  "category": "Study",
+  "level": "Easy",
+  "text": "Explain [topic] to someone who has never heard of it. Use simple words and one example from daily life. Then ask me 3 short questions to check if I understood."
+ },
+ {
+  "slug": "quiz-me",
+  "title": "Quiz me on my notes",
+  "category": "Study",
+  "level": "Easy",
+  "text": "Use only the notes below. Ask me 10 questions, one at a time. Wait for my answer, tell me if I am right, and explain any mistake in one line.\n\nNotes:\n[paste here]"
+ },
+ {
+  "slug": "polite-email",
+  "title": "Say it politely",
+  "category": "Daily Life",
+  "level": "Easy",
+  "text": "Rewrite this message so it is polite, clear and short. Keep my meaning. Do not make it sound like a robot.\n\nMessage:\n[paste here]"
+ },
+ {
+  "slug": "fridge-dinner",
+  "title": "Dinner from what I have",
+  "category": "Daily Life",
+  "level": "Easy",
+  "text": "I have these ingredients: [list]. Give me 3 dinners I can make in 30 minutes. Tell me if I need to buy anything, and keep it to 2 extra items at most. I cannot eat: [allergies or diet]."
+ },
+ {
+  "slug": "week-of-posts",
+  "title": "A week of posts",
+  "category": "Content",
+  "level": "Easy",
+  "text": "I run a [type of business or page] for [audience]. Give me 7 post ideas for one week. For each: a first line, the main point, and what photo or video to use. No fake claims and no clickbait."
+ },
+ {
+  "slug": "product-description",
+  "title": "Describe my product",
+  "category": "Business",
+  "level": "Easy",
+  "text": "Write a product description for [product]. It is for [customer]. Real facts: [size, material, price]. Use 60 words or fewer. Do not add facts I did not give you."
+ },
+ {
+  "slug": "interview-practice",
+  "title": "Practise my interview",
+  "category": "Jobs",
+  "level": "Medium",
+  "text": "Act as an interviewer for a [job title] role. Ask me one question at a time. After each answer, tell me one thing that was good and one thing to improve. Stop after 6 questions and give me a summary."
+ },
+ {
+  "slug": "fix-code",
+  "title": "Explain this error",
+  "category": "Coding",
+  "level": "Medium",
+  "text": "I am a beginner. Explain what this error means in simple words, show me the smallest fix, and tell me how to avoid it next time.\n\nError:\n[paste here]\n\nMy code:\n[paste here]"
+ },
+ {
+  "slug": "study-plan",
+  "title": "A study plan you can keep",
+  "category": "Study",
+  "level": "Easy",
+  "text": "I have an exam in [subject] on [date]. I can study [minutes] a day.\n\nMake a day-by-day plan. Put the hardest topics first and leave two days to revise. Keep each day to three tasks.\n\nTopics:\n[paste here]"
+ },
+ {
+  "slug": "essay-feedback",
+  "title": "Honest feedback on my essay",
+  "category": "Study",
+  "level": "Easy",
+  "text": "Read my essay as a kind but strict teacher. Do not rewrite it.\n\nTell me: the strongest part, the three biggest problems, and one thing to fix first. Quote the exact line each time.\n\n[paste essay]"
+ },
+ {
+  "slug": "cover-letter",
+  "title": "A short cover letter",
+  "category": "Jobs",
+  "level": "Easy",
+  "text": "Write a cover letter under 200 words for the job below. Use only facts from my resume. Sound like a person. No \"I am excited to apply\".\n\nJob:\n[paste]\n\nResume:\n[paste]"
+ },
+ {
+  "slug": "linkedin-about",
+  "title": "A LinkedIn About section",
+  "category": "Jobs",
+  "level": "Easy",
+  "text": "Ask me five short questions about my work, one at a time. Then write a LinkedIn About section in the first person, under 120 words, with no buzzwords."
+ },
+ {
+  "slug": "caption-ideas",
+  "title": "Ten captions, three moods",
+  "category": "Content",
+  "level": "Easy",
+  "text": "Write 10 Instagram captions for a post about [topic]. Make 4 funny, 3 useful and 3 honest. Keep each under 15 words. No hashtags."
+ },
+ {
+  "slug": "video-script",
+  "title": "A 30-second video script",
+  "category": "Content",
+  "level": "Easy",
+  "text": "Write a 30-second script about [topic] for people who know nothing about it.\n\nLine 1 must make them stay. Then three short points. End with one thing to try today. Add what to show on screen for each line."
+ },
+ {
+  "slug": "blog-outline",
+  "title": "A blog post outline",
+  "category": "Content",
+  "level": "Medium",
+  "text": "I want to write about [topic] for [reader]. Ask me what I know first.\n\nThen give me a title, a first sentence, and five headings that answer real questions. Mark anything I need to check."
+ },
+ {
+  "slug": "meeting-notes",
+  "title": "Messy notes to clear actions",
+  "category": "Business",
+  "level": "Easy",
+  "text": "Turn these notes into: decisions, actions with a name and date, and open questions. If a name or date is missing, write \"missing\". Do not guess.\n\n[paste notes]"
+ },
+ {
+  "slug": "invoice-reminder",
+  "title": "A polite \"please pay me\" email",
+  "category": "Business",
+  "level": "Easy",
+  "text": "Write three short emails about an unpaid invoice of [amount], due on [date]. First: friendly. Second: firm. Third: final. Stay polite in all three."
+ },
+ {
+  "slug": "customer-reply",
+  "title": "Answer an unhappy customer",
+  "category": "Business",
+  "level": "Easy",
+  "text": "A customer wrote the message below. Write a calm reply under 100 words. Say sorry once, say what happens next, and do not promise a refund unless I tell you to.\n\n[paste message]"
+ },
+ {
+  "slug": "name-ideas",
+  "title": "Names for my project",
+  "category": "Business",
+  "level": "Easy",
+  "text": "Give me 20 names for [what it is] for [who it is for]. They should be easy to say and spell. Group them as plain, playful and short. Remind me to check domains and trademarks."
+ },
+ {
+  "slug": "weekly-plan",
+  "title": "Plan my week",
+  "category": "Daily Life",
+  "level": "Easy",
+  "text": "Here is everything on my mind. Sort it into: must do, nice to do, and let it go. Then put the must-dos into a week, with no more than three a day.\n\n[paste list]"
+ },
+ {
+  "slug": "trip-plan",
+  "title": "A trip that is not exhausting",
+  "category": "Daily Life",
+  "level": "Easy",
+  "text": "Plan [days] days in [place] for [people] with a budget of [amount]. One main thing a day, with a rainy-day backup. Mark anything I need to book, and tell me to check opening times."
+ },
+ {
+  "slug": "hard-talk",
+  "title": "Practise a hard conversation",
+  "category": "Daily Life",
+  "level": "Medium",
+  "text": "I need to talk to [person] about [problem]. Play that person. Be realistic, not mean. After five messages, stop and tell me what worked and what to change."
+ },
+ {
+  "slug": "build-page",
+  "title": "Build a simple web page",
+  "category": "Coding",
+  "level": "Medium",
+  "text": "Make a one-page website for [what] in a single HTML file. Use big readable text, two colours and no libraries. It must work on a phone. Then explain each part in one line."
+ },
+ {
+  "slug": "explain-error",
+  "title": "What does this error mean?",
+  "category": "Coding",
+  "level": "Easy",
+  "text": "I am a beginner. Explain this error in plain words, then give me the most likely cause and one small thing to try first.\n\nError:\n[paste]\n\nWhat I was doing:\n[describe]"
+ },
+ {
+  "slug": "poster-image",
+  "title": "A clean poster picture",
+  "category": "Images",
+  "level": "Easy",
+  "text": "A poster background for [event]. Flat shapes, two main colours: [colours]. Lots of empty space at the top for words. No text in the picture. Simple, bold, friendly."
+ },
+ {
+  "slug": "product-photo",
+  "title": "A product photo",
+  "category": "Images",
+  "level": "Medium",
+  "text": "Photo of [product] on [surface], soft window light from the left, plain background in [colour], sharp focus on the product, a little shadow. Straight-on view. No text, no hands."
+ }
+]

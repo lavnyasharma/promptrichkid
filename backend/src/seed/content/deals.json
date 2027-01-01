@@ -1,0 +1,9 @@
+[
+ {"name":"GitHub Student Developer Pack","who":"Students","url":"https://education.github.com/pack","line":"A bundle of developer tools for students who can show they are studying."},
+ {"name":"Figma for Education","who":"Students and teachers","url":"https://www.figma.com/education/","line":"Figma's design tools for classrooms."},
+ {"name":"Notion for Education","who":"Students and teachers","url":"https://www.notion.com/product/notion-for-education","line":"Notion with a school email. Check the rules for yours."},
+ {"name":"Canva for Education","who":"Schools","url":"https://www.canva.com/education/","line":"Canva for classrooms. Check if your school or role qualifies."},
+ {"name":"JetBrains for Education","who":"Students and teachers","url":"https://www.jetbrains.com/community/education/","line":"Coding apps for learning. Not for paid work."},
+ {"name":"Cursor for Students","who":"Students","url":"https://www.cursor.com/students","line":"An offer for an AI code editor. Check if your country is included."},
+ {"name":"Example deal","who":"Demo","demo":true,"code":"FREEFIRST20","line":"This shows how a partner deal would look. The code is not real."}
+]

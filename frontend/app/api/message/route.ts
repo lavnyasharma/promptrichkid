@@ -7,7 +7,7 @@ export async function POST(req: Request) {
   const d = (await req.json().catch(() => null)) as Record<string, unknown> | null
   if (!d || !kinds.includes(String(d.kind))) return Response.json({ error: 'Bad form' }, { status: 400 })
   if (d.website) return Response.json({ ok: true }) // Only bots fill in this hidden field
-  const ip = (req.headers.get('x-nf-client-connection-ip') || req.headers.get('x-forwarded-for') || 'local').split(',')[0].trim(), now = Date.now(), seen = (recent.get(ip) || []).filter((t) => now - t < 600_000)
+  const ip = ((process.env.NETLIFY && req.headers.get('x-nf-client-connection-ip')) || req.headers.get('x-forwarded-for') || 'local').split(',')[0].trim(), now = Date.now(), seen = (recent.get(ip) || []).filter((t) => now - t < 600_000)
   if (seen.length >= 5) return Response.json({ error: 'Too many' }, { status: 429 })
   if (recent.size > 5000) recent.clear()
   recent.set(ip, [...seen, now])

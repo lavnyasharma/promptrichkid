@@ -1,0 +1,14 @@
+[
+ {"kind":"See good design","name":"Mobbin","url":"https://mobbin.com","line":"Screens from real apps. Some parts need a paid plan."},
+ {"kind":"See good design","name":"Godly","url":"https://godly.website","line":"A gallery of striking websites."},
+ {"kind":"See good design","name":"Behance","url":"https://www.behance.net","line":"Projects shared by designers around the world."},
+ {"kind":"Free pictures","name":"Unsplash","url":"https://unsplash.com","line":"Photos you can use. Read the licence first."},
+ {"kind":"Free pictures","name":"Pexels","url":"https://www.pexels.com","line":"Free photos and videos."},
+ {"kind":"Free pictures","name":"unDraw","url":"https://undraw.co","line":"Simple drawings you can recolour."},
+ {"kind":"Fonts, icons and colours","name":"Google Fonts","url":"https://fonts.google.com","line":"Free fonts for websites and documents."},
+ {"kind":"Fonts, icons and colours","name":"Lucide","url":"https://lucide.dev","line":"Clean open-source icons."},
+ {"kind":"Fonts, icons and colours","name":"Coolors","url":"https://coolors.co","line":"Find colours that go together."},
+ {"kind":"Website parts","name":"shadcn/ui","url":"https://ui.shadcn.com","line":"Website parts you can copy into a React project."},
+ {"kind":"Website parts","name":"21st.dev","url":"https://21st.dev","line":"Website parts shared by the community."},
+ {"kind":"Website parts","name":"Hugging Face Spaces","url":"https://huggingface.co/spaces","line":"Small AI demos you can try in the browser."}
+]

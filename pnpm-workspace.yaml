@@ -1,0 +1,13 @@
+packages:
+  - frontend
+  - backend
+allowBuilds:
+  esbuild: true
+  sharp: true
+  unrs-resolver: true
+minimumReleaseAgeExclude:
+  - dompurify@3.5.3
+# Safer versions than the CMS asks for. Remove once Payload updates them itself.
+overrides:
+  dompurify: ^3.5.3
+  happy-dom: ^21.0.4

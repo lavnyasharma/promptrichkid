@@ -1,0 +1,8 @@
+# The website. In Netlify, leave the base directory empty and set the package directory to "frontend".
+[build]
+command = "pnpm --filter frontend build"
+publish = "frontend/.next"
+ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- frontend brand scripts package.json pnpm-lock.yaml pnpm-workspace.yaml"
+
+[build.environment]
+NODE_VERSION = "24"

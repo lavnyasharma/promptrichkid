@@ -1,0 +1,9 @@
+/* FreeFirst look for the admin: same ink, paper and gold as the site */
+:root { --style-radius-s: 10px; --style-radius-m: 14px; --style-radius-l: 20px; }
+.ff-logo { height: 56px; width: auto; display: block; }
+html[data-theme='dark'] .ff-logo.light, html[data-theme='light'] .ff-logo.dark { display: none; }
+.ff-hello { background: #141412; color: #faf9f6; border-radius: 24px; padding: 28px 32px; margin-bottom: 32px; display: flex; gap: 24px; align-items: center; flex-wrap: wrap; }
+.ff-hello h2 { margin: 0 0 6px; color: inherit; font-size: 1.7rem; }
+.ff-hello p { margin: 0; max-width: 60ch; }
+.ff-hello a { color: inherit; font-weight: 700; text-decoration: underline; text-decoration-color: #d9a42b; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.ff-hello img { height: 88px; width: auto; }

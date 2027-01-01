@@ -1,0 +1,58 @@
+[
+ [
+  "Pop in",
+  "For buttons and badges that appear.",
+  "pop-in",
+  "A",
+  "@keyframes pop-in {\n  from { transform: scale(.6); opacity: 0 }\n  70% { transform: scale(1.06) }\n}\n.pop-in { animation: pop-in .4s ease-out }"
+ ],
+ [
+  "Slide up",
+  "For cards and messages.",
+  "slide-up",
+  "B",
+  "@keyframes slide-up {\n  from { transform: translateY(40px); opacity: 0 }\n}\n.slide-up { animation: slide-up .45s cubic-bezier(.2,.8,.2,1) }"
+ ],
+ [
+  "Wiggle",
+  "For \"look here\". Use it rarely.",
+  "wiggle",
+  "C",
+  "@keyframes wiggle {\n  25% { transform: rotate(-9deg) }\n  75% { transform: rotate(9deg) }\n}\n.wiggle { animation: wiggle .25s ease-in-out 3 }"
+ ],
+ [
+  "Float",
+  "For a mascot or picture at rest.",
+  "float-it",
+  "D",
+  "@keyframes float-it {\n  50% { transform: translateY(-14px) }\n}\n.float-it { animation: float-it 2.5s ease-in-out infinite }"
+ ],
+ [
+  "Strike out",
+  "For a price or a name you beat.",
+  "strike",
+  "$20",
+  "@keyframes strike {\n  from { background-size: 0 .14em }\n}\n.strike {\n  background: linear-gradient(#D9A42B, #D9A42B) 0 58% / 100% .14em no-repeat;\n  animation: strike .5s ease-out\n}"
+ ],
+ [
+  "Turn over",
+  "For a card with two sides.",
+  "turn",
+  "F",
+  "@keyframes turn {\n  from { transform: perspective(600px) rotateY(180deg) }\n}\n.turn { animation: turn .6s cubic-bezier(.3,1.3,.5,1) }"
+ ],
+ [
+  "Blur in",
+  "For pictures that just loaded.",
+  "blur-in",
+  "G",
+  "@keyframes blur-in {\n  from { filter: blur(14px); opacity: 0 }\n}\n.blur-in { animation: blur-in .6s ease-out }"
+ ],
+ [
+  "Squash",
+  "For a playful press.",
+  "squash",
+  "H",
+  "@keyframes squash {\n  30% { transform: scale(1.18, .8) }\n  60% { transform: scale(.92, 1.1) }\n}\n.squash { animation: squash .45s ease-out }"
+ ]
+]

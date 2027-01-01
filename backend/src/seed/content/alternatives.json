@@ -1,0 +1,57 @@
+[
+ {"slug":"microsoft-word","paid":"Microsoft Word","job":"Writing documents","cat":"Office","best":"LibreOffice Writer","options":[
+  {"name":"LibreOffice Writer","url":"https://www.libreoffice.org","type":"Free, open source","where":"Windows, Mac, Linux","line":"A full word processor you install. Works offline and opens Word files.","catch":"Complex Word layouts can shift a little."},
+  {"name":"Google Docs","url":"https://docs.google.com","type":"Free with an account","where":"Browser and phone","line":"Write with other people at the same time. Saves by itself.","catch":"Best with internet. Fewer layout tools."},
+  {"name":"Word for the web","url":"https://www.microsoft365.com","type":"Free with an account","where":"Browser","line":"Microsoft's own free version, so Word files look right.","catch":"Has fewer features than the paid app."},
+  {"name":"ONLYOFFICE","url":"https://www.onlyoffice.com","type":"Free desktop app","where":"Windows, Mac, Linux","line":"Looks very close to Word, so there is little to relearn.","catch":"The cloud plans for teams can cost money."}]},
+ {"slug":"microsoft-excel","paid":"Microsoft Excel","job":"Spreadsheets","cat":"Office","best":"Google Sheets","options":[
+  {"name":"Google Sheets","url":"https://sheets.google.com","type":"Free with an account","where":"Browser and phone","line":"Easy to share, with most everyday formulas.","catch":"Slows down with very large files."},
+  {"name":"LibreOffice Calc","url":"https://www.libreoffice.org","type":"Free, open source","where":"Windows, Mac, Linux","line":"Works offline and handles bigger sheets.","catch":"Some Excel macros will not run."}]},
+ {"slug":"powerpoint","paid":"PowerPoint","job":"Presentations","cat":"Office","best":"Google Slides","options":[
+  {"name":"Google Slides","url":"https://slides.google.com","type":"Free with an account","where":"Browser and phone","line":"Simple slides you can build as a group.","catch":"Fewer animations."},
+  {"name":"LibreOffice Impress","url":"https://www.libreoffice.org","type":"Free, open source","where":"Windows, Mac, Linux","line":"Works offline and opens PowerPoint files.","catch":"The built-in templates look plain."},
+  {"name":"Canva","url":"https://www.canva.com","type":"Free plan","where":"Browser and phone","line":"Better-looking slides with less effort.","catch":"Some templates and photos are paid."}]},
+ {"slug":"photoshop","paid":"Adobe Photoshop","job":"Editing photos","cat":"Design","best":"Photopea","options":[
+  {"name":"Photopea","url":"https://www.photopea.com","type":"Free with ads","where":"Browser","line":"Feels like Photoshop and opens PSD files. Nothing to install.","catch":"Shows ads. Big files need a good computer."},
+  {"name":"GIMP","url":"https://www.gimp.org","type":"Free, open source","where":"Windows, Mac, Linux","line":"A powerful editor that works offline.","catch":"The menus take time to learn."},
+  {"name":"Krita","url":"https://krita.org","type":"Free, open source","where":"Windows, Mac, Linux","line":"The better pick if you draw or paint.","catch":"Made for art more than photo fixing."}]},
+ {"slug":"illustrator","paid":"Adobe Illustrator","job":"Logos and vector art","cat":"Design","best":"Inkscape","options":[
+  {"name":"Inkscape","url":"https://inkscape.org","type":"Free, open source","where":"Windows, Mac, Linux","line":"Draw logos and icons that stay sharp at any size.","catch":"Some Illustrator files do not open perfectly."},
+  {"name":"Penpot","url":"https://penpot.app","type":"Free, open source","where":"Browser","line":"Design screens and simple graphics with a team.","catch":"Made mainly for app and web design."}]},
+ {"slug":"lightroom","paid":"Adobe Lightroom","job":"Fixing and sorting photos","cat":"Design","best":"darktable","options":[
+  {"name":"darktable","url":"https://www.darktable.org","type":"Free, open source","where":"Windows, Mac, Linux","line":"Organise photos and edit RAW files.","catch":"A lot of sliders on day one."}]},
+ {"slug":"indesign","paid":"Adobe InDesign","job":"Books, flyers and magazines","cat":"Design","best":"Scribus","options":[
+  {"name":"Scribus","url":"https://www.scribus.net","type":"Free, open source","where":"Windows, Mac, Linux","line":"Page layout with print-ready PDF files.","catch":"Does not open InDesign's own files."}]},
+ {"slug":"premiere-pro","paid":"Adobe Premiere Pro","job":"Editing video","cat":"Video & audio","best":"DaVinci Resolve","options":[
+  {"name":"DaVinci Resolve","url":"https://www.blackmagicdesign.com/products/davinciresolve","type":"Free version","where":"Windows, Mac, Linux","line":"Serious editing, colour and sound in one app.","catch":"Needs a strong computer. A paid Studio version exists."},
+  {"name":"Kdenlive","url":"https://kdenlive.org","type":"Free, open source","where":"Windows, Mac, Linux","line":"Lighter, and easier on older computers.","catch":"Fewer polished effects."},
+  {"name":"OpenShot","url":"https://www.openshot.org","type":"Free, open source","where":"Windows, Mac, Linux","line":"The simplest of the three.","catch":"Best for short and simple projects."}]},
+ {"slug":"audition","paid":"Adobe Audition","job":"Recording and editing sound","cat":"Video & audio","best":"Audacity","options":[
+  {"name":"Audacity","url":"https://www.audacityteam.org","type":"Free, open source","where":"Windows, Mac, Linux","line":"Record, cut and clean up audio.","catch":"Looks old-fashioned, but it works."}]},
+ {"slug":"camtasia","paid":"Camtasia","job":"Recording your screen","cat":"Video & audio","best":"OBS Studio","options":[
+  {"name":"OBS Studio","url":"https://obsproject.com","type":"Free, open source","where":"Windows, Mac, Linux","line":"Record your screen or stream live.","catch":"Records only. Edit the video in another app."}]},
+ {"slug":"acrobat-pro","paid":"Adobe Acrobat Pro","job":"Working with PDFs","cat":"Office","best":"PDF24","options":[
+  {"name":"PDF24","url":"https://www.pdf24.org","type":"Free","where":"Browser and Windows","line":"Merge, split, shrink and sign PDFs.","catch":"Do not upload private files to any website."},
+  {"name":"LibreOffice Draw","url":"https://www.libreoffice.org","type":"Free, open source","where":"Windows, Mac, Linux","line":"Make small text changes in a PDF, offline.","catch":"Complex pages can move around."}]},
+ {"slug":"outlook","paid":"Microsoft Outlook","job":"Email on your computer","cat":"Office","best":"Thunderbird","options":[
+  {"name":"Thunderbird","url":"https://www.thunderbird.net","type":"Free, open source","where":"Windows, Mac, Linux","line":"All your email accounts and calendars in one place.","catch":"Some work accounts need extra setup."}]},
+ {"slug":"1password","paid":"1Password","job":"Saving passwords","cat":"Security","best":"Bitwarden","options":[
+  {"name":"Bitwarden","url":"https://bitwarden.com","type":"Free plan","where":"Browser, phone and computer","line":"Keeps your passwords on all your devices.","catch":"A few extra features are paid."},
+  {"name":"KeePassXC","url":"https://keepassxc.org","type":"Free, open source","where":"Windows, Mac, Linux","line":"Keeps everything in one file on your computer.","catch":"You have to sync and back up that file yourself."}]},
+ {"slug":"evernote","paid":"Evernote","job":"Taking notes","cat":"Office","best":"Joplin","options":[
+  {"name":"Joplin","url":"https://joplinapp.org","type":"Free, open source","where":"Phone and computer","line":"Simple notes that can move over from Evernote.","catch":"Syncing needs a little setup."},
+  {"name":"Obsidian","url":"https://obsidian.md","type":"Free app","where":"Phone and computer","line":"Notes saved as plain files that you own.","catch":"The official sync service is paid."}]},
+ {"slug":"winrar","paid":"WinRAR","job":"Opening ZIP and RAR files","cat":"Everyday","best":"7-Zip","options":[
+  {"name":"7-Zip","url":"https://7-zip.org","type":"Free, open source","where":"Windows","line":"Small, quick, and opens almost any archive.","catch":"It can open RAR files but not make them."},
+  {"name":"PeaZip","url":"https://peazip.github.io","type":"Free, open source","where":"Windows, Mac, Linux","line":"Does the same job with a friendlier look.","catch":"It can open RAR files but not make them."}]},
+ {"slug":"zoom","paid":"Zoom paid plans","job":"Video calls","cat":"Everyday","best":"Google Meet","options":[
+  {"name":"Google Meet","url":"https://meet.google.com","type":"Free with an account","where":"Browser and phone","line":"Send a link and start talking.","catch":"Group calls have a time limit on free accounts."},
+  {"name":"Jitsi Meet","url":"https://meet.jit.si","type":"Free, open source","where":"Browser and phone","line":"Open-source calls in your browser.","catch":"The host may need to sign in."}]},
+ {"slug":"autocad","paid":"AutoCAD","job":"Technical drawings","cat":"Design","best":"LibreCAD","options":[
+  {"name":"LibreCAD","url":"https://librecad.org","type":"Free, open source","where":"Windows, Mac, Linux","line":"Good for flat 2D drawings.","catch":"2D only."},
+  {"name":"FreeCAD","url":"https://www.freecad.org","type":"Free, open source","where":"Windows, Mac, Linux","line":"Design 3D parts and machines.","catch":"Takes time to learn."}]},
+ {"slug":"maya","paid":"Autodesk Maya","job":"3D and animation","cat":"Design","best":"Blender","options":[
+  {"name":"Blender","url":"https://www.blender.org","type":"Free, open source","where":"Windows, Mac, Linux","line":"Model, animate and render in 3D.","catch":"A big app. Start with one short tutorial."}]},
+ {"slug":"calendly","paid":"Calendly paid plans","job":"Booking meetings","cat":"Everyday","best":"Cal.com","options":[
+  {"name":"Cal.com","url":"https://cal.com","type":"Free plan","where":"Browser","line":"Share a link and let people pick a time.","catch":"Team features can cost money."}]}
+]

@@ -1,0 +1,22 @@
+# official guides for the first servers: web address | guide
+notion|https://developers.notion.com/guides/mcp/overview
+linear|https://linear.app/docs/mcp
+airtable|https://support.airtable.com/articles/9897799762-using-the-airtable-mcp-server
+github|https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/set-up-the-github-mcp-server
+supabase|https://supabase.com/docs/guides/ai-tools/mcp
+neon|https://neon.com/docs/ai/neon-mcp-server
+vercel|https://vercel.com/docs/mcp
+sentry|https://mcp.sentry.dev/
+context7|https://context7.com/docs/overview
+cloudflare-docs|https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/
+microsoft-learn|https://learn.microsoft.com/en-us/training/support/mcp
+hugging-face|https://huggingface.co/docs/hub/agents-mcp
+figma|https://www.figma.com/mcp/
+canva|https://www.canva.dev/docs/apps/mcp/
+webflow|https://webflow.com/feature/mcp
+stripe|https://docs.stripe.com/mcp
+atlassian|https://www.atlassian.com/platform/mcp
+playwright|https://playwright.dev/docs/getting-started-mcp
+chrome-devtools|https://github.com/ChromeDevTools/chrome-devtools-mcp
+filesystem|https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem
+memory|https://github.com/modelcontextprotocol/servers/tree/main/src/memory
