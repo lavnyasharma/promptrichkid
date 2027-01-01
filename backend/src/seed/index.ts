@@ -72,7 +72,7 @@ await load('platforms', D.platforms, (x) => ({ slug: x.slug, name: x.tag, line: 
       s('motion', 'Make it move', 'Tap one to play it, then copy the CSS.', 'All curations', '/curations'), s('new', 'Just added', '', 'See everything new', '/new'),
       s('ask', 'Stuck on something?', 'Tell us what you are trying to do. Your problem could be our next guide.'),
     ],
-    swapChoices: ['microsoft-word', 'microsoft-excel', 'photoshop', 'premiere-pro', 'acrobat-pro', '1password', 'zoom'].map(swap), agentServers: ['notion', 'microsoft-learn'].map(mcp), agentSkills: [skill('pptx')],
+    swapChoices: ['canva', 'spotify-premium', 'chatgpt', 'photoshop', 'netflix', 'microsoft-word', 'capcut'].map(swap), agentServers: ['notion', 'microsoft-learn'].map(mcp), agentSkills: [skill('pptx')],
   })
   await g('navigation', {
     header: [['Free swaps', '/free'], ['Tools', '/tools'], ['Paid vs Free', '/compare'], ['Reels', '/reels'], ['AI agents', '/agents'], ['Articles', '/blog']].map(([label, to]) => ({ label, to })),
