@@ -16,12 +16,10 @@ for (const slug of ['photoshop', 'illustrator', 'indesign']) {
   await save('swaps', x.id, { options: [x.options[0], add, ...x.options.slice(1)] }); console.log('Affinity added to', slug)
 }
 const { date, swaps } = read('../more/checked.json'), checked = `${date}T12:00:00.000Z`
-let n = 0
-for (const x of (await payload.find({ collection: 'swaps', limit: 0, pagination: false, depth: 0 })).docs as any[]) {
-  if (!swaps.includes(x.slug) || (x.checked && new Date(x.checked) >= new Date(checked))) continue
-  await save('swaps', x.id, { checked }); n++
-}
-console.log('swaps with a checked date:', n)
+const todo = ((await payload.find({ collection: 'swaps', limit: 0, pagination: false, depth: 0 })).docs as any[]).filter((x) => swaps.includes(x.slug) && !(x.checked && new Date(x.checked) >= new Date(checked)))
+// Four at a time, because each save to the online database takes a few seconds
+for (let i = 0; i < todo.length; i += 4) await Promise.all(todo.slice(i, i + 4).map((x) => save('swaps', x.id, { checked })))
+console.log('swaps with a checked date:', todo.length)
 for (const slug of ['connect', 'sale', 'sponsor']) {
   const p = await bySlug('pages', slug)
   if (p && !p.hide) { await save('pages', p.id, { hide: true }); console.log('hidden from Google:', slug) }
@@ -43,5 +41,7 @@ if (settings.counterToken && privacy && !privacy.layout.some((b: any) => b.headi
   const at = privacy.layout.findIndex((b: any) => b.heading === 'Counting visits') + 1
   await save('pages', privacy.id, { layout: [...privacy.layout.slice(0, at), { blockType: 'text', heading, body: 'We also use Cloudflare Web Analytics to see how many visits each page gets. It sets no cookies and builds no profile of you. It runs for everyone, whatever you choose about Google.' }, ...privacy.layout.slice(at)] }); console.log('privacy page updated')
 }
+// Wait for the last save to finish, or the website keeps the old text
+await new Promise((done) => setTimeout(done, 3000))
 for (const tag of ['swaps', 'pages', 'articles', 'settings', 'navigation']) await fetch(`${process.env.FRONTEND_URL}/api/revalidate`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-site-secret': process.env.SITE_SECRET || '' }, body: JSON.stringify({ tag }) }).catch(() => console.log('The website is not running, so it will update later.'))
 process.exit(0)
