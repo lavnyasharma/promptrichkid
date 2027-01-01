@@ -15,6 +15,8 @@ for (const slug of ['photoshop', 'illustrator', 'indesign']) {
   if (!x || x.options.some((o: any) => o.name === 'Affinity')) continue
   await save('swaps', x.id, { options: [x.options[0], add, ...x.options.slice(1)] }); console.log('Affinity added to', slug)
 }
+const slack = await bySlug('swaps', 'slack'), old = 'Chat and voice rooms, with your full history.'
+if (slack?.options.some((o: any) => o.line === old)) { await save('swaps', slack.id, { options: slack.options.map((o: any) => (o.line === old ? { ...o, line: 'Chat and voice rooms in one place.' } : o)) }); console.log('Discord line fixed') }
 const { date, swaps } = read('../more/checked.json'), checked = `${date}T12:00:00.000Z`
 const todo = ((await payload.find({ collection: 'swaps', limit: 0, pagination: false, depth: 0 })).docs as any[]).filter((x) => swaps.includes(x.slug) && !(x.checked && new Date(x.checked) >= new Date(checked)))
 // Four at a time, because each save to the online database takes a few seconds
