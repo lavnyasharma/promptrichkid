@@ -63,6 +63,7 @@ export const collections: CollectionConfig[] = [
         name: 'options', label: 'Free options', type: 'array', minRows: 1, labels: { singular: 'Free option', plural: 'Free options' },
         fields: [row(text('name'), url()), row(text('type', { label: 'Cost' }), text('where', { label: 'Works on' })), area('line', { label: 'What it is' }), area('catch', { label: 'The catch' })],
       },
+      { ...day('checked', { label: 'Free plans checked on', optional: true }), admin: { position: 'sidebar', description: 'Change this only when you have looked at every free option on its own website. Empty means no date is shown.', date: { pickerAppearance: 'dayOnly' } } } as Field,
     ],
   }),
   list({
@@ -172,6 +173,7 @@ export const collections: CollectionConfig[] = [
     fields: [
       slug('title'), text('title'), area('line', { label: 'Line under the title', optional: true }), pick('mood', ['none', 'wow', 'wink', 'think'], { label: 'Mascot face by the title' }),
       { name: 'layout', label: 'Content', type: 'blocks', blocks, admin: { description: 'Add blocks and drag them into order.' } },
+      { ...check('hide', 'Hide from Google', 'For pages that are not finished. People can still open them.'), admin: { position: 'sidebar', description: 'For pages that are not finished. People can still open them.' } } as Field,
     ],
   }),
   list({

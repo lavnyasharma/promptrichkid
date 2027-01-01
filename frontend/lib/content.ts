@@ -37,7 +37,7 @@ export const getSite = cache(async () => {
   const T = byId(toolsRaw, tools), artOf = new Map(tools.map((t) => [t.name, t.art]))
   // The same name always gets the same shape and colour
   const art = (name: string) => artOf.get(name) ?? [...name].reduce((a, c) => a + c.charCodeAt(0), 0)
-  const swaps: Swap[] = swapsRaw.map((s) => ({ slug: s.slug, paid: s.paid, best: s.best, job: s.job, cat: topic(s.topic), art: art(s.best), names: s.options.map((o: Doc) => o.name).join(', '), options: s.options.map((o: Doc) => ({ name: o.name, url: o.url, type: o.type, where: o.where, line: o.line, catch: o.catch, art: art(o.name) })) }))
+  const swaps: Swap[] = swapsRaw.map((s) => ({ slug: s.slug, paid: s.paid, best: s.best, job: s.job, cat: topic(s.topic), checked: day(s.checked), art: art(s.best), names: s.options.map((o: Doc) => o.name).join(', '), options: s.options.map((o: Doc) => ({ name: o.name, url: o.url, type: o.type, where: o.where, line: o.line, catch: o.catch, art: art(o.name) })) }))
   const prompts: Prompt[] = promptsRaw.map((p) => ({ slug: p.slug, title: p.title, category: topic(p.topic), level: p.level, text: p.text }))
   const pictures = new Map<number, Picture>(mediaRaw.map((m) => [m.id, { url: String(m.url).startsWith('/') ? CMS + m.url : m.url, alt: m.alt, width: m.width, height: m.height }]))
   // Covers keep their colour when a newer article arrives
@@ -60,7 +60,7 @@ export const getSite = cache(async () => {
   const deviceAi: DeviceAi[] = deviceRaw.map((d) => ({ name: d.name, url: d.url, device: d.device, cost: d.cost, internet: d.internet, beginner: Boolean(d.beginner), art: art(d.name) }))
   const videos: Video[] = videosRaw.map((v, n) => ({ id: v.youtube, title: v.title, by: v.by, cat: topic(v.topic), look: v.look, n }))
   const moves: Move[] = motionRaw.map((m, n) => ({ name: m.name, line: m.line, className: m.className, letter: m.letter, css: m.css, n }))
-  const pages: PageEntry[] = pagesRaw.filter((p) => insta || p.slug !== 'reels').map((p) => ({ slug: p.slug, title: p.title, line: p.line || '', mood: p.mood === 'none' ? '' : p.mood, layout: (p.layout || []).map((b: Doc) => (b.buttons ? { ...b, buttons: b.buttons.filter((x: Doc) => keep(x.to)) } : b)) as Block[] }))
+  const pages: PageEntry[] = pagesRaw.filter((p) => insta || p.slug !== 'reels').map((p) => ({ slug: p.slug, title: p.title, line: p.line || '', mood: p.mood === 'none' ? '' : p.mood, layout: (p.layout || []).map((b: Doc) => (b.buttons ? { ...b, buttons: b.buttons.filter((x: Doc) => keep(x.to)) } : b)) as Block[], hide: Boolean(p.hide) }))
   const links = (l?: Doc[]): MenuLink[] => (l || []).filter((x) => keep(x.to)).map((x) => ({ label: x.label, to: x.to, line: x.line || '' }))
 
   // When each page's own entry was last saved, for the sitemap
@@ -77,8 +77,8 @@ export const getSite = cache(async () => {
     },
     nav: { header: links(navigation.header), phone: links(navigation.phone), groups: (navigation.groups || []).map((g: Doc) => ({ name: g.name as string, inMore: Boolean(g.inMore), links: links(g.links) })) as { name: string; inMore: boolean; links: MenuLink[] }[] },
     start: { doneTitle: startHere.doneTitle as string, doneLine: startHere.doneLine as string, steps: (startHere.steps || []).flatMap((s: Doc) => { const tool = T.one(s.tool); return tool ? [{ title: s.title as string, line: s.line as string, tool: { slug: tool.slug, name: tool.name }, prompt: P.one(s.prompt)?.text || '' }] : [] }) as { title: string; line: string; tool: { slug: string; name: string }; prompt: string }[] },
-    settings: { name: settings.name as string, tagline: settings.tagline as string, description: settings.description as string, footerLine: settings.footerLine as string, finePrint: settings.finePrint as string, google: { analytics: settings.analyticsId || '', ads: settings.adsId || '', slot: settings.adSlot || '' } as GoogleIds, ask: { url: settings.askUrl as string, label: settings.askLabel as string }, social: (settings.social || []).map((s: Doc) => ({ network: s.network, url: s.url || '' })) as Social[] },
-    page: (slug: string): PageEntry => pages.find((p) => p.slug === slug) || { slug, title: slug, line: '', mood: '', layout: [] },
+    settings: { name: settings.name as string, tagline: settings.tagline as string, description: settings.description as string, footerLine: settings.footerLine as string, finePrint: settings.finePrint as string, google: { analytics: settings.analyticsId || '', ads: settings.adsId || '', slot: settings.adSlot || '' } as GoogleIds, counter: (settings.counterToken || '') as string, ask: { url: settings.askUrl as string, label: settings.askLabel as string }, social: (settings.social || []).map((s: Doc) => ({ network: s.network, url: s.url || '' })) as Social[] },
+    page: (slug: string): PageEntry => pages.find((p) => p.slug === slug) || { slug, title: slug, line: '', mood: '', layout: [], hide: false },
     picture: (id?: number | null) => (id ? pictures.get(id) || null : null),
     pickIds: { swaps: S.all, posts: A.all, mcp: M.all, skills: K.all },
   }

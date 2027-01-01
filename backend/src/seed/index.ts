@@ -76,7 +76,7 @@ await load('platforms', D.platforms, (x) => ({ slug: x.slug, name: x.tag, line: 
   })
   await g('navigation', {
     header: [['Free swaps', '/free'], ['Tools', '/tools'], ['Paid vs Free', '/compare'], ['Reels', '/reels'], ['AI agents', '/agents'], ['Articles', '/blog']].map(([label, to]) => ({ label, to })),
-    phone: [['Home', '/'], ['Tools', '/tools'], ['Reels', '/reels'], ['Menu', '/menu']].map(([label, to]) => ({ label, to })),
+    phone: [['Home', '/'], ['Free swaps', '/free'], ['Tools', '/tools'], ['Menu', '/menu']].map(([label, to]) => ({ label, to })),
     groups: D.menus.map(([name, links]: [string, string[][]], i: number) => ({ name, inMore: i < 4, links: links.map(([label, h, line]) => ({ label, to: `/${h}`, line })) })),
   })
   await g('start-here', {
@@ -85,7 +85,7 @@ await load('platforms', D.platforms, (x) => ({ slug: x.slug, name: x.tag, line: 
   })
   await g('settings', {
     name: 'FreeFirst', tagline: 'look for free first', description: 'Free AI tools and free swaps for the apps you pay for, in plain words.', footerLine: 'Look for free first. Pay only if you need to.',
-    finePrint: 'Verdicts are drafts from public information, not hands-on reviews. Product names belong to their owners.', askUrl: 'https://tally.so/r/dblzLD', askLabel: 'Tell us your problem',
+    finePrint: 'Verdicts come from public information, not hands-on tests. Product names belong to their owners.', askUrl: 'https://tally.so/r/dblzLD', askLabel: 'Tell us your problem',
     social: Object.values<any>(D.social).map((x) => ({ network: x.label, url: x.url || undefined })),
   })
 })

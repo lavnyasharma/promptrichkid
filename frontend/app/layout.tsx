@@ -37,5 +37,7 @@ export default async function Layout({ children }: { children: ReactNode }) {
       <div className="foot-links">{nav.groups.map((g) => <div key={g.name}><b>{g.name}</b>{g.links.map((l) => <To key={l.to} to={l.to}>{l.label}</To>)}</div>)}</div>
     </div><p className="fine">{settings.finePrint}{(settings.google.analytics || settings.google.ads) && <> <CookieButton /></>}</p></div></footer>
     <PhoneMenu links={nav.phone} /><Toast /><CookieChoice ids={settings.google} />
+    {/* Counts visits without cookies. Off until its token is in the CMS. */}
+    {settings.counter && <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: settings.counter })} />}
   </body></html>
 }

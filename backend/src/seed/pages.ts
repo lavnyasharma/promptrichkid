@@ -33,7 +33,7 @@ export const pages = (id: { swap: (s: string) => number; article: (s: string) =>
     ],
   },
   {
-    slug: 'sale', title: 'Black Friday', mood: 'think',
+    slug: 'sale', hide: true, title: 'Black Friday', mood: 'think',
     layout: [
       { blockType: 'countdown', date: '2027-11-26T12:00:00.000Z', before: 'The next one is on 26 November 2027. That is {days} days away.', after: 'Deals will be listed here.' },
       { blockType: 'columns', columns: [{ heading: 'Before you buy', points: p('Is there a free tool that does it?', 'Did you need it last month?', 'What does it cost after the first year?', 'Can you cancel online?') }, { heading: 'How we will list deals', points: p('The normal price and the sale price', 'The day it ends', 'A clear label if we earn from the link', 'A free option next to every deal') }] },
@@ -50,7 +50,7 @@ export const pages = (id: { swap: (s: string) => number; article: (s: string) =>
     ],
   },
   {
-    slug: 'connect', title: 'FreeFirst in your AI', line: 'Ask for a free tool without leaving your chat.', mood: 'wow',
+    slug: 'connect', hide: true, title: 'FreeFirst in your AI', line: 'Ask for a free tool without leaving your chat.', mood: 'wow',
     layout: [
       { blockType: 'badge', label: 'Planned' }, { blockType: 'note', body: 'This is not live yet. The page shows how it will work.' },
       { blockType: 'columns', columns: [{ heading: 'What you could ask', points: p('What can I use instead of Photoshop?', 'Find me a free form builder.', 'Is Canva Pro worth it?', 'Which video tool has no watermark?') }, { heading: 'How it will work', points: p('You add one address to your AI app', 'It reads our list and nothing else', 'It needs no account', 'It never sees your files') }] },
@@ -72,7 +72,7 @@ export const pages = (id: { swap: (s: string) => number; article: (s: string) =>
     ],
   },
   {
-    slug: 'sponsor', title: 'Sponsored spots', line: 'Companies can pay to be seen. They cannot pay for our opinion.',
+    slug: 'sponsor', hide: true, title: 'Sponsored spots', line: 'Companies can pay to be seen. They cannot pay for our opinion.',
     layout: [
       { blockType: 'columns', columns: [{ heading: 'What a company gets', points: p('A spot near the top of one category', 'A clear "Sponsored" label', 'The same honest listing as everyone else') }, { heading: 'What money cannot buy', points: p('A better verdict', 'A place in First Picks', 'Hiding the catch') }, { heading: 'Price', body: 'Not decided yet.' }] },
       { blockType: 'sampleListing', name: 'Example tool', body: 'This is how a paid spot will look. No company is paying us right now.' },

@@ -279,6 +279,10 @@ export interface Swap {
         id?: string | null;
       }[]
     | null;
+  /**
+   * Change this only when you have looked at every free option on its own website. Empty means no date is shown.
+   */
+  checked?: string | null;
   updatedAt: string;
   createdAt: string;
   _status?: ('draft' | 'published') | null;
@@ -863,6 +867,10 @@ export interface Page {
           }
       )[]
     | null;
+  /**
+   * For pages that are not finished. People can still open them.
+   */
+  hide?: boolean | null;
   updatedAt: string;
   createdAt: string;
   _status?: ('draft' | 'published') | null;
@@ -1119,6 +1127,7 @@ export interface SwapsSelect<T extends boolean = true> {
         catch?: T;
         id?: T;
       };
+  checked?: T;
   updatedAt?: T;
   createdAt?: T;
   _status?: T;
@@ -1543,6 +1552,7 @@ export interface PagesSelect<T extends boolean = true> {
               blockName?: T;
             };
       };
+  hide?: T;
   updatedAt?: T;
   createdAt?: T;
   _status?: T;
@@ -1814,6 +1824,10 @@ export interface Setting {
    */
   adSlot?: string | null;
   /**
+   * Counts visits without cookies, also for people who say no to Google. Empty means off.
+   */
+  counterToken?: string | null;
+  /**
    * Off hides the Reels pages, menu links and Instagram buttons. Nothing is deleted. The small footer icon stays.
    */
   showInstagram?: boolean | null;
@@ -1935,6 +1949,7 @@ export interface SettingsSelect<T extends boolean = true> {
   analyticsId?: T;
   adsId?: T;
   adSlot?: T;
+  counterToken?: T;
   showInstagram?: T;
   social?:
     | T

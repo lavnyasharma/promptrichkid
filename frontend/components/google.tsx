@@ -48,9 +48,9 @@ export function CookieChoice({ ids }: { ids: GoogleIds }) {
   }, [choice, ids])
   useEffect(() => { const f = () => setOpen(true); addEventListener('ff-cookies-open', f); return () => removeEventListener('ff-cookies-open', f) }, [])
   if (choice === null || (!ids.analytics && !ids.ads) || (choice !== '' && !open)) return null
-  const why = [ids.analytics && 'count visits', ids.ads && 'show ads that help keep FreeFirst free'].filter(Boolean).join(' and ')
+  const why = [ids.analytics && 'count visits', ids.ads && 'show ads'].filter(Boolean).join(' and ')
   const pick = (v: 'yes' | 'no') => { setOpen(false); choose(v) }
-  return <section className="cookie" aria-label="Cookie choice"><p>Can we use Google cookies to {why}? The site works the same if you say no. <Link href="/privacy">Read more</Link></p>
+  return <section className="cookie" aria-label="Cookie choice"><p>Can we use Google cookies to {why}? The site works either way. <Link href="/privacy">Privacy</Link></p>
     <div><button type="button" className="btn small ghost" onClick={() => pick('no')}>No thanks</button><button type="button" className="btn small" onClick={() => pick('yes')}>Allow</button></div></section>
 }
 export const CookieButton = () => <button type="button" className="cookie-open" onClick={() => dispatchEvent(new Event('ff-cookies-open'))}>Cookie choices</button>

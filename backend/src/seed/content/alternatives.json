@@ -13,15 +13,18 @@
   {"name":"Canva","url":"https://www.canva.com","type":"Free plan","where":"Browser and phone","line":"Better-looking slides with less effort.","catch":"Some templates and photos are paid."}]},
  {"slug":"photoshop","paid":"Adobe Photoshop","job":"Editing photos","cat":"Design","best":"Photopea","options":[
   {"name":"Photopea","url":"https://www.photopea.com","type":"Free with ads","where":"Browser","line":"Feels like Photoshop and opens PSD files. Nothing to install.","catch":"Shows ads. Big files need a good computer."},
+  {"name":"Affinity","url":"https://www.affinity.studio","type":"Free with an account","where":"Windows, Mac, iPad","line":"Edits photos with layers and masks, and opens PSD files.","catch":"You need a free Canva account. The AI tools need a paid Canva plan."},
   {"name":"GIMP","url":"https://www.gimp.org","type":"Free, open source","where":"Windows, Mac, Linux","line":"A powerful editor that works offline.","catch":"The menus take time to learn."},
   {"name":"Krita","url":"https://krita.org","type":"Free, open source","where":"Windows, Mac, Linux","line":"The better pick if you draw or paint.","catch":"Made for art more than photo fixing."}]},
  {"slug":"illustrator","paid":"Adobe Illustrator","job":"Logos and vector art","cat":"Design","best":"Inkscape","options":[
   {"name":"Inkscape","url":"https://inkscape.org","type":"Free, open source","where":"Windows, Mac, Linux","line":"Draw logos and icons that stay sharp at any size.","catch":"Some Illustrator files do not open perfectly."},
+  {"name":"Affinity","url":"https://www.affinity.studio","type":"Free with an account","where":"Windows, Mac, iPad","line":"Draws logos and vector art, and opens many AI files.","catch":"You need a free Canva account. Some Illustrator files may look a little different."},
   {"name":"Penpot","url":"https://penpot.app","type":"Free, open source","where":"Browser","line":"Design screens and simple graphics with a team.","catch":"Made mainly for app and web design."}]},
  {"slug":"lightroom","paid":"Adobe Lightroom","job":"Fixing and sorting photos","cat":"Design","best":"darktable","options":[
   {"name":"darktable","url":"https://www.darktable.org","type":"Free, open source","where":"Windows, Mac, Linux","line":"Organise photos and edit RAW files.","catch":"A lot of sliders on day one."}]},
  {"slug":"indesign","paid":"Adobe InDesign","job":"Books, flyers and magazines","cat":"Design","best":"Scribus","options":[
-  {"name":"Scribus","url":"https://www.scribus.net","type":"Free, open source","where":"Windows, Mac, Linux","line":"Page layout with print-ready PDF files.","catch":"Does not open InDesign's own files."}]},
+  {"name":"Scribus","url":"https://www.scribus.net","type":"Free, open source","where":"Windows, Mac, Linux","line":"Page layout with print-ready PDF files.","catch":"Does not open InDesign's own files."},
+  {"name":"Affinity","url":"https://www.affinity.studio","type":"Free with an account","where":"Windows, Mac, iPad","line":"Page layout for books and flyers. Opens InDesign files saved as IDML.","catch":"You need a free Canva account. It does not open normal INDD files."}]},
  {"slug":"premiere-pro","paid":"Adobe Premiere Pro","job":"Editing video","cat":"Video & audio","best":"DaVinci Resolve","options":[
   {"name":"DaVinci Resolve","url":"https://www.blackmagicdesign.com/products/davinciresolve","type":"Free version","where":"Windows, Mac, Linux","line":"Serious editing, colour and sound in one app.","catch":"Needs a strong computer. A paid Studio version exists."},
   {"name":"Kdenlive","url":"https://kdenlive.org","type":"Free, open source","where":"Windows, Mac, Linux","line":"Lighter, and easier on older computers.","catch":"Fewer polished effects."},

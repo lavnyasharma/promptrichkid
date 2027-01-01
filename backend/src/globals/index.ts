@@ -43,6 +43,7 @@ export const globals: GlobalConfig[] = [
       { ...text('adsId', { label: 'AdSense publisher ID', optional: true, help: 'Looks like pub-1234567890123456. Empty means off.' }), validate: (v: unknown) => !v || /^pub-\d{16}$/.test(String(v)) || 'It should look like pub-1234567890123456' } as Field,
       { ...text('adSlot', { label: 'AdSense ad unit number', optional: true, help: 'Make one display ad in AdSense and paste its number. Ads show only when this is filled in.' }), validate: (v: unknown) => !v || /^\d{8,12}$/.test(String(v)) || 'Numbers only' } as Field,
     ),
+    { ...text('counterToken', { label: 'Cloudflare visit counter token', optional: true, help: 'Counts visits without cookies, also for people who say no to Google. Empty means off.' }), validate: (v: unknown) => !v || /^[a-f0-9]{32}$/.test(String(v)) || 'It should be 32 letters and numbers' } as Field,
     check('showInstagram', 'Show reels and Instagram', 'Off hides the Reels pages, menu links and Instagram buttons. Nothing is deleted. The small footer icon stays.'),
     { name: 'social', type: 'array', fields: [row({ name: 'network', type: 'select', required: true, options: ['Instagram', 'YouTube', 'TikTok', 'X', 'LinkedIn'] }, text('url', { label: 'Link', optional: true, help: 'Leave empty to hide the icon.' }))] },
   ]),
