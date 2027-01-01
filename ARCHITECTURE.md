@@ -60,13 +60,15 @@ Vercel's free plan is for non-commercial use only, so it does not fit once there
 
 Neon says its free plan is for trying things out, not for sites that must never stop. The website keeps saved copies of its pages, so a sleeping database mostly affects the CMS.
 
-1. Make a Neon project and a storage bucket.
-2. Set the values from `backend/.env.example`, then create the tables with `pnpm --filter backend migrate`.
-3. Load the content with `NODE_ENV=production pnpm --filter backend seed`, or restore a backup.
-4. Put `backend/` online, then `frontend/`. The website reads the CMS while it builds, so this order matters.
-5. Make your login from your own computer: put the online `DATABASE_URL` in `backend/.env`, run the CMS, and open `/magic`. Online, the CMS refuses to make logins or reset passwords.
+1. Make a Neon project. Put its address and the other values from `backend/.env.example` in `backend/.env.online`, which git ignores.
+2. Run `node scripts/online.mjs`. It copies all content and your login into the empty online database.
+3. In Netlify, add two projects from the same repository: package directory `backend` for the CMS, then `frontend` for the website. The website reads the CMS while it builds, so this order matters. The build settings are in each folder's `netlify.toml`.
+4. Give each project the values from its own `.env.online`. Keep `HIDE_FROM_SEARCH=1` on the website until it is ready for Google.
+5. Add a storage bucket (`S3_` values) before uploading pictures online.
 
-After changing what fields the CMS has, run `pnpm --filter backend payload migrate:create`, then step 2 again.
+Online, the CMS refuses to make logins or reset passwords. Do that from your own computer.
+
+After changing what fields the CMS has, run `pnpm --filter backend payload migrate:create`, then `pnpm --filter backend migrate` with the online `DATABASE_URL`.
 
 ## Google Analytics and AdSense
 
